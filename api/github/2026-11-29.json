@@ -1,0 +1,344 @@
+{
+  "date": "2026-11-29",
+  "since": "daily",
+  "totalRepos": 16,
+  "successCount": 16,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 28803,
+      "forks": 2966,
+      "todayStars": 1221,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "aiSummary": {
+        "summary": "这是一个专为 Claude Code 设计的漏洞挖掘与红队技能包，包含85个技能和16个斜杠命令。它涵盖了24类核心漏洞、681个已披露报告模式及企业攻击矩阵，支持Web应用、身份认证及基础设施攻击，旨在将 Claude 变身为专业的漏洞研究员。",
+        "summary_en": "A comprehensive Claude Code skill bundle for bug hunting and red-team operations featuring 85 skills and enterprise attack matrices.",
+        "techStack": [
+          "Python",
+          "Claude Code"
+        ],
+        "useCase": "适用于漏洞赏金挖掘、外部红队演练及安全测试。",
+        "useCase_en": "Automate bug hunting and red-team workflows using a comprehensive skill bundle for Claude Code."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 330014,
+      "forks": 29405,
+      "todayStars": 826,
+      "url": "https://github.com/obra/superpowers",
+      "aiSummary": {
+        "summary": "Superpowers 是一个为编码代理设计的软件开发生命周期框架。它通过可组合的技能和自动工作流，引导代理从需求分析、规格确认到实施计划制定，并利用子代理进行自主开发。它强调 TDD、YAGNI 和 DRY 原则，支持多种主流 AI 编码工具。",
+        "summary_en": "An agentic skills framework providing a structured software development methodology for AI coding agents.",
+        "techStack": [
+          "Shell"
+        ],
+        "useCase": "为 AI 编码代理提供结构化的软件开发方法论和技能框架",
+        "useCase_en": "To provide a structured methodology for autonomous software development using AI coding agents."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 68313,
+      "forks": 6347,
+      "todayStars": 622,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "aiSummary": {
+        "summary": "CLI-Anything 旨在让所有软件“代理原生化”，通过 CLI-Hub 注册中心提供统一的命令行接口。用户可通过 pip 安装社区构建的 CLI 工具，使 AI 代理（如 Claude Code, Cursor）能够自动化控制 CAD、笔记软件等多种桌面及服务器应用。",
+        "summary_en": "CLI-Anything is a Python project bridging AI agents and software via a community-driven CLI hub.",
+        "techStack": [
+          "Python",
+          "CLI",
+          "Pip"
+        ],
+        "useCase": "为 AI 代理提供控制桌面软件和服务器应用的统一接口。",
+        "useCase_en": "To make all software agent-native by bridging the gap between AI agents and the world's software."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 73108,
+      "forks": 9652,
+      "todayStars": 353,
+      "url": "https://github.com/jingyaogong/minimind",
+      "aiSummary": {
+        "summary": "这是一个极简轻量级大语言模型训练项目，旨在让用户以极低成本（约3元）和极短时间（2小时）从零训练出64M参数的模型。项目完全使用原生PyTorch实现，不依赖高层抽象库，覆盖了从预训练、SFT、LoRA到RLHF、RLAIF及模型蒸馏的全流程代码，适合LLM入门学习与底层原理探索。",
+        "summary_en": "A lightweight LLM training project enabling users to train a 64M model from scratch in 2 hours using PyTorch.",
+        "techStack": [
+          "Python",
+          "PyTorch"
+        ],
+        "useCase": "适合个人开发者及初学者从零开始学习大模型底层原理及全流程复现。",
+        "useCase_en": "An educational project for learning LLM training from scratch with minimal cost."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 20424,
+      "forks": 2386,
+      "todayStars": 175,
+      "url": "https://github.com/cursor/plugins",
+      "aiSummary": {
+        "summary": "该项目是 Cursor 编辑器的官方插件集合，提供 AI 辅助编程、团队协作、代码审查及自动化工具。包含教学、持续学习、分支审查、文档生成及插件开发脚手架等功能，旨在提升开发效率与代码质量。",
+        "summary_en": "Official plugins and specifications for the Cursor AI code editor.",
+        "techStack": [
+          "TypeScript",
+          "Node.js"
+        ],
+        "useCase": "适用于使用 Cursor AI 编辑器进行高效开发、自动化工作流及团队协作的场景。",
+        "useCase_en": "Offers official plugins for enhancing the Cursor AI code editor with learning tools, team workflows, and agent automatio"
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 213089,
+      "forks": 11321,
+      "todayStars": 655,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "aiSummary": {
+        "summary": "Firecrawl 是一个知识基础设施，旨在通过单一 API 提供搜索、抓取和访问 550+ 数据提供商的能力。它提供本地、云端和自托管三种模式，支持将网站转换为干净的 Markdown，并可作为 MCP 服务器集成到 AI 代理中，帮助提升智能体的知识获取能力。",
+        "summary_en": "Knowledge infrastructure that scrapes websites and converts them to clean markdown for AI agents.",
+        "techStack": [
+          "TypeScript",
+          "Rust"
+        ],
+        "useCase": "为 AI 代理提供强大的数据抓取、清洗和知识检索能力。",
+        "useCase_en": "To scrape websites and convert them into clean markdown for AI agents."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 33892,
+      "forks": 8592,
+      "todayStars": 94,
+      "url": "https://github.com/nginx/nginx",
+      "aiSummary": {
+        "summary": "NGINX 是世界上使用最广泛的 Web 服务器、高性能负载均衡器、反向代理和内容缓存。采用 C 语言开发，遵循 BSD 风格开源协议，支持静态与动态模块，提供 SSL 加密、负载均衡等核心功能，是构建高并发网络服务的首选方案。",
+        "summary_en": "NGINX is a high-performance open-source web server, reverse proxy, and load balancer.",
+        "techStack": [
+          "C",
+          "Linux",
+          "FreeBSD",
+          "Windows",
+          "BSD License"
+        ],
+        "useCase": "高性能 Web 服务器、反向代理、负载均衡及 API 网关",
+        "useCase_en": "It serves as a high-performance web server, reverse proxy, and load balancer for web applications."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 13184,
+      "forks": 3929,
+      "todayStars": 101,
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "aiSummary": {
+        "summary": "OpenVINO 是一个开源的 AI 推理优化工具包，旨在提升深度学习模型在计算机视觉、NLP 等任务中的性能。它支持 PyTorch、TensorFlow 等多种框架，兼容 CPU、GPU 及 AI 加速器，适用于从边缘设备到云端的广泛部署场景。",
+        "summary_en": "Open-source toolkit for optimizing and deploying AI inference across edge and cloud platforms.",
+        "techStack": [
+          "C++",
+          "Python",
+          "ONNX",
+          "PyTorch",
+          "TensorFlow"
+        ],
+        "useCase": "适用于在边缘和云端设备上高效部署和优化各类深度学习模型。",
+        "useCase_en": "Optimize and deploy deep learning models for inference on CPU, GPU, and AI accelerators."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 75606,
+      "forks": 5200,
+      "todayStars": 530,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "aiSummary": {
+        "summary": "这是一个为 AI 编辑器设计的代理技能，支持生成 52 种类型的自包含 HTML/SVG 图表。它允许用户自定义品牌颜色和字体，无需 Mermaid，生成的文件可直接在浏览器中打开，适用于快速绘制架构图、象限图及序列图等。",
+        "summary_en": "An AI agent skill that generates self-contained HTML/SVG diagrams in your brand.",
+        "techStack": [
+          "HTML",
+          "SVG",
+          "Node.js (npx)",
+          "AI Agents (Claude Code, GitHub Copilot 等)"
+        ],
+        "useCase": "快速生成高质量、品牌化的软件架构图、项目规划象限图及 API 序列图。",
+        "useCase_en": "To generate self-contained HTML and SVG diagrams for documentation and architecture visualization."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 77615,
+      "forks": 6969,
+      "todayStars": 552,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "aiSummary": {
+        "summary": "这是一个基于 Python 的 AI Agent 技能，能够在 Reddit、X、YouTube、HN、Polymarket 等多个平台并行搜索特定主题。它通过用户点赞、观看量和真实资金等指标对信息进行评分，而非依赖编辑筛选，最后由 AI 综合生成基于事实的简明摘要。支持零配置安装，适用于需要全网舆情分析的场景。",
+        "summary_en": "AI agent skill aggregating social media and web data to synthesize grounded summaries based on real engagement metrics.",
+        "techStack": [
+          "Python",
+          "Claude Code"
+        ],
+        "useCase": "跨多平台舆情研究、趋势分析及信息聚合",
+        "useCase_en": "Research any topic across Reddit, X, YouTube, and more to synthesize a grounded summary based on real user engagement an"
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 14418,
+      "forks": 1757,
+      "todayStars": 332,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "aiSummary": {
+        "summary": "这是一个为 Google Stitch MCP 服务器设计的 Agent Skills 库，遵循 Agent Skills 开放标准。它包含设计、构建和工具类技能，兼容 Codex、Claude Code、Cursor 等多种编码代理。用户可以通过 CLI 或 npx 快速安装，提升 AI 编程辅助能力。",
+        "summary_en": "A library of agent skills for the Stitch MCP server compatible with coding agents like Claude Code and Cursor.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "为 AI 编程助手（如 Claude Code、Cursor）提供标准化的设计、构建及工具技能，增强代码生成与项目开发效率。",
+        "useCase_en": "To provide a collection of skills for coding agents to perform design, build, and utility tasks via the Stitch MCP serve"
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 9259,
+      "forks": 765,
+      "todayStars": 715,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "aiSummary": {
+        "summary": "这是一个开源的 App Store 和 Google Play 合规检查工具。它包含 128 种常见拒绝模式及修复方案，支持隐私清单与数据安全检查，并追踪 117 个法律截止日期。通过命令行扫描项目，帮助开发者提前规避审核风险，避免应用被拒。",
+        "summary_en": "A shell-based pre-submission guard for iOS and Android apps to prevent App Store and Google Play rejections.",
+        "techStack": [
+          "Shell"
+        ],
+        "useCase": "开发者在提交 iOS 或 Android 应用前，用于自动检测潜在的审核拒绝风险及合规问题。",
+        "useCase_en": "Developers use this tool to scan their iOS and Android apps for compliance issues before submission."
+      }
+    },
+    {
+      "index": 12,
+      "fullName": "Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars": 16753,
+      "forks": 2276,
+      "todayStars": 309,
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "aiSummary": {
+        "summary": "OpenSRE 是一个开源的 CI/CD 可靠性代理，使用 Python 编写。它是一个 CLI 工具，能够读取失败的 CI 运行日志，自动追踪失败原因，并推送修复建议供审核。项目支持自托管模型，旨在解决 CI 失败时难以快速定位和修复的问题，目前处于公共 Alpha 阶段。",
+        "summary_en": "An open-source CLI agent that investigates CI/CD failures and pushes fixes for review.",
+        "techStack": [
+          "Python",
+          "CLI",
+          "AI/LLM"
+        ],
+        "useCase": "解决 CI/CD 构建失败时的快速定位与自动修复问题。",
+        "useCase_en": "To automatically investigate CI/CD failures and propose fixes to developers."
+      }
+    },
+    {
+      "index": 13,
+      "fullName": "toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 80437,
+      "forks": 6004,
+      "todayStars": 458,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "aiSummary": {
+        "summary": "AFFiNE 是一款开源、隐私优先的下一代知识库，旨在替代 Notion 和 Miro。它将文档、画布和表格深度融合，支持在无边框画布上放置任意形式的块。项目具备本地优先、实时协作和多模态 AI 集成功能，允许用户自托管并高度自定义，是一个全能型的创作与知识管理平台。",
+        "summary_en": "AFFiNE is an open-source, local-first workspace merging docs and whiteboards for knowledge management.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合知识管理、创意策划、团队协作及数字化资产管理的全能型工作场景。",
+        "useCase_en": "A privacy-first, open-source alternative to Notion and Miro for knowledge management and creative planning."
+      }
+    },
+    {
+      "index": 14,
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 21277,
+      "forks": 1436,
+      "todayStars": 614,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "aiSummary": {
+        "summary": "这是一个功能强大的多合一下载器，集成了 HTTP、Magnet/BT、FTP、M3U8 等多种协议。它具备智能分块、自动带宽检测和浏览器 TLS 指纹伪装，能有效绕过反爬虫检测。支持 YouTube、Bilibili 等视频网站及 GitHub、HuggingFace 代码库下载，并提供浏览器扩展实现网页嗅探下载。",
+        "summary_en": "A comprehensive Python downloader supporting HTTP, BT, FTP, and video platforms with anti-bot evasion.",
+        "techStack": [
+          "Python",
+          "HTTP(S)",
+          "SOCKS5",
+          "Browser Extension"
+        ],
+        "useCase": "适合需要一站式下载视频、BT资源、FTP文件及代码资源的用户。",
+        "useCase_en": "Users can download media from various sources including YouTube, Bilibili, and torrents using a single tool."
+      }
+    },
+    {
+      "index": 15,
+      "fullName": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 18808,
+      "forks": 2688,
+      "todayStars": 557,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "aiSummary": {
+        "summary": "AutoClip 是一个开源的本地优先 AI 视频剪辑工具，旨在替代 OpusClip。它支持将播客、访谈等长视频一键剪辑成适合 TikTok、Reels 等平台的短视频。具备智能重排、字幕生成、封面制作及文案生成功能。支持 OBS 直播回放，内置 MCP 服务器，零订阅费，完全在本地运行。",
+        "summary_en": "Open-source local-first AI tool for automatically clipping long videos into shorts with captions and covers.",
+        "techStack": [
+          "Python",
+          "Whisper",
+          "Ollama",
+          "MCP"
+        ],
+        "useCase": "适用于播客、访谈、直播回放等长视频内容的快速剪辑与多平台分发。",
+        "useCase_en": "Automatically transform long-form video content like podcasts into short, captioned clips for social media."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-11-30T04:11:02.478Z",
+    "duration": "530s",
+    "version": "1.0.0"
+  }
+}
