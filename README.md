@@ -70,20 +70,21 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-04 | **成功**: 10 | **失败**: 0
+**最后更新**: 2026-12-04 | **成功**: 11 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 338.9k | 743 | 这是一个专为工程师设计的 AI 技能集合，旨在辅助进行真实的工程实践而非“摆烂编码”。这些技能设计为小型、可组合且易于适应，适用于 Claude Code、Copilot、Codex 等多种 AI 编程助手。通过简单的安装命令，用户可以将这些技能集成到自己的开发环境中，提升编码效率和工程质量。 |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 90.9k | 47 | Bitcoin Core 是比特币的去中心化网络核心节点软件，使用 C++ 编写。它负责连接 P2P 网络，下载并验证区块与交易，同时提供钱包和可选的图形界面。项目采用 MIT 许可证，强调安全性和代码审查，包含单元测试和回归测试，是比特币生态中最重要、最稳定的软件之一。 |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 16.7k | 222 | OpenUI 是一个全栈、框架无关的生成式 UI 框架。它使用紧凑的 OpenUI Lang 语言，比 JSON 节省 67% 的 token。支持 React、Vue、Svelte 和 Angular，提供流式渲染和内置组件库，旨在让模型直接生成结构化 UI。 |
-| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | ... | Python | 20.2k | 291 | OpenWorker 提供一个运行在本地、支持自定义模型的 AI 桌面助手，用于代码审查、研究和任务执行，具备安全沙箱控制。同时，它提供 Harness SDK，允许开发者使用 TypeScript 或 Rust 构建自己的代理应用，处理代理循环、工具调用等复杂逻辑。 |
-| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 🎓 Um caminho para a educação autodidata em Ciênci... | - | 21.2k | 58 | 这是一个巴西的计算机科学自学课程项目，旨在为自学者提供结构化的完整教育路径。它基于巴西计算机学会等官方指导方针，精选自各大高校的开放教育资源，专注于计算机基础概念，而非特定技术培训。 |
-| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | A lightweight, LXC-like container runtime for Andr... | Kotlin | 2.9k | 134 | 这是一个轻量级的容器运行时，支持在 rooted Android 手机或 Linux PC 上原生运行完整的 Linux 发行版（如 Ubuntu, Arch 等）。它不依赖模拟器或虚拟机，性能无损耗，支持 systemd、网络、GPU 加速及嵌套容器。适用于需要在移动设备上部署完整 Linux 环境的场景。 |
-| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 31.1k | 102 | Infisical 是一个开源的安全基础设施平台，旨在统一管理应用程序机密、证书、密钥及特权访问。它提供机密管理（如版本控制、轮换、动态生成）、机密扫描（防止泄露）以及 AI Agent 访问支持。平台致力于改善开发者体验，支持 Kubernetes Operator 和 Agent 等多种集成方式，帮助团队安全地管理敏感信息。 |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins... | TypeScript | 21.5k | 279 | 该仓库包含 Cursor 的官方插件规范及多种实用工具。涵盖教学辅助、团队协作（代码审查、CI/CD）、AI 代理开发（插件脚手架、CLI 模式）、文档与 PR 可视化、任务编排以及 Origin API 集成。开发者可利用 TypeScript SDK 构建自动化脚本和复杂应用。 |
-| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 60.4k | 156 | 该项目为 AI 编码代理（如 Claude、Cursor）提供 Chrome DevTools 功能，支持通过 MCP 服务器或 CLI 控制 Chrome 浏览器。它利用 Puppeteer 实现自动化操作、网络调试、截图及性能分析，帮助 AI 进行可靠的自动化测试和深度调试。 |
-| 10 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents: Towards Agentic Finance Research... | TypeScript | 124.7k | 212 | TradingAgents 是一个基于 TypeScript 的 CLI 工具，旨在实现代理金融研究。它利用多个 AI 模型（如 OpenAI、DeepSeek）进行深度分析，涵盖股票、宏观策略、量化研究和风险分析。用户可通过自然语言提问，获取带有来源引用的详细报告，并支持导出 PDF 和 Markdown。 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 339.7k | 694 | 这是一个为 AI 编程助手（如 Claude、Copilot 等）提供的小型、可组合技能集合。旨在帮助工程师进行真实的工程开发，而非简单的“氛围编码”。这些技能基于多年的工程经验设计，支持多种模型，用户可以通过插件轻松安装并自定义，以提升开发效率和代码质量。 |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 91.1k | 49 | Bitcoin Core 是比特币的去中心化网络核心节点软件，使用 C++ 编写。它负责连接 P2P 网络，下载并验证区块链数据，同时提供钱包功能和可选的图形界面。项目采用 MIT 许可证，强调安全性和严格的测试流程，是比特币生态中最核心的软件之一。 |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 17.3k | 231 | OpenUI 是一个全栈、框架无关的生成式 UI 框架，核心是 OpenUI Lang 语言。它支持 React、Vue、Svelte 和 Angular，通过流式渲染实现高效的 UI 生成。项目提供内置组件库，能从组件生成提示词，支持聊天界面和复杂交互应用，比 JSON 更节省 token。 |
+| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | ... | Python | 20.5k | 297 | OpenWorker 是一个桌面 AI 助手及 Harness SDK，支持使用本地或云端模型安全地执行研究、代码编写与审查等任务。它利用 NVIDIA OpenShell 沙箱确保安全，支持 macOS 和 Windows。开发者可使用 TypeScript 或 Rust SDK 构建自定义代理应用，处理代理循环、工具调用及审批流程。 |
+| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 🎓 Um caminho para a educação autodidata em Ciênci... | - | 21.3k | 59 | 这是一个巴西的计算机科学自学课程项目。它基于开放教育资源，提供结构化的课程大纲，专注于基础概念而非特定技术。旨在帮助自律的学生通过社区支持获得高质量的计算机科学教育。 |
+| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | A lightweight, LXC-like container runtime for Andr... | Kotlin | 3.1k | 135 | Droidspaces 是一个轻量级的 LXC 风格容器运行时，支持在 Android 和 Linux 上原生运行完整的 Linux 发行版。它无需模拟或虚拟机，性能无损耗，支持 systemd、网络（NAT/网关）、GPU 加速及嵌套容器。 |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 7.3k | 28 | Decepticon 是一个基于 Python 的自主红队黑客代理，支持 Docker 部署及云托管。它集成了 LiteLLM、Neo4j 等管理组件，并能按需启动 BloodHound、Sliver 等工具。用户通过交互式 CLI 进行操作，利用多种 AI 模型自动化执行渗透测试流程。 |
+| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 31.4k | 66 | Infisical 是一个开源的安全基础设施平台，旨在为团队提供统一的密钥、证书和特权访问管理。它支持跨环境集中管理、版本控制、自动轮换以及与 Kubernetes 等工具的集成，同时具备代码库扫描功能以防止密钥泄露。其目标是让开发者也能轻松使用安全工具，提升开发体验。 |
+| 9 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins... | TypeScript | 21.7k | 279 | 该项目是 Cursor 编辑器的官方插件集合，包含教学、持续学习、团队协作、代码审查、文档渲染等多种开发工具。它提供了插件开发规范、SDK 以及用于 AI 代理的 CLI 模式，旨在提升开发效率、自动化工作流并支持团队协作。 |
+| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 60.7k | 158 | 该项目为 AI 编码代理提供 Chrome DevTools MCP 服务器和 CLI，允许代理控制实时浏览器。支持通过 Puppeteer 进行自动化操作，利用 Chrome DevTools 进行性能分析、网络调试、截图及控制台检查，适用于 Claude、Cursor 等工具。 |
+| 11 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents: Towards Agentic Finance Research... | TypeScript | 125.2k | 215 | 这是一个基于 TypeScript 的 CLI 工具，旨在实现代理式金融研究。用户通过输入问题，利用多种 AI 模型获取专业分析。系统包含主代理和专家代理（股票、宏观、量化、风险），能处理财报、估值、新闻等数据，生成带来源的答案和 PDF 报告。支持计划模式和多种导出功能。 |
 
 [查看完整数据](api/github/2026-12-04.json)
 <!-- END GITHUB TRENDING -->

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "since": "daily",
-  "totalRepos": 10,
-  "successCount": 10,
+  "totalRepos": 11,
+  "successCount": 11,
   "failedCount": 0,
   "repos": [
     {
@@ -10,18 +10,22 @@
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 338910,
-      "forks": 28603,
-      "todayStars": 743,
+      "stars": 339667,
+      "forks": 28726,
+      "todayStars": 694,
       "url": "https://github.com/mattpocock/skills",
       "aiSummary": {
-        "summary": "这是一个专为工程师设计的 AI 技能集合，旨在辅助进行真实的工程实践而非“摆烂编码”。这些技能设计为小型、可组合且易于适应，适用于 Claude Code、Copilot、Codex 等多种 AI 编程助手。通过简单的安装命令，用户可以将这些技能集成到自己的开发环境中，提升编码效率和工程质量。",
+        "summary": "这是一个为 AI 编程助手（如 Claude、Copilot 等）提供的小型、可组合技能集合。旨在帮助工程师进行真实的工程开发，而非简单的“氛围编码”。这些技能基于多年的工程经验设计，支持多种模型，用户可以通过插件轻松安装并自定义，以提升开发效率和代码质量。",
         "summary_en": "A collection of engineering-focused agent skills for AI coding assistants.",
         "techStack": [
-          "Shell"
+          "Shell",
+          "Claude Code",
+          "GitHub Copilot",
+          "Codex",
+          "Gemini CLI"
         ],
-        "useCase": "为 Claude、Copilot 等主流 AI 编程助手提供工程化技能插件，提升开发效率。",
-        "useCase_en": "To provide engineering-focused skills for AI coding agents like Claude and Copilot."
+        "useCase": "为 AI 编程助手提供工程化技能，辅助真实软件开发。",
+        "useCase_en": "To provide composable engineering skills for AI coding assistants like Claude and Copilot."
       }
     },
     {
@@ -29,19 +33,19 @@
       "fullName": "bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": 90863,
-      "forks": 39474,
-      "todayStars": 47,
+      "stars": 91078,
+      "forks": 39542,
+      "todayStars": 49,
       "url": "https://github.com/bitcoin/bitcoin",
       "aiSummary": {
-        "summary": "Bitcoin Core 是比特币的去中心化网络核心节点软件，使用 C++ 编写。它负责连接 P2P 网络，下载并验证区块与交易，同时提供钱包和可选的图形界面。项目采用 MIT 许可证，强调安全性和代码审查，包含单元测试和回归测试，是比特币生态中最重要、最稳定的软件之一。",
-        "summary_en": "Bitcoin Core is a full node implementation for the Bitcoin network.",
+        "summary": "Bitcoin Core 是比特币的去中心化网络核心节点软件，使用 C++ 编写。它负责连接 P2P 网络，下载并验证区块链数据，同时提供钱包功能和可选的图形界面。项目采用 MIT 许可证，强调安全性和严格的测试流程，是比特币生态中最核心的软件之一。",
+        "summary_en": "Reference implementation of the Bitcoin protocol, a full node for validating the blockchain and managing a wallet.",
         "techStack": [
           "C++",
           "Python"
         ],
-        "useCase": "比特币全节点运行、区块链数据验证及比特币钱包管理",
-        "useCase_en": "Run a full Bitcoin node to validate the blockchain and manage a Bitcoin wallet."
+        "useCase": "适用于需要运行比特币全节点、进行区块链验证或开发比特币相关应用的开发者及矿工。",
+        "useCase_en": "Run a full Bitcoin node to validate the blockchain and manage a secure wallet."
       }
     },
     {
@@ -49,20 +53,22 @@
       "fullName": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 16695,
-      "forks": 1143,
-      "todayStars": 222,
+      "stars": 17325,
+      "forks": 1208,
+      "todayStars": 231,
       "url": "https://github.com/thesysdev/openui",
       "aiSummary": {
-        "summary": "OpenUI 是一个全栈、框架无关的生成式 UI 框架。它使用紧凑的 OpenUI Lang 语言，比 JSON 节省 67% 的 token。支持 React、Vue、Svelte 和 Angular，提供流式渲染和内置组件库，旨在让模型直接生成结构化 UI。",
-        "summary_en": "OpenUI is a framework-agnostic Generative UI framework featuring a compact streaming-first language for structured UI generation.",
+        "summary": "OpenUI 是一个全栈、框架无关的生成式 UI 框架，核心是 OpenUI Lang 语言。它支持 React、Vue、Svelte 和 Angular，通过流式渲染实现高效的 UI 生成。项目提供内置组件库，能从组件生成提示词，支持聊天界面和复杂交互应用，比 JSON 更节省 token。",
+        "summary_en": "OpenUI is a framework-agnostic Generative UI framework featuring a compact streaming language for React, Vue, and Svelte.",
         "techStack": [
           "TypeScript",
           "React",
-          "OpenUI Lang"
+          "Vue",
+          "Svelte",
+          "Angular"
         ],
-        "useCase": "构建由 AI 模型流式生成的交互式 UI 应用",
-        "useCase_en": "Generate structured, streaming UI components for assistants and copilots using a compact language."
+        "useCase": "适用于构建 AI 驱动的聊天界面、助手或交互式产品。",
+        "useCase_en": "Create streaming-first AI-driven user interfaces and chat applications using a compact language and component libraries."
       }
     },
     {
@@ -70,21 +76,20 @@
       "fullName": "andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 20171,
-      "forks": 2899,
-      "todayStars": 291,
+      "stars": 20481,
+      "forks": 2963,
+      "todayStars": 297,
       "url": "https://github.com/andrewyng/openworker",
       "aiSummary": {
-        "summary": "OpenWorker 提供一个运行在本地、支持自定义模型的 AI 桌面助手，用于代码审查、研究和任务执行，具备安全沙箱控制。同时，它提供 Harness SDK，允许开发者使用 TypeScript 或 Rust 构建自己的代理应用，处理代理循环、工具调用等复杂逻辑。",
-        "summary_en": "An AI desktop coworker and SDK for building agentic applications with local or cloud models.",
+        "summary": "OpenWorker 是一个桌面 AI 助手及 Harness SDK，支持使用本地或云端模型安全地执行研究、代码编写与审查等任务。它利用 NVIDIA OpenShell 沙箱确保安全，支持 macOS 和 Windows。开发者可使用 TypeScript 或 Rust SDK 构建自定义代理应用，处理代理循环、工具调用及审批流程。",
+        "summary_en": "AI coworker desktop app and SDK for automating work tasks using local or cloud models.",
         "techStack": [
           "Python",
-          "Rust",
           "TypeScript",
-          "NVIDIA OpenShell"
+          "Rust"
         ],
-        "useCase": "适合个人使用 AI 助手提升办公效率，或开发者利用 SDK 构建具备自主代理能力的桌面/Web 应用。",
-        "useCase_en": "To build and use AI agents for research, coding, and task automation on the desktop."
+        "useCase": "日常办公自动化、AI 代理应用开发、本地大模型工具集成",
+        "useCase_en": "Automate desktop workflows and build agentic applications using local or cloud AI models."
       }
     },
     {
@@ -92,20 +97,18 @@
       "fullName": "Universidade-Livre/ciencia-da-computacao",
       "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "language": "",
-      "stars": 21191,
-      "forks": 1708,
-      "todayStars": 58,
+      "stars": 21339,
+      "forks": 1746,
+      "todayStars": 59,
       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
       "aiSummary": {
-        "summary": "这是一个巴西的计算机科学自学课程项目，旨在为自学者提供结构化的完整教育路径。它基于巴西计算机学会等官方指导方针，精选自各大高校的开放教育资源，专注于计算机基础概念，而非特定技术培训。",
-        "summary_en": "A free, structured curriculum for self-taught Computer Science education based on Brazilian university standards.",
+        "summary": "这是一个巴西的计算机科学自学课程项目。它基于开放教育资源，提供结构化的课程大纲，专注于基础概念而非特定技术。旨在帮助自律的学生通过社区支持获得高质量的计算机科学教育。",
+        "summary_en": "A free, open-source curriculum for self-taught Computer Science education.",
         "techStack": [
-          "HTML",
-          "Markdown",
-          "CSS"
+          "未知"
         ],
-        "useCase": "适合希望系统学习计算机科学基础知识的巴西自学者。",
-        "useCase_en": "Self-learners use this structured curriculum to study Computer Science based on Brazilian university standards."
+        "useCase": "适合希望自学计算机科学基础知识并寻求社区支持的学生。",
+        "useCase_en": "Self-learners use this structured curriculum to obtain a Computer Science degree equivalent education."
       }
     },
     {
@@ -113,108 +116,134 @@
       "fullName": "ravindu644/Droidspaces-OSS",
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
-      "stars": 2870,
-      "forks": 306,
-      "todayStars": 134,
+      "stars": 3131,
+      "forks": 368,
+      "todayStars": 135,
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
       "aiSummary": {
-        "summary": "这是一个轻量级的容器运行时，支持在 rooted Android 手机或 Linux PC 上原生运行完整的 Linux 发行版（如 Ubuntu, Arch 等）。它不依赖模拟器或虚拟机，性能无损耗，支持 systemd、网络、GPU 加速及嵌套容器。适用于需要在移动设备上部署完整 Linux 环境的场景。",
-        "summary_en": "A native Linux container runtime for Android and Linux, running full distributions without emulation.",
+        "summary": "Droidspaces 是一个轻量级的 LXC 风格容器运行时，支持在 Android 和 Linux 上原生运行完整的 Linux 发行版。它无需模拟或虚拟机，性能无损耗，支持 systemd、网络（NAT/网关）、GPU 加速及嵌套容器。",
+        "summary_en": "A lightweight, native container runtime for Android and Linux that runs full Linux distributions without emulation.",
         "techStack": [
           "Kotlin",
           "Linux",
-          "LXC"
+          "容器化",
+          "Android",
+          "内核模块"
         ],
-        "useCase": "在 rooted Android 设备上运行完整的 Linux 发行版或容器化应用",
-        "useCase_en": "Run full Linux distributions natively on Android or Linux devices with zero performance penalty."
+        "useCase": "在 Android 手机上原生运行 Linux 系统，或在 Linux 环境中部署轻量级容器。",
+        "useCase_en": "Run full Linux distributions natively on Android or Linux devices without emulation."
       }
     },
     {
       "index": 6,
-      "fullName": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars": 31081,
-      "forks": 2517,
-      "todayStars": 102,
-      "url": "https://github.com/Infisical/infisical",
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7254,
+      "forks": 1465,
+      "todayStars": 28,
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "aiSummary": {
-        "summary": "Infisical 是一个开源的安全基础设施平台，旨在统一管理应用程序机密、证书、密钥及特权访问。它提供机密管理（如版本控制、轮换、动态生成）、机密扫描（防止泄露）以及 AI Agent 访问支持。平台致力于改善开发者体验，支持 Kubernetes Operator 和 Agent 等多种集成方式，帮助团队安全地管理敏感信息。",
-        "summary_en": "Open-source security infrastructure platform for managing secrets, certificates, and access.",
+        "summary": "Decepticon 是一个基于 Python 的自主红队黑客代理，支持 Docker 部署及云托管。它集成了 LiteLLM、Neo4j 等管理组件，并能按需启动 BloodHound、Sliver 等工具。用户通过交互式 CLI 进行操作，利用多种 AI 模型自动化执行渗透测试流程。",
+        "summary_en": "An autonomous red team hacking agent built with Python and Docker that orchestrates specialized tools like BloodHound and Sliver.",
         "techStack": [
-          "TypeScript"
+          "Python",
+          "Docker",
+          "LiteLLM",
+          "PostgreSQL",
+          "Neo4j"
         ],
-        "useCase": "适用于需要集中管理应用机密、证书及访问权限的团队，特别是希望提升开发者体验和安全性的 DevOps 和开发团队。",
-        "useCase_en": "Securely manage application secrets, certificates, and privileged access for teams."
+        "useCase": "适用于自动化红队渗透测试与安全评估场景。",
+        "useCase_en": "Automate red team operations by orchestrating specialized hacking tools and AI agents within a managed environment."
       }
     },
     {
       "index": 7,
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31438,
+      "forks": 2581,
+      "todayStars": 66,
+      "url": "https://github.com/Infisical/infisical",
+      "aiSummary": {
+        "summary": "Infisical 是一个开源的安全基础设施平台，旨在为团队提供统一的密钥、证书和特权访问管理。它支持跨环境集中管理、版本控制、自动轮换以及与 Kubernetes 等工具的集成，同时具备代码库扫描功能以防止密钥泄露。其目标是让开发者也能轻松使用安全工具，提升开发体验。",
+        "summary_en": "Open-source security infrastructure for managing secrets, certificates, and AI agents.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适用于需要集中管理应用密钥、证书和特权访问的团队，旨在提升开发者体验并防止密钥泄露。",
+        "useCase_en": "Securely manage secrets, certificates, and AI agent access for development and production environments."
+      }
+    },
+    {
+      "index": 8,
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 21512,
-      "forks": 2581,
+      "stars": 21693,
+      "forks": 2640,
       "todayStars": 279,
       "url": "https://github.com/cursor/plugins",
       "aiSummary": {
-        "summary": "该仓库包含 Cursor 的官方插件规范及多种实用工具。涵盖教学辅助、团队协作（代码审查、CI/CD）、AI 代理开发（插件脚手架、CLI 模式）、文档与 PR 可视化、任务编排以及 Origin API 集成。开发者可利用 TypeScript SDK 构建自动化脚本和复杂应用。",
-        "summary_en": "Official plugins and specifications for the Cursor AI code editor, focusing on agent workflows, team collaboration, and automation.",
+        "summary": "该项目是 Cursor 编辑器的官方插件集合，包含教学、持续学习、团队协作、代码审查、文档渲染等多种开发工具。它提供了插件开发规范、SDK 以及用于 AI 代理的 CLI 模式，旨在提升开发效率、自动化工作流并支持团队协作。",
+        "summary_en": "Official plugins and specifications for the Cursor AI code editor ecosystem.",
         "techStack": [
           "TypeScript",
           "Node.js",
           "CLI"
         ],
-        "useCase": "开发 Cursor 插件、构建 AI 代理自动化工具及团队协作工作流。",
-        "useCase_en": "To provide official plugins and specifications for extending Cursor's AI agent capabilities with workflows, auditing, an"
-      }
-    },
-    {
-      "index": 8,
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 60438,
-      "forks": 4859,
-      "todayStars": 156,
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "aiSummary": {
-        "summary": "该项目为 AI 编码代理（如 Claude、Cursor）提供 Chrome DevTools 功能，支持通过 MCP 服务器或 CLI 控制 Chrome 浏览器。它利用 Puppeteer 实现自动化操作、网络调试、截图及性能分析，帮助 AI 进行可靠的自动化测试和深度调试。",
-        "summary_en": "An MCP server and CLI enabling coding agents to control and inspect Chrome browsers for automation and debugging.",
-        "techStack": [
-          "TypeScript",
-          "Puppeteer",
-          "MCP (Model-Context-Protocol)"
-        ],
-        "useCase": "AI 编码代理自动化测试、浏览器调试及性能分析",
-        "useCase_en": "Provides coding agents with direct control over a live Chrome browser for automation and debugging."
+        "useCase": "适用于 AI 辅助编程、自动化代码审查、团队协作及插件开发场景。",
+        "useCase_en": "To provide official plugins and specifications for extending the Cursor AI code editor's capabilities."
       }
     },
     {
       "index": 9,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60660,
+      "forks": 4919,
+      "todayStars": 158,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "aiSummary": {
+        "summary": "该项目为 AI 编码代理提供 Chrome DevTools MCP 服务器和 CLI，允许代理控制实时浏览器。支持通过 Puppeteer 进行自动化操作，利用 Chrome DevTools 进行性能分析、网络调试、截图及控制台检查，适用于 Claude、Cursor 等工具。",
+        "summary_en": "Enables AI coding agents to control and inspect Chrome browsers for debugging and automation.",
+        "techStack": [
+          "TypeScript",
+          "Puppeteer",
+          "Model-Context-Protocol (MCP)",
+          "Chrome DevTools"
+        ],
+        "useCase": "AI 编码代理（如 Claude、Cursor）需要自动化浏览器操作、调试网页或分析性能时。",
+        "useCase_en": "Provides coding agents with full access to Chrome DevTools for reliable automation and debugging."
+      }
+    },
+    {
+      "index": 10,
       "fullName": "TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 124712,
-      "forks": 23847,
-      "todayStars": 212,
+      "stars": 125209,
+      "forks": 23939,
+      "todayStars": 215,
       "url": "https://github.com/TauricResearch/TradingAgents",
       "aiSummary": {
-        "summary": "TradingAgents 是一个基于 TypeScript 的 CLI 工具，旨在实现代理金融研究。它利用多个 AI 模型（如 OpenAI、DeepSeek）进行深度分析，涵盖股票、宏观策略、量化研究和风险分析。用户可通过自然语言提问，获取带有来源引用的详细报告，并支持导出 PDF 和 Markdown。",
-        "summary_en": "TypeScript CLI for AI-driven financial research and analysis.",
+        "summary": "这是一个基于 TypeScript 的 CLI 工具，旨在实现代理式金融研究。用户通过输入问题，利用多种 AI 模型获取专业分析。系统包含主代理和专家代理（股票、宏观、量化、风险），能处理财报、估值、新闻等数据，生成带来源的答案和 PDF 报告。支持计划模式和多种导出功能。",
+        "summary_en": "A TypeScript-based CLI tool for agentic finance research using AI agents to analyze stocks and market data.",
         "techStack": [
           "TypeScript",
           "CLI",
           "AI/LLM"
         ],
-        "useCase": "适合金融分析师和投资者进行自动化股票研究、财报分析及市场策略制定。",
-        "useCase_en": "Conduct complex financial research and analysis using multiple AI models."
+        "useCase": "适合需要进行自动化金融研究、财报分析及投资决策辅助的用户。",
+        "useCase_en": "Perform automated financial research and analysis on companies and market trends using AI agents."
       }
     }
   ],
   "metadata": {
-    "createdAt": "2026-12-04T11:32:55.314Z",
-    "duration": "270s",
+    "createdAt": "2026-12-05T04:14:19.572Z",
+    "duration": "328s",
     "version": "1.0.0"
   }
 }
