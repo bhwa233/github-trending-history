@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-05",
+  "since": "daily",
+  "totalRepos": 14,
+  "successCount": 14,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32038,
+      "forks": 2727,
+      "todayStars": 499,
+      "url": "https://github.com/Infisical/infisical",
+      "aiSummary": {
+        "summary": "Infisical 是一个开源安全基础设施平台，旨在让安全工具对开发者更友好。它提供集中化的密钥、证书和特权访问管理，支持版本控制、自动轮换、动态生成及密钥扫描防护。通过 Kubernetes Operator 和 Agent，它能无缝集成到应用中，确保敏感信息的安全。",
+        "summary_en": "Infisical is an open-source security infrastructure platform for managing secrets, certificates, and access securely.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适用于需要集中管理应用密钥、证书及特权访问，并集成 AI 代理安全的开发团队。",
+        "useCase_en": "Teams use this platform to securely manage secrets, certificates, and privileged access for applications and AI agents."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24517,
+      "forks": 2358,
+      "todayStars": 81,
+      "url": "https://github.com/jundot/omlx",
+      "aiSummary": {
+        "summary": "oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器。它支持连续批处理和分层 KV 缓存（内存+SSD），确保上下文持久化。通过 macOS 菜单栏管理，提供便捷的本地大模型运行体验，适合日常编程和复杂任务。",
+        "summary_en": "Optimized local LLM inference server for Apple Silicon with continuous batching and tiered SSD caching, managed via macOS menu bar.",
+        "techStack": [
+          "Python",
+          "Apple Silicon",
+          "macOS"
+        ],
+        "useCase": "Mac 本地 LLM 推理，特别是需要上下文持久化和便捷管理的编程场景。",
+        "useCase_en": "To run local LLMs on Apple Silicon with efficient memory management and menu bar control."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81272,
+      "forks": 7680,
+      "todayStars": 181,
+      "url": "https://github.com/unslothai/unsloth",
+      "aiSummary": {
+        "summary": "Unsloth 是一款本地桌面应用，用于运行和训练 LLM 及扩散模型。支持多 GPU、NVIDIA/AMD/Intel 硬件及多种前沿模型（如 Qwen4、DeepSeek、Gemma 4）。提供 Agents 工具、浏览器自动化、RAG、远程访问及 OpenAI 兼容 API 等功能，旨在简化本地 AI 模型的部署与微调流程。",
+        "summary_en": "A desktop application for running and training local LLMs and diffusion models on various hardware.",
+        "techStack": [
+          "Python",
+          "MLX",
+          "Vulkan",
+          "GGUF"
+        ],
+        "useCase": "本地部署、微调和训练大语言模型及扩散模型",
+        "useCase_en": "Run and train local AI models like LLMs and diffusion models on your desktop."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 340595,
+      "forks": 28902,
+      "todayStars": 1125,
+      "url": "https://github.com/mattpocock/skills",
+      "aiSummary": {
+        "summary": "该项目为 Claude、Copilot 等 AI 编程助手提供了一套实用的工程技能。它通过可组合、可定制的脚本和提示词，帮助开发者进行“真正的工程”而非“氛围编码”，旨在提升代码质量和开发效率。",
+        "summary_en": "A collection of engineering-focused skills for AI coding agents like Claude and Copilot.",
+        "techStack": [
+          "Shell",
+          "JavaScript",
+          "JSON"
+        ],
+        "useCase": "适用于使用 Claude、Copilot 等主流 AI 编程工具的开发者，用于增强 AI 的工程实践能力。",
+        "useCase_en": "Install these skills into AI coding agents to perform real engineering tasks."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91334,
+      "forks": 39664,
+      "todayStars": 307,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "aiSummary": {
+        "summary": "Bitcoin Core 是比特币的去中心化 P2P 网络核心软件。它负责下载和验证区块链数据，包含完整的比特币钱包和可选的图形用户界面。项目采用 MIT 开源协议，代码经过严格测试，是比特币网络的基础设施。",
+        "summary_en": "Bitcoin Core is a full node implementation of the Bitcoin protocol written in C++.",
+        "techStack": [
+          "C++"
+        ],
+        "useCase": "比特币网络节点运行及比特币钱包管理",
+        "useCase_en": "Run a full Bitcoin node to validate the blockchain and manage a Bitcoin wallet."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 52125,
+      "forks": 6043,
+      "todayStars": 804,
+      "url": "https://github.com/Niko1221/Strata",
+      "aiSummary": {
+        "summary": "Strata 是一个开源的 C++ AI 推理引擎，旨在让用户在消费级硬件上轻松运行大语言模型。它支持 Windows、Linux 和 Mac，兼容 Intel、AMD、Nvidia 和 Apple 硬件。项目提供一键安装，支持聊天、代码编写和图像处理，并集成了 Unsloth、ISTA-DASLab 等多种模型提供商的量化模型。",
+        "summary_en": "Strata is a cross-platform C++ inference engine enabling local AI model execution on consumer hardware.",
+        "techStack": [
+          "C++",
+          "CUDA/ROCm/Metal",
+          "量化技术"
+        ],
+        "useCase": "在本地个人电脑上运行大语言模型，支持聊天、代码编写及图像处理。",
+        "useCase_en": "Run powerful AI models locally for chat, coding, and image processing without an internet connection."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars": 137687,
+      "forks": 26683,
+      "todayStars": 173,
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "aiSummary": {
+        "summary": "llama.cpp 是一个基于 C++ 的高性能 LLM 推理库，旨在最小化设置并提供最先进的性能。它支持本地和云端硬件，提供 CLI 工具、API 服务器等功能，并兼容多种模型格式。项目基于 ggml 构建，支持多 GPU、Docker 和 Android 平台，适合在资源受限设备上运行大语言模型。",
+        "summary_en": "High-performance LLM inference engine built in C++ for local and cloud deployment.",
+        "techStack": [
+          "C++",
+          "ggml",
+          "cpp-httplib",
+          "stb",
+          "nlohmann/json"
+        ],
+        "useCase": "在本地或云端硬件上运行大语言模型（LLM）和多媒体语言模型（MLLM）推理。",
+        "useCase_en": "Deploy state-of-the-art large language models on consumer hardware via CLI or API."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21936,
+      "forks": 2764,
+      "todayStars": 274,
+      "url": "https://github.com/cursor/plugins",
+      "aiSummary": {
+        "summary": "该项目是 Cursor IDE 的官方插件仓库，包含教学、持续学习、团队协作、代码审查、自动化工具等多种插件。它提供了构建 Cursor 应用的 TypeScript SDK，支持代理兼容性检查、文档渲染、PR 审查画布等功能，旨在提升开发效率和代码质量。",
+        "summary_en": "Official plugins and specifications for the Cursor AI editor to enhance development workflows and agent automation.",
+        "techStack": [
+          "TypeScript",
+          "CLI",
+          "SDK"
+        ],
+        "useCase": "适用于需要增强 Cursor IDE 开发体验、自动化工作流及 AI 代理管理的场景。",
+        "useCase_en": "Provides official plugins and specifications to extend Cursor's capabilities for team workflows, code reviews, and agent"
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 18350,
+      "forks": 1344,
+      "todayStars": 964,
+      "url": "https://github.com/thesysdev/openui",
+      "aiSummary": {
+        "summary": "OpenUI 是一个全栈、框架无关的生成式 UI 框架，基于紧凑的流式语言 OpenUI Lang。它支持 React、Vue、Svelte 和 Angular，提供内置组件库和聊天界面，能显著减少 token 使用量。通过组件库生成提示并实现流式渲染，为 AI 生成结构化界面提供了标准解决方案。",
+        "summary_en": "OpenUI is a framework-agnostic Generative UI framework using a compact streaming language to render structured UI.",
+        "techStack": [
+          "TypeScript",
+          "React",
+          "Vue",
+          "Svelte",
+          "Angular"
+        ],
+        "useCase": "构建 AI 助手、Copilot 或具有流式 UI 生成功能的交互式产品",
+        "useCase_en": "Create streaming-first, AI-generated user interfaces for chatbots and apps using a compact language."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 77387,
+      "forks": 12101,
+      "todayStars": 397,
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "aiSummary": {
+        "summary": "这是一个开源项目，旨在通过路由技术免费使用 Claude Code、Codex 等多种 AI 编码模型。它支持 12 种工具集成（如 VS Code、终端），允许用户通过 Anthropic、OpenAI 等多种 API 获取超过 13 亿免费令牌，并提供语音支持和高可靠性功能，帮助开发者以低成本进行高效编程。",
+        "summary_en": "Routes AI models like Claude Code through various APIs to provide free access.",
+        "techStack": [
+          "Python",
+          "Anthropic API",
+          "OpenAI API",
+          "VS Code"
+        ],
+        "useCase": "开发者希望在终端、IDE 或浏览器中免费使用 Claude Code 等高级 AI 编码助手。",
+        "useCase_en": "Access free AI coding models via terminal, IDE, or browser using this routing tool."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2420,
+      "forks": 308,
+      "todayStars": 14,
+      "url": "https://github.com/figma/mcp-server-guide",
+      "aiSummary": {
+        "summary": "这是一个关于 Figma MCP 服务器的使用指南，旨在将 Figma 设计文件直接集成到 AI 工作流中。项目提供 Python 实现，支持 AI 代理从 Figma 生成代码、写入画布（创建/修改组件/变量）、生成占位图及提取设计上下文。目前处于 Beta 阶段，部分功能（如写入画布）免费，但需注意速率限制。",
+        "summary_en": "A guide for the Figma MCP server, enabling AI agents to generate code and modify designs.",
+        "techStack": [
+          "Python",
+          "MCP"
+        ],
+        "useCase": "适用于需要将 Figma 设计直接转化为代码，或利用 AI 代理自动化设计修改与上下文提取的产品团队。",
+        "useCase_en": "Developers use this guide to integrate the Figma MCP server with AI agents to generate code and modify designs."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61038,
+      "forks": 5046,
+      "todayStars": 345,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "aiSummary": {
+        "summary": "这是一个为 AI 编码助手提供的 Chrome DevTools MCP 服务器和 CLI。它利用 Puppeteer 让 AI 控制和检查实时 Chrome 浏览器，提供性能分析、高级调试（网络、截图、控制台）以及可靠的自动化操作，支持 Claude、Cursor 等助手进行深度开发。",
+        "summary_en": "An MCP server enabling AI coding agents to control and debug Chrome browsers using Puppeteer.",
+        "techStack": [
+          "TypeScript",
+          "Puppeteer",
+          "MCP",
+          "Chrome DevTools"
+        ],
+        "useCase": "适用于 AI 编码助手进行浏览器自动化、网页性能分析与深度调试。",
+        "useCase_en": "Provides AI coding assistants with tools to automate browser interactions, debug web applications, and analyze performan"
+      }
+    },
+    {
+      "index": 12,
+      "fullName": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars": 134957,
+      "forks": 14838,
+      "todayStars": 1600,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "aiSummary": {
+        "summary": "这是一个由开发者网站分析整理的 DESIGN.md 文件集合。DESIGN.md 是一种纯文本设计文档，AI 代理通过读取它可以生成视觉一致的 UI。该项目无需 Figma 导出或特殊工具，旨在帮助开发者利用 AI 快速构建高质量界面。",
+        "summary_en": "A curated collection of DESIGN.md files extracted from popular design systems to help AI agents generate consistent UI.",
+        "techStack": [
+          "Markdown"
+        ],
+        "useCase": "用于 AI 编码代理生成与特定品牌设计语言保持一致的 UI 界面。",
+        "useCase_en": "Developers use pre-analyzed DESIGN.md files to instruct AI coding agents in generating visually consistent UI components"
+      }
+    },
+    {
+      "index": 13,
+      "fullName": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3298,
+      "forks": 7360,
+      "todayStars": 167,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "aiSummary": {
+        "summary": "这是一个基于 WhatsApp Business API 的开源自托管 CRM 模板。它提供共享收件箱、销售管道、广播消息和无代码自动化功能。支持 AI 回复助手，数据存储在用户的 Supabase 项目中，采用 MIT 许可证，适合企业自主部署。",
+        "summary_en": "MIT-licensed self-hosted CRM template for WhatsApp featuring shared inbox, pipelines, and no-code automations.",
+        "techStack": [
+          "TypeScript",
+          "Supabase",
+          "OpenAI/Anthropic"
+        ],
+        "useCase": "适合需要使用 WhatsApp 进行客户管理、销售跟进及自动化营销的企业或个人。",
+        "useCase_en": "A self-hosted CRM for managing WhatsApp conversations, sales pipelines, and customer data."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-06T03:49:07.836Z",
+    "duration": "252s",
+    "version": "1.0.0"
+  }
+}

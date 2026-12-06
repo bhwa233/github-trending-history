@@ -70,23 +70,26 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-04 | **成功**: 11 | **失败**: 0
+**最后更新**: 2026-12-05 | **成功**: 14 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 339.7k | 694 | 这是一个为 AI 编程助手（如 Claude、Copilot 等）提供的小型、可组合技能集合。旨在帮助工程师进行真实的工程开发，而非简单的“氛围编码”。这些技能基于多年的工程经验设计，支持多种模型，用户可以通过插件轻松安装并自定义，以提升开发效率和代码质量。 |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 91.1k | 49 | Bitcoin Core 是比特币的去中心化网络核心节点软件，使用 C++ 编写。它负责连接 P2P 网络，下载并验证区块链数据，同时提供钱包功能和可选的图形界面。项目采用 MIT 许可证，强调安全性和严格的测试流程，是比特币生态中最核心的软件之一。 |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 17.3k | 231 | OpenUI 是一个全栈、框架无关的生成式 UI 框架，核心是 OpenUI Lang 语言。它支持 React、Vue、Svelte 和 Angular，通过流式渲染实现高效的 UI 生成。项目提供内置组件库，能从组件生成提示词，支持聊天界面和复杂交互应用，比 JSON 更节省 token。 |
-| 4 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | ... | Python | 20.5k | 297 | OpenWorker 是一个桌面 AI 助手及 Harness SDK，支持使用本地或云端模型安全地执行研究、代码编写与审查等任务。它利用 NVIDIA OpenShell 沙箱确保安全，支持 macOS 和 Windows。开发者可使用 TypeScript 或 Rust SDK 构建自定义代理应用，处理代理循环、工具调用及审批流程。 |
-| 5 | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 🎓 Um caminho para a educação autodidata em Ciênci... | - | 21.3k | 59 | 这是一个巴西的计算机科学自学课程项目。它基于开放教育资源，提供结构化的课程大纲，专注于基础概念而非特定技术。旨在帮助自律的学生通过社区支持获得高质量的计算机科学教育。 |
-| 6 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | A lightweight, LXC-like container runtime for Andr... | Kotlin | 3.1k | 135 | Droidspaces 是一个轻量级的 LXC 风格容器运行时，支持在 Android 和 Linux 上原生运行完整的 Linux 发行版。它无需模拟或虚拟机，性能无损耗，支持 systemd、网络（NAT/网关）、GPU 加速及嵌套容器。 |
-| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 7.3k | 28 | Decepticon 是一个基于 Python 的自主红队黑客代理，支持 Docker 部署及云托管。它集成了 LiteLLM、Neo4j 等管理组件，并能按需启动 BloodHound、Sliver 等工具。用户通过交互式 CLI 进行操作，利用多种 AI 模型自动化执行渗透测试流程。 |
-| 8 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 31.4k | 66 | Infisical 是一个开源的安全基础设施平台，旨在为团队提供统一的密钥、证书和特权访问管理。它支持跨环境集中管理、版本控制、自动轮换以及与 Kubernetes 等工具的集成，同时具备代码库扫描功能以防止密钥泄露。其目标是让开发者也能轻松使用安全工具，提升开发体验。 |
-| 9 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins... | TypeScript | 21.7k | 279 | 该项目是 Cursor 编辑器的官方插件集合，包含教学、持续学习、团队协作、代码审查、文档渲染等多种开发工具。它提供了插件开发规范、SDK 以及用于 AI 代理的 CLI 模式，旨在提升开发效率、自动化工作流并支持团队协作。 |
-| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 60.7k | 158 | 该项目为 AI 编码代理提供 Chrome DevTools MCP 服务器和 CLI，允许代理控制实时浏览器。支持通过 Puppeteer 进行自动化操作，利用 Chrome DevTools 进行性能分析、网络调试、截图及控制台检查，适用于 Claude、Cursor 等工具。 |
-| 11 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents: Towards Agentic Finance Research... | TypeScript | 125.2k | 215 | 这是一个基于 TypeScript 的 CLI 工具，旨在实现代理式金融研究。用户通过输入问题，利用多种 AI 模型获取专业分析。系统包含主代理和专家代理（股票、宏观、量化、风险），能处理财报、估值、新闻等数据，生成带来源的答案和 PDF 报告。支持计划模式和多种导出功能。 |
+| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 32.0k | 499 | Infisical 是一个开源安全基础设施平台，旨在让安全工具对开发者更友好。它提供集中化的密钥、证书和特权访问管理，支持版本控制、自动轮换、动态生成及密钥扫描防护。通过 Kubernetes Operator 和 Agent，它能无缝集成到应用中，确保敏感信息的安全。 |
+| 2 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SS... | Python | 24.5k | 81 | oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器。它支持连续批处理和分层 KV 缓存（内存+SSD），确保上下文持久化。通过 macOS 菜单栏管理，提供便捷的本地大模型运行体验，适合日常编程和复杂任务。 |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion model... | Python | 81.3k | 181 | Unsloth 是一款本地桌面应用，用于运行和训练 LLM 及扩散模型。支持多 GPU、NVIDIA/AMD/Intel 硬件及多种前沿模型（如 Qwen4、DeepSeek、Gemma 4）。提供 Agents 工具、浏览器自动化、RAG、远程访问及 OpenAI 兼容 API 等功能，旨在简化本地 AI 模型的部署与微调流程。 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 340.6k | 1.1k | 该项目为 Claude、Copilot 等 AI 编程助手提供了一套实用的工程技能。它通过可组合、可定制的脚本和提示词，帮助开发者进行“真正的工程”而非“氛围编码”，旨在提升代码质量和开发效率。 |
+| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 91.3k | 307 | Bitcoin Core 是比特币的去中心化 P2P 网络核心软件。它负责下载和验证区块链数据，包含完整的比特币钱包和可选的图形用户界面。项目采用 MIT 开源协议，代码经过严格测试，是比特币网络的基础设施。 |
+| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click ... | C++ | 52.1k | 804 | Strata 是一个开源的 C++ AI 推理引擎，旨在让用户在消费级硬件上轻松运行大语言模型。它支持 Windows、Linux 和 Mac，兼容 Intel、AMD、Nvidia 和 Apple 硬件。项目提供一键安装，支持聊天、代码编写和图像处理，并集成了 Unsloth、ISTA-DASLab 等多种模型提供商的量化模型。 |
+| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++... | C++ | 137.7k | 173 | llama.cpp 是一个基于 C++ 的高性能 LLM 推理库，旨在最小化设置并提供最先进的性能。它支持本地和云端硬件，提供 CLI 工具、API 服务器等功能，并兼容多种模型格式。项目基于 ggml 构建，支持多 GPU、Docker 和 Android 平台，适合在资源受限设备上运行大语言模型。 |
+| 8 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins... | TypeScript | 21.9k | 274 | 该项目是 Cursor IDE 的官方插件仓库，包含教学、持续学习、团队协作、代码审查、自动化工具等多种插件。它提供了构建 Cursor 应用的 TypeScript SDK，支持代理兼容性检查、文档渲染、PR 审查画布等功能，旨在提升开发效率和代码质量。 |
+| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 18.4k | 964 | OpenUI 是一个全栈、框架无关的生成式 UI 框架，基于紧凑的流式语言 OpenUI Lang。它支持 React、Vue、Svelte 和 Angular，提供内置组件库和聊天界面，能显著减少 token 使用量。通过组件库生成提示并实现流式渲染，为 AI 生成结构化界面提供了标准解决方案。 |
+| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, a... | Python | 77.4k | 397 | 这是一个开源项目，旨在通过路由技术免费使用 Claude Code、Codex 等多种 AI 编码模型。它支持 12 种工具集成（如 VS Code、终端），允许用户通过 Anthropic、OpenAI 等多种 API 获取超过 13 亿免费令牌，并提供语音支持和高可靠性功能，帮助开发者以低成本进行高效编程。 |
+| 11 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | A guide on how to use the Figma MCP server... | Python | 2.4k | 14 | 这是一个关于 Figma MCP 服务器的使用指南，旨在将 Figma 设计文件直接集成到 AI 工作流中。项目提供 Python 实现，支持 AI 代理从 Figma 生成代码、写入画布（创建/修改组件/变量）、生成占位图及提取设计上下文。目前处于 Beta 阶段，部分功能（如写入画布）免费，但需注意速率限制。 |
+| 12 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 61.0k | 345 | 这是一个为 AI 编码助手提供的 Chrome DevTools MCP 服务器和 CLI。它利用 Puppeteer 让 AI 控制和检查实时 Chrome 浏览器，提供性能分析、高级调试（网络、截图、控制台）以及可靠的自动化操作，支持 Claude、Cursor 等助手进行深度开发。 |
+| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popula... | - | 135.0k | 1.6k | 这是一个由开发者网站分析整理的 DESIGN.md 文件集合。DESIGN.md 是一种纯文本设计文档，AI 代理通过读取它可以生成视觉一致的 UI。该项目无需 Figma 导出或特殊工具，旨在帮助开发者利用 AI 快速构建高质量界面。 |
+| 14 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared i... | TypeScript | 3.3k | 167 | 这是一个基于 WhatsApp Business API 的开源自托管 CRM 模板。它提供共享收件箱、销售管道、广播消息和无代码自动化功能。支持 AI 回复助手，数据存储在用户的 Supabase 项目中，采用 MIT 许可证，适合企业自主部署。 |
 
-[查看完整数据](api/github/2026-12-04.json)
+[查看完整数据](api/github/2026-12-05.json)
 <!-- END GITHUB TRENDING -->
 
 
