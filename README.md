@@ -70,26 +70,24 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-05 | **成功**: 14 | **失败**: 0
+**最后更新**: 2026-12-06 | **成功**: 12 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 32.0k | 499 | Infisical 是一个开源安全基础设施平台，旨在让安全工具对开发者更友好。它提供集中化的密钥、证书和特权访问管理，支持版本控制、自动轮换、动态生成及密钥扫描防护。通过 Kubernetes Operator 和 Agent，它能无缝集成到应用中，确保敏感信息的安全。 |
-| 2 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SS... | Python | 24.5k | 81 | oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器。它支持连续批处理和分层 KV 缓存（内存+SSD），确保上下文持久化。通过 macOS 菜单栏管理，提供便捷的本地大模型运行体验，适合日常编程和复杂任务。 |
-| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion model... | Python | 81.3k | 181 | Unsloth 是一款本地桌面应用，用于运行和训练 LLM 及扩散模型。支持多 GPU、NVIDIA/AMD/Intel 硬件及多种前沿模型（如 Qwen4、DeepSeek、Gemma 4）。提供 Agents 工具、浏览器自动化、RAG、远程访问及 OpenAI 兼容 API 等功能，旨在简化本地 AI 模型的部署与微调流程。 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 340.6k | 1.1k | 该项目为 Claude、Copilot 等 AI 编程助手提供了一套实用的工程技能。它通过可组合、可定制的脚本和提示词，帮助开发者进行“真正的工程”而非“氛围编码”，旨在提升代码质量和开发效率。 |
-| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 91.3k | 307 | Bitcoin Core 是比特币的去中心化 P2P 网络核心软件。它负责下载和验证区块链数据，包含完整的比特币钱包和可选的图形用户界面。项目采用 MIT 开源协议，代码经过严格测试，是比特币网络的基础设施。 |
-| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click ... | C++ | 52.1k | 804 | Strata 是一个开源的 C++ AI 推理引擎，旨在让用户在消费级硬件上轻松运行大语言模型。它支持 Windows、Linux 和 Mac，兼容 Intel、AMD、Nvidia 和 Apple 硬件。项目提供一键安装，支持聊天、代码编写和图像处理，并集成了 Unsloth、ISTA-DASLab 等多种模型提供商的量化模型。 |
-| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++... | C++ | 137.7k | 173 | llama.cpp 是一个基于 C++ 的高性能 LLM 推理库，旨在最小化设置并提供最先进的性能。它支持本地和云端硬件，提供 CLI 工具、API 服务器等功能，并兼容多种模型格式。项目基于 ggml 构建，支持多 GPU、Docker 和 Android 平台，适合在资源受限设备上运行大语言模型。 |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins... | TypeScript | 21.9k | 274 | 该项目是 Cursor IDE 的官方插件仓库，包含教学、持续学习、团队协作、代码审查、自动化工具等多种插件。它提供了构建 Cursor 应用的 TypeScript SDK，支持代理兼容性检查、文档渲染、PR 审查画布等功能，旨在提升开发效率和代码质量。 |
-| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 18.4k | 964 | OpenUI 是一个全栈、框架无关的生成式 UI 框架，基于紧凑的流式语言 OpenUI Lang。它支持 React、Vue、Svelte 和 Angular，提供内置组件库和聊天界面，能显著减少 token 使用量。通过组件库生成提示并实现流式渲染，为 AI 生成结构化界面提供了标准解决方案。 |
-| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, a... | Python | 77.4k | 397 | 这是一个开源项目，旨在通过路由技术免费使用 Claude Code、Codex 等多种 AI 编码模型。它支持 12 种工具集成（如 VS Code、终端），允许用户通过 Anthropic、OpenAI 等多种 API 获取超过 13 亿免费令牌，并提供语音支持和高可靠性功能，帮助开发者以低成本进行高效编程。 |
-| 11 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | A guide on how to use the Figma MCP server... | Python | 2.4k | 14 | 这是一个关于 Figma MCP 服务器的使用指南，旨在将 Figma 设计文件直接集成到 AI 工作流中。项目提供 Python 实现，支持 AI 代理从 Figma 生成代码、写入画布（创建/修改组件/变量）、生成占位图及提取设计上下文。目前处于 Beta 阶段，部分功能（如写入画布）免费，但需注意速率限制。 |
-| 12 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 61.0k | 345 | 这是一个为 AI 编码助手提供的 Chrome DevTools MCP 服务器和 CLI。它利用 Puppeteer 让 AI 控制和检查实时 Chrome 浏览器，提供性能分析、高级调试（网络、截图、控制台）以及可靠的自动化操作，支持 Claude、Cursor 等助手进行深度开发。 |
-| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popula... | - | 135.0k | 1.6k | 这是一个由开发者网站分析整理的 DESIGN.md 文件集合。DESIGN.md 是一种纯文本设计文档，AI 代理通过读取它可以生成视觉一致的 UI。该项目无需 Figma 导出或特殊工具，旨在帮助开发者利用 AI 快速构建高质量界面。 |
-| 14 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared i... | TypeScript | 3.3k | 167 | 这是一个基于 WhatsApp Business API 的开源自托管 CRM 模板。它提供共享收件箱、销售管道、广播消息和无代码自动化功能。支持 AI 回复助手，数据存储在用户的 Supabase 项目中，采用 MIT 许可证，适合企业自主部署。 |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click ... | C++ | 54.4k | 1.2k | Strata 是一个开源的 C++ 推理引擎，旨在让用户在消费级硬件（Windows/Linux/Mac）上轻松运行大 AI 模型。它支持 Intel、AMD、Nvidia 和 Apple 硬件，提供一键安装，无需账号。项目支持多种主流模型（如 Qwen、Tencent Hy4 等），并兼容多种量化格式，以适应不同的显存和内存配置，实现本地化 AI 体验。 |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 91.8k | 276 | Bitcoin Core 是比特币的核心实现，使用 C++ 编写。它连接到比特币 P2P 网络以下载和验证区块及交易，包含钱包和可选的图形界面。该项目采用 MIT 许可证，是安全关键型项目，强调严格的代码审查和自动化测试。 |
+| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | ... | Python | 21.5k | 427 | OpenWorker 是一个桌面应用和 Harness SDK，旨在通过 AI 助手提升日常工作效率。桌面应用支持本地模型（如 Ollama）和云端模型，具备权限控制和沙箱安全机制，可执行代码审查等任务。SDK 允许开发者构建自己的代理应用，支持 TypeScript 和 Rust 引擎，处理代理循环、工具调用和流式传输。 |
+| 4 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SS... | Python | 24.8k | 306 | oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器。它支持持续批处理和分层 KV 缓存（内存+SSD），确保上下文持久化。通过 macOS 菜单栏管理，支持 MCP 协议，适合本地编码和生产力工作。 |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackw... | C++ | 3.5k | 304 | Basalt 是一个专为 NVIDIA Blackwell GPU 优化的本地大语言模型推理引擎。它支持 Qwen、DeepSeek、Gemma 等多种模型，能够处理 MoE 架构模型，将专家模型卸载到系统内存中，并提供 OpenAI 和 Anthropic API 兼容性。 |
+| 6 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 32.7k | 702 | Infisical 是一个开源的安全基础设施平台，旨在统一管理应用密钥、证书、特权访问和 AI 代理权限。它提供密钥管理、版本控制、轮换、动态密钥生成以及密钥扫描等功能，支持 GitHub、Vercel、AWS 等平台同步，并拥有 Kubernetes Operator 和 Agent。其目标是让安全工具更易访问，提升开发者体验。 |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 61.4k | 405 | chrome-devtools-mcp 是一个 MCP 服务器和 CLI，允许 AI 编码代理控制实时 Chrome 浏览器。它提供性能洞察、高级调试（网络、截图、控制台）以及基于 Puppeteer 的可靠自动化，支持 Claude、Cursor 等工具进行深度调试和性能分析。 |
+| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem ... | Python | 7.5k | 2.7k | 这是一个基于 Python 的 Agent 技能，旨在将任何流程或想法转化为 ICM（可解释上下文方法论）工作区。它支持 Build 和 Restructure 两种模式，通过文件夹结构代替代码编排，使人类能直观查看系统状态，适用于 Codex、Claude Code 等多种代理框架。 |
+| 9 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion model... | Python | 81.7k | 476 | Unsloth 是一款跨平台的本地桌面应用，旨在运行和训练大语言模型及扩散模型。支持 NVIDIA、AMD、Intel 等多种硬件及多 GPU 设置。提供工具调用、沙箱隔离、RAG 检索增强、远程访问及 OpenAI 兼容 API，支持 Qwen4、DeepSeek-V4.1、Gemma 4 等主流模型。 |
+| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 19.5k | 1.1k | OpenUI 是一个全栈、框架无关的生成式 UI 框架。它基于紧凑的流式语言 OpenUI Lang，支持 React、Vue、Svelte 和 Angular，内置组件库。相比 JSON 可减少 67% 令牌使用，支持从组件库生成提示并渐进式渲染，非常适合构建 AI 聊天界面和交互式应用。 |
+| 11 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared i... | TypeScript | 3.6k | 357 | 这是一个基于 WhatsApp Business API 的开源自托管 CRM 系统。提供共享收件箱、联系人管理、销售管道看板、广播消息及无代码自动化功能。支持集成 OpenAI/Anthropic 进行 AI 回复，数据存储在 Supabase，完全免费且开源。 |
+| 12 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 7.9k | 73 | Decepticon 是一个自主红队黑客代理，目前提供基于 Docker 的 CLI/TUI 工具。它集成了 BloodHound、Sliver 等安全工具，利用 LangGraph 和大模型实现自动化渗透测试与规划。项目正在向 Rust 迁移以开发桌面应用，现有版本仍可本地运行。 |
 
-[查看完整数据](api/github/2026-12-05.json)
+[查看完整数据](api/github/2026-12-06.json)
 <!-- END GITHUB TRENDING -->
 
 

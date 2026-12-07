@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-06",
+  "since": "daily",
+  "totalRepos": 12,
+  "successCount": 12,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 54398,
+      "forks": 6264,
+      "todayStars": 1170,
+      "url": "https://github.com/Niko1221/Strata",
+      "aiSummary": {
+        "summary": "Strata 是一个开源的 C++ 推理引擎，旨在让用户在消费级硬件（Windows/Linux/Mac）上轻松运行大 AI 模型。它支持 Intel、AMD、Nvidia 和 Apple 硬件，提供一键安装，无需账号。项目支持多种主流模型（如 Qwen、Tencent Hy4 等），并兼容多种量化格式，以适应不同的显存和内存配置，实现本地化 AI 体验。",
+        "summary_en": "Open-source C++ inference engine enabling local AI model execution on consumer hardware.",
+        "techStack": [
+          "C++",
+          "Windows",
+          "Linux",
+          "macOS",
+          "Apple Silicon"
+        ],
+        "useCase": "在本地消费级硬件上运行大语言模型和图像模型，实现隐私安全的 AI 聊天、编程和图像处理。",
+        "useCase_en": "Run powerful AI models locally on consumer hardware for chat, coding, and image processing."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91784,
+      "forks": 39731,
+      "todayStars": 276,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "aiSummary": {
+        "summary": "Bitcoin Core 是比特币的核心实现，使用 C++ 编写。它连接到比特币 P2P 网络以下载和验证区块及交易，包含钱包和可选的图形界面。该项目采用 MIT 许可证，是安全关键型项目，强调严格的代码审查和自动化测试。",
+        "summary_en": "Full-node implementation of Bitcoin written in C++ that validates the blockchain and manages a wallet.",
+        "techStack": [
+          "C++",
+          "Python"
+        ],
+        "useCase": "比特币全节点运行、钱包服务及区块链开发",
+        "useCase_en": "Individuals and businesses run this software to validate the Bitcoin network and manage a secure wallet."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 21504,
+      "forks": 3158,
+      "todayStars": 427,
+      "url": "https://github.com/andrewyng/openworker",
+      "aiSummary": {
+        "summary": "OpenWorker 是一个桌面应用和 Harness SDK，旨在通过 AI 助手提升日常工作效率。桌面应用支持本地模型（如 Ollama）和云端模型，具备权限控制和沙箱安全机制，可执行代码审查等任务。SDK 允许开发者构建自己的代理应用，支持 TypeScript 和 Rust 引擎，处理代理循环、工具调用和流式传输。",
+        "summary_en": "An AI-powered desktop application and SDK for automating work tasks and building agentic applications.",
+        "techStack": [
+          "Python",
+          "Rust",
+          "TypeScript"
+        ],
+        "useCase": "为日常办公提供 AI 助手，或为开发者提供构建代理应用的 SDK。",
+        "useCase_en": "Automate daily work tasks like research and code review using an AI coworker or build custom agentic applications."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24807,
+      "forks": 2440,
+      "todayStars": 306,
+      "url": "https://github.com/jundot/omlx",
+      "aiSummary": {
+        "summary": "oMLX 是专为 Apple Silicon 优化的 LLM 推理服务器。它支持持续批处理和分层 KV 缓存（内存+SSD），确保上下文持久化。通过 macOS 菜单栏管理，支持 MCP 协议，适合本地编码和生产力工作。",
+        "summary_en": "An Apple Silicon LLM inference server featuring continuous batching and tiered SSD caching, managed from the macOS menu bar.",
+        "techStack": [
+          "Python",
+          "macOS",
+          "LLM Inference",
+          "MCP"
+        ],
+        "useCase": "在 Mac 上本地运行大语言模型进行编码和日常任务",
+        "useCase_en": "To run local LLMs on Apple Silicon with persistent context caching and easy management."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3526,
+      "forks": 644,
+      "todayStars": 304,
+      "url": "https://github.com/jesdga95/basalt",
+      "aiSummary": {
+        "summary": "Basalt 是一个专为 NVIDIA Blackwell GPU 优化的本地大语言模型推理引擎。它支持 Qwen、DeepSeek、Gemma 等多种模型，能够处理 MoE 架构模型，将专家模型卸载到系统内存中，并提供 OpenAI 和 Anthropic API 兼容性。",
+        "summary_en": "A local inference engine for large language models optimized specifically for NVIDIA Blackwell hardware.",
+        "techStack": [
+          "C++",
+          "CUDA",
+          "CMake",
+          "NVIDIA Blackwell GPU",
+          "OpenAI API"
+        ],
+        "useCase": "在 NVIDIA Blackwell 硬件上部署和运行高性能、低延迟的本地大模型推理服务。",
+        "useCase_en": "Run large language models locally on Blackwell GPUs, offloading experts to system RAM when needed."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32665,
+      "forks": 2812,
+      "todayStars": 702,
+      "url": "https://github.com/Infisical/infisical",
+      "aiSummary": {
+        "summary": "Infisical 是一个开源的安全基础设施平台，旨在统一管理应用密钥、证书、特权访问和 AI 代理权限。它提供密钥管理、版本控制、轮换、动态密钥生成以及密钥扫描等功能，支持 GitHub、Vercel、AWS 等平台同步，并拥有 Kubernetes Operator 和 Agent。其目标是让安全工具更易访问，提升开发者体验。",
+        "summary_en": "Open-source platform for securely managing secrets, certificates, and privileged access.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合开发团队用于统一管理应用密钥、证书及特权访问，提升安全性与开发效率。",
+        "useCase_en": "Centralize and secure application secrets, certificates, and privileged access for development teams."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61413,
+      "forks": 5109,
+      "todayStars": 405,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "aiSummary": {
+        "summary": "chrome-devtools-mcp 是一个 MCP 服务器和 CLI，允许 AI 编码代理控制实时 Chrome 浏览器。它提供性能洞察、高级调试（网络、截图、控制台）以及基于 Puppeteer 的可靠自动化，支持 Claude、Cursor 等工具进行深度调试和性能分析。",
+        "summary_en": "Enables AI coding assistants to control and inspect live Chrome browsers via MCP and Puppeteer.",
+        "techStack": [
+          "TypeScript",
+          "Puppeteer",
+          "MCP"
+        ],
+        "useCase": "适用于 AI 编码助手进行浏览器自动化、深度调试和性能分析。",
+        "useCase_en": "Allows AI coding agents like Claude and Copilot to automate browser actions and debug web applications."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7501,
+      "forks": 665,
+      "todayStars": 2723,
+      "url": "https://github.com/RinDig/icm-architect",
+      "aiSummary": {
+        "summary": "这是一个基于 Python 的 Agent 技能，旨在将任何流程或想法转化为 ICM（可解释上下文方法论）工作区。它支持 Build 和 Restructure 两种模式，通过文件夹结构代替代码编排，使人类能直观查看系统状态，适用于 Codex、Claude Code 等多种代理框架。",
+        "summary_en": "An agent skill that converts processes into ICM workspaces using folder structures.",
+        "techStack": [
+          "Python"
+        ],
+        "useCase": "用于将复杂流程转化为可视化的文件夹结构，或重构现有代码库以实现结构化的代理架构。",
+        "useCase_en": "Design processes into ICM workspaces or restructure existing folders into agent architectures."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81743,
+      "forks": 7748,
+      "todayStars": 476,
+      "url": "https://github.com/unslothai/unsloth",
+      "aiSummary": {
+        "summary": "Unsloth 是一款跨平台的本地桌面应用，旨在运行和训练大语言模型及扩散模型。支持 NVIDIA、AMD、Intel 等多种硬件及多 GPU 设置。提供工具调用、沙箱隔离、RAG 检索增强、远程访问及 OpenAI 兼容 API，支持 Qwen4、DeepSeek-V4.1、Gemma 4 等主流模型。",
+        "summary_en": "Unsloth is a desktop application for running and training local AI models, including LLMs and diffusion models, on various hardware.",
+        "techStack": [
+          "Python",
+          "CUDA/Vulkan",
+          "MLX"
+        ],
+        "useCase": "本地部署和微调大语言模型及图像生成模型",
+        "useCase_en": "A desktop application for running and training local AI models, including LLMs and diffusion models, on various hardware"
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19514,
+      "forks": 1450,
+      "todayStars": 1056,
+      "url": "https://github.com/thesysdev/openui",
+      "aiSummary": {
+        "summary": "OpenUI 是一个全栈、框架无关的生成式 UI 框架。它基于紧凑的流式语言 OpenUI Lang，支持 React、Vue、Svelte 和 Angular，内置组件库。相比 JSON 可减少 67% 令牌使用，支持从组件库生成提示并渐进式渲染，非常适合构建 AI 聊天界面和交互式应用。",
+        "summary_en": "OpenUI is a framework-agnostic Generative UI framework using a compact streaming language to render structured UI.",
+        "techStack": [
+          "TypeScript",
+          "React",
+          "Vue",
+          "Svelte",
+          "Angular"
+        ],
+        "useCase": "适用于构建 AI 驱动的聊天界面、Copilot（副驾驶）及交互式产品流程。",
+        "useCase_en": "Create framework-agnostic generative UI applications and chat interfaces using a compact streaming language."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3637,
+      "forks": 7491,
+      "todayStars": 357,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "aiSummary": {
+        "summary": "这是一个基于 WhatsApp Business API 的开源自托管 CRM 系统。提供共享收件箱、联系人管理、销售管道看板、广播消息及无代码自动化功能。支持集成 OpenAI/Anthropic 进行 AI 回复，数据存储在 Supabase，完全免费且开源。",
+        "summary_en": "Self-hostable CRM template for WhatsApp featuring shared inbox, sales pipelines, and no-code automations.",
+        "techStack": [
+          "TypeScript",
+          "Supabase",
+          "WhatsApp Business API",
+          "OpenAI/Anthropic"
+        ],
+        "useCase": "适用于需要自托管 WhatsApp 客户关系管理、销售管道及自动化客服的企业或团队。",
+        "useCase_en": "A self-hosted CRM solution for managing WhatsApp Business communications and sales pipelines."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7938,
+      "forks": 1587,
+      "todayStars": 73,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "aiSummary": {
+        "summary": "Decepticon 是一个自主红队黑客代理，目前提供基于 Docker 的 CLI/TUI 工具。它集成了 BloodHound、Sliver 等安全工具，利用 LangGraph 和大模型实现自动化渗透测试与规划。项目正在向 Rust 迁移以开发桌面应用，现有版本仍可本地运行。",
+        "summary_en": "An autonomous Red Team hacking agent that automates penetration testing workflows using Docker and AI.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "LangGraph",
+          "LiteLLM",
+          "PostgreSQL"
+        ],
+        "useCase": "适用于红队演练和自动化渗透测试场景",
+        "useCase_en": "Automate red team operations and penetration testing workflows using an AI-driven agent."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-07T04:10:52.972Z",
+    "duration": "319s",
+    "version": "1.0.0"
+  }
+}
