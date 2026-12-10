@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-10",
+  "since": "daily",
+  "totalRepos": 12,
+  "successCount": 12,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 21069,
+      "forks": 1984,
+      "todayStars": 265,
+      "url": "https://github.com/langbot-app/LangBot",
+      "aiSummary": {
+        "summary": "LangBot 是一个生产级的多平台 AI 机器人开发平台，支持 Discord、Slack、微信等主流 IM 平台。它集成了多种大模型（如 GPT、DeepSeek），提供可视化工作流编排、RAG 知识库、插件系统及 Web 管理面板，旨在帮助企业快速构建智能对话代理。",
+        "summary_en": "A production-grade open-source platform for building AI-powered instant messaging bots across various platforms.",
+        "techStack": [
+          "Python",
+          "LLM (GPT, DeepSeek, Claude, GLM等)",
+          "可视化工作流",
+          "插件生态"
+        ],
+        "useCase": "快速构建跨平台的企业级智能客服机器人及自动化工作流",
+        "useCase_en": "Build intelligent agents for instant messaging platforms like Discord and Slack using large language models."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 15643,
+      "forks": 1293,
+      "todayStars": 1598,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "aiSummary": {
+        "summary": "Magnitude 是一个用 Rust 编写的开源推理引擎，旨在让普通电脑运行大型 AI 模型。它通过将模型分布在 GPU、内存和 SSD 上，支持 Apple Silicon、NVIDIA、AMD 等多种硬件。该引擎针对稀疏 MoE 模型进行了优化，支持并发代理，无需 Token 费用且完全本地运行。",
+        "summary_en": "An open-source inference engine that runs large AI models across GPU, RAM, and SSD on everyday hardware.",
+        "techStack": [
+          "Rust",
+          "CUDA",
+          "Metal",
+          "ROCm"
+        ],
+        "useCase": "在本地硬件上运行大型开源 AI 模型，支持跨平台部署。",
+        "useCase_en": "Run powerful open-source AI models on everyday computers by distributing them across available hardware."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 35632,
+      "forks": 2448,
+      "todayStars": 114,
+      "url": "https://github.com/mksglu/context-mode",
+      "aiSummary": {
+        "summary": "这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它在本地沙箱运行工作，利用 SQLite FTS5 索引输出，仅返回代理请求的部分。支持 11 个编码代理，零遥测，上下文回复大小减少 99%。",
+        "summary_en": "A local plugin that indexes tool outputs in SQLite to reduce context window usage for coding agents.",
+        "techStack": [
+          "JavaScript",
+          "SQLite FTS5",
+          "Local Sandbox"
+        ],
+        "useCase": "用于需要节省上下文窗口空间并保持数据隐私的编码代理用户",
+        "useCase_en": "To keep tool output out of coding agent context windows to reduce token usage and improve performance."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1227,
+      "forks": 422,
+      "todayStars": 4,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "aiSummary": {
+        "summary": "这是一个由 Salesforce 维护的技能与插件库，旨在加速 Salesforce 应用开发。它包含用于 Agentforce 代理、Lightning 应用、Flow、Apex、SOQL 和 LWC 的多种技能。该库支持通过自然语言请求构建应用，兼容 MCP 服务器和各类 AI 工具，针对 Agentforce Vibes 进行了优化。",
+        "summary_en": "Salesforce's curated collection of agent skills and plugins for building applications with AI tools.",
+        "techStack": [
+          "Python",
+          "Salesforce",
+          "MCP",
+          "Agentforce",
+          "LWC"
+        ],
+        "useCase": "使用 AI 工具通过自然语言快速构建 Salesforce 应用程序和代理。",
+        "useCase_en": "To provide a library of skills for building Salesforce applications using AI tools and agents."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 269841,
+      "forks": 61617,
+      "todayStars": 376,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "aiSummary": {
+        "summary": "这是一个由 Nous Research 开发的自我改进 AI 代理。它具备内置学习循环，能从经验中创建技能并自我优化。支持多平台（Telegram, Discord 等）接入和多种大模型。拥有强大的终端界面和记忆管理功能，能跨会话理解用户。支持自动化任务和子代理并行处理，部署灵活，可在云端或本地运行。",
+        "summary_en": "A self-improving AI agent featuring a built-in learning loop and multi-platform integration.",
+        "techStack": [
+          "Python",
+          "TUI",
+          "LLM",
+          "Agent"
+        ],
+        "useCase": "适合需要个性化、自动化且具备自我学习能力的 AI 助手或复杂任务编排场景。",
+        "useCase_en": "Run autonomous, self-improving AI agents across various platforms like Telegram and CLI to automate workflows."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 68996,
+      "forks": 8294,
+      "todayStars": 1573,
+      "url": "https://github.com/hindsightai/hindsight",
+      "aiSummary": {
+        "summary": "Hindsight 是一个专注于智能体“学习”而非单纯“记忆”的系统。它声称通过消除 RAG 和知识图谱的缺点，在长期记忆任务中实现了最先进的性能。项目支持 LLM 包装器、集成和编码智能体，被 Fortune 500 企业采用。",
+        "summary_en": "Hindsight is a Python-based agent memory system designed to create smarter AI agents that learn over time, outperforming traditional techniques.",
+        "techStack": [
+          "Python",
+          "LLM"
+        ],
+        "useCase": "为智能体提供长期记忆和学习能力，适用于生产环境中的复杂对话和编码任务。",
+        "useCase_en": "Creating smarter AI agents that learn and retain information over time for enterprise applications."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": 10457,
+      "forks": 953,
+      "todayStars": 232,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "aiSummary": {
+        "summary": "这是一个汇集了多种利用人工智能开展副业赚钱项目的综合指南。项目旨在教授用户如何利用AI技术进行创新，从而获得额外收益。内容包含中英文版本，适合希望探索AI商业化应用的人群。",
+        "summary_en": "A comprehensive guidebook showcasing various AI side hustles and projects to help users generate extra income.",
+        "techStack": [
+          "CSS"
+        ],
+        "useCase": "学习利用AI开展副业项目，寻找额外收入来源。",
+        "useCase_en": "Users can learn how to leverage AI tools to start side hustles and generate additional income."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 3958,
+      "forks": 94,
+      "todayStars": 918,
+      "url": "https://github.com/zed-industries/gpui",
+      "aiSummary": {
+        "summary": "GPUI 是一个由 Zed 和 Delta 开发者打造的 Rust GPU 加速 UI 框架。它结合了即时和保留模式，支持 macOS、Windows、Linux 和 WebAssembly。它提供 120fps 的高性能渲染，采用类似 Tailwind 的 Rust 方法调用进行样式设计，以及类似 React 的声明式视图更新机制，目前处于 Pre-1.0 阶段。",
+        "summary_en": "A GPU-accelerated Rust UI framework combining immediate and retained modes for high-performance applications.",
+        "techStack": [
+          "Rust",
+          "GPU (Metal/DirectX/wgpu/WebAssembly)",
+          "WebAssembly"
+        ],
+        "useCase": "适用于构建高性能、跨平台的桌面应用和 Web 应用，特别是需要高帧率渲染和类似 React 体验的复杂 UI 项目。",
+        "useCase_en": "Building high-performance, cross-platform user interfaces for desktop and web applications."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 91950,
+      "forks": 14407,
+      "todayStars": 104,
+      "url": "https://github.com/koala73/worldmonitor",
+      "aiSummary": {
+        "summary": "这是一个开源的实时全球情报仪表板，提供AI驱动的新闻聚合、地缘政治监控和基础设施跟踪。支持Web、桌面（Tauri）及终端界面，集成3D地图、金融雷达、国家不稳定指数等功能，无需API密钥即可使用本地AI。",
+        "summary_en": "Open-source real-time global intelligence dashboard for geopolitics, conflicts, and markets.",
+        "techStack": [
+          "TypeScript",
+          "Tauri",
+          "Deck.gl",
+          "Ollama"
+        ],
+        "useCase": "适合需要实时全球地缘政治、军事、金融及气候数据监控的专业人士与安全研究人员。",
+        "useCase_en": "Monitor live geopolitical events, conflicts, and market trends via a terminal dashboard or desktop app."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 2780,
+      "forks": 348,
+      "todayStars": 200,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "aiSummary": {
+        "summary": "MiniMax Code 是一个开源的代理编码框架和本地运行时，旨在提高代理效率。它提供交互式终端 TUI、无头 CLI 及多语言 SDK，支持 Bunny 协调器、QuickJS WebAssembly 工具编排和多协议 API（OpenAI, Anthropic, Gemini），适用于构建智能编码助手。",
+        "summary_en": "Open-source agentic coding harness and local runtime featuring terminal TUI, SDKs, and multi-protocol support.",
+        "techStack": [
+          "TypeScript",
+          "Python",
+          "QuickJS",
+          "SQLite"
+        ],
+        "useCase": "构建智能编码助手、CI 流水线自动化及本地代理运行环境。",
+        "useCase_en": "Build interactive coding agents and run them locally or in CI pipelines using multiple AI protocols."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars": 79330,
+      "forks": 26192,
+      "todayStars": 202,
+      "url": "https://github.com/elastic/elasticsearch",
+      "aiSummary": {
+        "summary": "Elasticsearch 是一个免费开源的分布式 RESTful 搜索引擎，使用 Java 编写。它支持通过 REST API 或语言客户端与集群交互，高效存储和索引结构化、非结构化、数值及地理空间数据，支持快速搜索，并适用于日志和指标等时间序列数据流。",
+        "summary_en": "A distributed, open-source search engine built on Java for fast, scalable data retrieval and analysis.",
+        "techStack": [
+          "Java",
+          "REST API",
+          "JSON"
+        ],
+        "useCase": "适用于海量数据的全文检索、日志分析、指标监控及地理空间数据查询。",
+        "useCase_en": "Enables fast search and analysis of structured, unstructured, and geospatial data."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 6796,
+      "forks": 981,
+      "todayStars": 504,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "aiSummary": {
+        "summary": "这是一个集聊天、图像/视频生成及代码代理于一体的本地 AI 桌面工作室。支持 Windows、Linux、macOS 和 Android，无需 Docker 或终端即可在本地运行模型。免费开源，也提供可选的云端 GPU 访问以运行大模型。",
+        "summary_en": "Free, open-source desktop app for local AI chat, image, video generation, and coding.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "需要在本地运行 AI 模型且希望免配置、跨平台使用的个人或开发者。",
+        "useCase_en": "Run local AI models for chat, image, video, and coding on your desktop without cloud dependencies."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-10T11:16:58.646Z",
+    "duration": "449s",
+    "version": "1.0.0"
+  }
+}

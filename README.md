@@ -70,28 +70,24 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-08 | **成功**: 16 | **失败**: 0
+**最后更新**: 2026-12-10 | **成功**: 12 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem ... | Python | 9.3k | 1.3k | 这是一个 Python Agent 技能，旨在将任意流程或问题转化为 ICM（可解释上下文方法论）工作区。它支持“构建”和“重构”两种模式，利用文件夹结构（编号序列、层级上下文、Markdown 状态）替代传统编排代码。该工具兼容多种 AI 代理框架，通过检查和验证机制确保流程的准确性与可解释性。 |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click ... | C++ | 56.9k | 2.9k | Strata 是一个开源的本地 AI 推理引擎，支持在 Windows、Linux 和 Mac 上运行，兼容 Intel、AMD、Nvidia 和 Apple 硬件。它提供了一键安装，允许用户在消费级设备上本地运行大语言模型，用于聊天、编码和图像处理。项目支持多种模型格式，如 Qwen 和 Tencent Hy4，无需账户即可使用。 |
-| 3 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree... | C++ | 92.1k | 573 | Bitcoin Core 是比特币的去中心化网络核心软件，使用 C++ 编写。它连接 P2P 网络以验证区块和交易，提供钱包功能，并包含可选的图形用户界面。项目采用 MIT 许可证，拥有严格的开发流程和全面的测试机制，确保区块链的安全性和稳定性。 |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 21.0k | 1.3k | OpenUI 是一个全栈、框架无关的生成式 UI 框架，核心是紧凑的流式语言 OpenUI Lang。它支持 React、Vue、Svelte 等多种前端框架，并能将 UI 渲染到 Slack、Teams 等聊天平台。项目提供组件库和 CLI 工具，旨在通过更少的 token 生成结构化 UI，适用于构建 AI 助手和交互式应用。 |
-| 5 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing... | TypeScript | 33.2k | 582 | Infisical 是一个开源安全基础设施平台，专注于密钥、证书、特权访问和 AI Agent 的管理。它提供密钥版本控制、轮换、动态生成、扫描和同步功能，旨在通过重新设计的开发者体验，让安全工具更易获取，适用于需要集中管理和保护敏感信息的团队。 |
-| 6 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackw... | C++ | 4.3k | 523 | Basalt 是一个专为 NVIDIA Blackwell GPU 优化的本地大语言模型推理引擎。它支持 Qwen、DeepSeek、Gemma 等多种主流模型，能够处理混合专家模型，将部分专家加载至系统内存。支持 Linux/Windows x64 和 Arm64 平台，提供 OpenAI/Anthropic API 兼容服务，适合在本地硬件上高效运行大模型。 |
-| 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models a... | Rust | 12.2k | 1.0k | Magnitude 是一个用 Rust 编写的开源推理引擎，旨在让普通用户在 Mac 和 PC 上运行大型 AI 模型。它通过将模型分布在 GPU、RAM 和 SSD 上，支持稀疏 MoE 架构，无需昂贵硬件即可高效推理。项目支持多种硬件平台，开箱即用，并与主流 AI 代理无缝集成。 |
-| 8 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion model... | Python | 82.3k | 483 | Unsloth 是一款本地桌面应用，旨在简化大语言模型（LLM）和扩散模型的运行与训练。支持 Windows、macOS 和 Linux，兼容 NVIDIA、AMD、Intel GPU 及 Vulkan 后端。功能涵盖本地模型部署、Agent 工具调用、浏览器自动化、私有 RAG 搜索及 OpenAI 兼容 API 服务，适合在本地高效开发和部署 AI 应用。 |
-| 9 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SS... | Python | 25.1k | 305 | oMLX 是一个专为 Apple Silicon 优化的 LLM 推理服务器。它支持持续批处理和分层 KV 缓存（内存 + SSD），确保上下文持久化。通过 macOS 菜单栏管理，提供便捷的本地大模型运行体验，支持 MCP 协议，适合 Mac 用户进行高效的本地 AI 编程和开发。 |
-| 10 | [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | A curated list of awesome remote jobs and resource... | - | 54.8k | 1.8k | 该项目是一个精选的远程工作机会与资源列表，灵感源自 awesome-python。它汇集了众多提供远程工作的公司信息，旨在帮助开发者寻找灵活的工作机会。 |
-| 11 | [flectar/mail](https://github.com/flectar/mail) | Built from the ground up for speed. Flectar Mail d... | Rust | 3.3k | 270 | Flectar Mail 是一款基于 Rust 开发的轻量级原生邮件客户端，集成了日历和联系人功能。它以极低的内存占用（空闲约 20MB）和极速启动著称，支持多种协议，强调隐私安全和离线使用，旨在替代传统重量级邮件客户端。 |
-| 12 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Make Any Website your CLI & automate your logged-i... | JavaScript | 32.4k | 124 | OpenCLI 是一个通用的浏览器自动化 CLI 工具，提供 170+ 内置网站适配器。它允许 AI 代理（如 Claude Code）通过已登录的 Chrome 直接操作网页，无需 Cookie 导出。支持导航、点击、填表和截图，为人类和 AI 提供确定性接口。 |
-| 13 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents... | TypeScript | 61.9k | 432 | 这是一个为 AI 编码助手（如 Claude, Cursor）提供 Chrome DevTools 能力的 MCP 服务器和 CLI。它允许代理控制实时浏览器，进行性能分析、网络调试、截图和控制台检查，并利用 Puppeteer 实现可靠的自动化操作，提升开发调试效率。 |
-| 14 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries... | Go | 198.3k | 219 | 这是一个 Go 语言开发者必备的资源导航列表，收录了各类优秀的框架、库和软件。它旨在帮助开发者快速发现和选择高质量的 Go 生态工具，是 Go 生态系统的核心参考。 |
-| 15 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interacti... | JavaScript | 105.9k | 712 | Archify 是一个开源工具，可将想法、计划或代码库转化为交互式图表或单页答案。支持 10 种图表类型、架构诊断、故事视频及 PR 演示。作为 AI 代理技能，它帮助用户可视化理解系统、规划项目或分享架构设计，无需仓库即可开始。 |
-| 16 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 8.8k | 684 | Decepticon 是一个面向红队的自主黑客代理，目前提供基于 Docker 的 CLI/TUI 工具。项目正逐步迁移至 Rust 并开发桌面应用，集成了多种安全工具与服务，支持交互式命令操作，可辅助渗透测试与蓝队调查。 |
+| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Production-grade platform for building agentic IM ... | Python | 21.1k | 265 | LangBot 是一个生产级的多平台 AI 机器人开发平台，支持 Discord、Slack、微信等主流 IM 平台。它集成了多种大模型（如 GPT、DeepSeek），提供可视化工作流编排、RAG 知识库、插件系统及 Web 管理面板，旨在帮助企业快速构建智能对话代理。 |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models a... | Rust | 15.6k | 1.6k | Magnitude 是一个用 Rust 编写的开源推理引擎，旨在让普通电脑运行大型 AI 模型。它通过将模型分布在 GPU、内存和 SSD 上，支持 Apple Silicon、NVIDIA、AMD 等多种硬件。该引擎针对稀疏 MoE 模型进行了优化，支持并发代理，无需 Token 费用且完全本地运行。 |
+| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 35.6k | 114 | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它在本地沙箱运行工作，利用 SQLite FTS5 索引输出，仅返回代理请求的部分。支持 11 个编码代理，零遥测，上下文回复大小减少 99%。 |
+| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills fo... | Python | 1.2k | 4 | 这是一个由 Salesforce 维护的技能与插件库，旨在加速 Salesforce 应用开发。它包含用于 Agentforce 代理、Lightning 应用、Flow、Apex、SOQL 和 LWC 的多种技能。该库支持通过自然语言请求构建应用，兼容 MCP 服务器和各类 AI 工具，针对 Agentforce Vibes 进行了优化。 |
+| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 269.8k | 376 | 这是一个由 Nous Research 开发的自我改进 AI 代理。它具备内置学习循环，能从经验中创建技能并自我优化。支持多平台（Telegram, Discord 等）接入和多种大模型。拥有强大的终端界面和记忆管理功能，能跨会话理解用户。支持自动化任务和子代理并行处理，部署灵活，可在云端或本地运行。 |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns... | Python | 69.0k | 1.6k | Hindsight 是一个专注于智能体“学习”而非单纯“记忆”的系统。它声称通过消除 RAG 和知识图谱的缺点，在长期记忆任务中实现了最先进的性能。项目支持 LLM 包装器、集成和编码智能体，被 Fortune 500 企业采用。 |
+| 7 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Gu... | CSS | 10.5k | 232 | 这是一个汇集了多种利用人工智能开展副业赚钱项目的综合指南。项目旨在教授用户如何利用AI技术进行创新，从而获得额外收益。内容包含中英文版本，适合希望探索AI商业化应用的人群。 |
+| 8 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Ru... | Rust | 4.0k | 918 | GPUI 是一个由 Zed 和 Delta 开发者打造的 Rust GPU 加速 UI 框架。它结合了即时和保留模式，支持 macOS、Windows、Linux 和 WebAssembly。它提供 120fps 的高性能渲染，采用类似 Tailwind 的 Rust 方法调用进行样式设计，以及类似 React 的声明式视图更新机制，目前处于 Pre-1.0 阶段。 |
+| 9 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboar... | TypeScript | 92.0k | 104 | 这是一个开源的实时全球情报仪表板，提供AI驱动的新闻聚合、地缘政治监控和基础设施跟踪。支持Web、桌面（Tauri）及终端界面，集成3D地图、金融雷达、国家不稳定指数等功能，无需API密钥即可使用本地AI。 |
+| 10 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | MiniMax Code: Delivering Intelligence Under Cost a... | TypeScript | 2.8k | 200 | MiniMax Code 是一个开源的代理编码框架和本地运行时，旨在提高代理效率。它提供交互式终端 TUI、无头 CLI 及多语言 SDK，支持 Bunny 协调器、QuickJS WebAssembly 工具编排和多协议 API（OpenAI, Anthropic, Gemini），适用于构建智能编码助手。 |
+| 11 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search ... | Java | 79.3k | 202 | Elasticsearch 是一个免费开源的分布式 RESTful 搜索引擎，使用 Java 编写。它支持通过 REST API 或语言客户端与集群交互，高效存储和索引结构化、非结构化、数值及地理空间数据，支持快速搜索，并适用于日志和指标等时间序列数据流。 |
+| 12 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: c... | TypeScript | 6.8k | 504 | 这是一个集聊天、图像/视频生成及代码代理于一体的本地 AI 桌面工作室。支持 Windows、Linux、macOS 和 Android，无需 Docker 或终端即可在本地运行模型。免费开源，也提供可选的云端 GPU 访问以运行大模型。 |
 
-[查看完整数据](api/github/2026-12-08.json)
+[查看完整数据](api/github/2026-12-10.json)
 <!-- END GITHUB TRENDING -->
 
 
