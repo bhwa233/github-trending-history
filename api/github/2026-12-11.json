@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-11",
+  "since": "daily",
+  "totalRepos": 15,
+  "successCount": 14,
+  "failedCount": 1,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 36134,
+      "forks": 2461,
+      "todayStars": 469,
+      "url": "https://github.com/mksglu/context-mode",
+      "aiSummary": {
+        "summary": "这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。通过本地沙箱和 SQLite FTS5 索引，它显著减少上下文大小（减少 99%），保护隐私且零遥测，支持 11 个主流编码代理。",
+        "summary_en": "A local JavaScript plugin that offloads tool output to a sandbox and SQLite index to reduce context window usage.",
+        "techStack": [
+          "JavaScript",
+          "SQLite",
+          "Sandbox"
+        ],
+        "useCase": "需要管理大型上下文窗口并保护本地数据隐私的开发者。",
+        "useCase_en": "Reduce context window usage for AI coding agents by indexing tool outputs locally in SQLite."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 84426,
+      "forks": 5788,
+      "todayStars": 453,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "aiSummary": {
+        "summary": "这是一个由 Cloudflare 开发的编码代理技能，旨在将 AI 代理转化为安全审计员。它通过六阶段工作流对代码库进行深度安全审计，支持 CI 审查和威胁建模。它能生成包含攻击路径、影响分析和修复建议的机器可读报告，并利用独立代理进行验证。",
+        "summary_en": "A coding-agent skill for multi-phase security audits with independently verified findings.",
+        "techStack": [
+          "JavaScript",
+          "Node.js",
+          "Git"
+        ],
+        "useCase": "用于自动化代码安全审计、威胁建模及 CI 流程中的变更审查。",
+        "useCase_en": "Automate security audits and threat modeling for codebases using AI agents."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 22603,
+      "forks": 2142,
+      "todayStars": 1555,
+      "url": "https://github.com/langbot-app/LangBot",
+      "aiSummary": {
+        "summary": "LangBot 是一个多平台 AI 机器人框架，支持 Discord、Telegram、WeChat 等主流聊天应用。它集成了 DeepSeek、ChatGPT 等多种 AI 模型，提供知识库、工作流和插件系统，旨在帮助用户管理社区、自动化任务及连接团队。支持云端和自托管部署。",
+        "summary_en": "A multi-platform AI agent framework for chat automation and workflow orchestration.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "n8n",
+          "Langflow",
+          "OpenAI API (DeepSeek/Claude)"
+        ],
+        "useCase": "适用于跨平台社区管理、企业内部协作自动化及客户服务场景。",
+        "useCase_en": "Build AI bots for community management, team collaboration, and customer support across various chat platforms."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 92634,
+      "forks": 14516,
+      "todayStars": 673,
+      "url": "https://github.com/koala73/worldmonitor",
+      "aiSummary": {
+        "summary": "这是一个开源的实时全球情报仪表盘，提供 REST API 和 MCP 服务器。它集成了 AI 新闻聚合、地缘政治监控和基础设施跟踪。支持 Web、桌面（Tauri）、终端和 CLI 客户端，内置 3D 地图引擎、金融雷达和国家不稳定指数，支持本地 AI 运行，无需 API 密钥。",
+        "summary_en": "Open-source real-time global intelligence dashboard for geopolitics, conflicts, and markets.",
+        "techStack": [
+          "TypeScript",
+          "Tauri",
+          "globe.gl",
+          "deck.gl",
+          "Ollama"
+        ],
+        "useCase": "用于实时监控地缘政治冲突、市场动态及全球基础设施状态。",
+        "useCase_en": "Provides a unified situational awareness interface for tracking geopolitics, conflicts, and markets in real-time."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars": 23320,
+      "forks": 2439,
+      "todayStars": 175,
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "aiSummary": {
+        "summary": "这是一个开源的 AI Skills 合集，包含 agent-cast、leader、storage-analyzer 等 7 个实用技能。这些技能遵循 Agent Skills 开放标准，支持 Claude Code、Codex 等多种 Agent 工具。功能涵盖多模型协作、目标定义、磁盘清理、资讯查询、文档审计及产品分析等，旨在提升 AI 助手的自动化与专业化水平。",
+        "summary_en": "A collection of open-source AI agent skills for Claude Code and Codex, including multi-model collaboration and utility tools.",
+        "techStack": [
+          "Python",
+          "Claude Code",
+          "Codex"
+        ],
+        "useCase": "适用于需要多模型协作、自动化运维、文档管理或特定风格内容生成的 AI Agent 用户，通过安装插件快速扩展 Claude Code 等工具的能力。",
+        "useCase_en": "Install these skills into Claude Code or Codex to enable multi-model collaboration, disk analysis, and automated documen"
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 70216,
+      "forks": 8553,
+      "todayStars": 1288,
+      "url": "https://github.com/hindsightai/hindsight",
+      "aiSummary": {
+        "summary": "Hindsight 是一个专注于学习的智能体记忆系统，旨在超越 RAG 和知识图谱。它通过保留、回忆和反思机制，在长时记忆任务中实现 SOTA 性能，已被 Fortune 500 企业采用。",
+        "summary_en": "A Python-based agent memory system focused on learning over time with state-of-the-art performance.",
+        "techStack": [
+          "Python",
+          "LLM",
+          "Vector Database"
+        ],
+        "useCase": "构建具备长时记忆能力的智能体，适用于企业级 AI 应用及代码辅助。",
+        "useCase_en": "Building smarter AI agents that learn from past experiences rather than just storing conversation history."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "stars": 1439,
+      "forks": 491,
+      "todayStars": 213,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "aiSummary": {
+        "summary": "这是一个由 Salesforce 官方维护的 Agentforce 技能与插件库。它提供了构建 Salesforce 应用所需的各类技能，涵盖 Agentforce 代理、Lightning 组件、Flow、Apex 等。项目支持通过自然语言请求快速生成应用，兼容多种 AI 工具，旨在加速 Salesforce 开发流程。",
+        "summary_en": "Salesforce's curated collection of agent skills and plugins optimized for Agentforce and compatible with various AI tools.",
+        "techStack": [
+          "Python",
+          "Agentforce",
+          "Lightning Web Components (LWC)",
+          "Flow",
+          "Apex"
+        ],
+        "useCase": "用于通过 AI 工具快速构建和部署 Salesforce 应用程序。",
+        "useCase_en": "Developers use this library to accelerate Salesforce application development by integrating agent skills and plugins int"
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars": 3195,
+      "forks": 432,
+      "todayStars": 413,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "aiSummary": {
+        "summary": "MiniMax Code 是一个开源的代理编码框架和本地运行时。它提供交互式终端 TUI、无头 CLI 以及 TypeScript 和 Python SDK。支持 OpenAI、Anthropic、Gemini 等多种协议，内置 Bunny 协调器和 SQLite 工作状态账本，旨在提高代理效率。",
+        "summary_en": "Open-source agentic coding harness and local runtime featuring a terminal TUI, CLI, and multi-workline coordinator.",
+        "techStack": [
+          "TypeScript",
+          "Python",
+          "SQLite",
+          "QuickJS",
+          "Chrome"
+        ],
+        "useCase": "用于构建和运行智能编码代理，支持交互式终端、CI 流水线及多协议 API 调用。",
+        "useCase_en": "Run interactive coding agents in terminals or CI pipelines using various AI model protocols."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 9933,
+      "forks": 1691,
+      "todayStars": 24,
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "aiSummary": {
+        "summary": "PraisonAI 是一个开源的 Python AI 代理框架，支持完全离线运行。它专为受监管行业（如银行、医院）设计，强调数据隐私和任务质量验证。提供团队协作、工作流管理、记忆存储及工具调用功能，并支持集成 Telegram、Discord 等平台，以及通过 MCP 协议接入 Cursor 等编辑器。",
+        "summary_en": "Open-source Python framework for building private, offline AI agents and bots for regulated industries.",
+        "techStack": [
+          "Python",
+          "Ollama",
+          "MCP (Model Context Protocol)",
+          "OpenAI API"
+        ],
+        "useCase": "适用于需要数据隐私的受监管行业及个人开发者，用于构建本地运行的 AI 代理和自动化工作流。",
+        "useCase_en": "Run private AI agents locally for secure coding, communication, and compliance in regulated industries."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 208832,
+      "forks": 12135,
+      "todayStars": 645,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "aiSummary": {
+        "summary": "Ponytail 是一个让 AI 代理表现得像最懒资深开发人员的工具。它通过复用现有组件和浏览器原生功能，生成更少但更安全的代码。在 Claude Code 中测试，它显著减少了代码量和时间，同时将测试覆盖率提高到 98%。它智能审查代码，确保安全性和错误处理，而不仅仅是削减代码。",
+        "summary_en": "A JavaScript tool that optimizes AI agent code generation by writing minimal, secure, and efficient code.",
+        "techStack": [
+          "JavaScript",
+          "Claude Code",
+          "AI Agent"
+        ],
+        "useCase": "AI 辅助编程中的代码优化与安全审查",
+        "useCase_en": "To optimize AI agent code generation by writing minimal, secure, and efficient code."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 5849,
+      "forks": 298,
+      "todayStars": 65,
+      "url": "https://github.com/weave-os/router",
+      "aiSummary": {
+        "summary": "这是一个专为代理系统设计的模型路由代理，利用 HMM 分类器策略在 50ms 内将请求路由至最优模型。支持 Anthropic、OpenAI 和 Gemini，可显著降低成本。提供托管和自托管方案，支持流式传输、工具调用及视觉功能，易于集成至开发工具。",
+        "summary_en": "A Go-based model router for agentic systems that routes prompts to the right model in under 50ms to cut costs.",
+        "techStack": [
+          "Go",
+          "HMM",
+          "OpenAI/Anthropic/Gemini"
+        ],
+        "useCase": "降低 AI 调用成本，优化模型选择，集成到 Claude Code、Copilot 等开发工具中。",
+        "useCase_en": "A proxy that routes API requests to the best AI model to reduce costs and latency for coding tools and applications."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2031,
+      "forks": 562,
+      "todayStars": 12,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "aiSummary": {
+        "summary": "这是一个 Path of Exile 2 的离线构建规划器。支持全面的进攻与防守计算（DPS、生命/法力/ES、光环保留等）。包含被动技能树规划器（支持珠宝与路径追踪）、技能规划器及物品规划器。具备自动应用修饰符、交易网站搜索及独有物品数据库功能，帮助玩家精准规划角色。",
+        "summary_en": "An offline build planner for Path of Exile 2 featuring comprehensive calculations, passive tree planning, and item management.",
+        "techStack": [
+          "Lua"
+        ],
+        "useCase": "Path of Exile 2 玩家进行角色构建规划、伤害计算及装备优化的离线工具。",
+        "useCase_en": "Players use this tool to plan and optimize Path of Exile 2 builds by calculating stats and planning passive trees."
+      }
+    },
+    {
+      "index": 12,
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars": 11784,
+      "forks": 1081,
+      "todayStars": 1312,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "errorMessage": "AI 请求失败 (unknown): \"timeout of 45000ms exceeded\""
+    },
+    {
+      "index": 13,
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 5052,
+      "forks": 191,
+      "todayStars": 1078,
+      "url": "https://github.com/zed-industries/gpui",
+      "aiSummary": {
+        "summary": "GPUI 是由 Zed 和 Delta 开发者打造的 Rust GPU 加速 UI 框架。它结合了即时和保留模式，支持 macOS、Windows、Linux 和 WebAssembly。框架设计目标为高性能（120fps），提供类似 Tailwind 的样式 API 和声明式视图更新机制，适合构建现代化的跨平台桌面及 Web 应用。",
+        "summary_en": "A GPU-accelerated, cross-platform UI framework for Rust combining immediate and retained modes.",
+        "techStack": [
+          "Rust",
+          "GPU Graphics API (Metal/DirectX/wgpu)",
+          "WebAssembly"
+        ],
+        "useCase": "高性能跨平台桌面应用及 Web 应用开发，特别是 IDE 或编辑器类软件。",
+        "useCase_en": "Building high-performance, cross-platform desktop and web applications with declarative views."
+      }
+    },
+    {
+      "index": 14,
+      "fullName": "xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 17186,
+      "forks": 1123,
+      "todayStars": 531,
+      "url": "https://github.com/xtool-org/xtool",
+      "aiSummary": {
+        "summary": "xtool 是一个跨平台的 Xcode 替代品，支持在 Linux、Windows 和 macOS 上使用 SwiftPM 构建 iOS 应用。它提供命令行工具用于构建、签名、安装应用及与 Apple 开发者服务交互。目前 2.0 版本处于 Beta 阶段，支持热重载和 macOS 应用编译。此外，它还可作为 Swift Package 库使用。",
+        "summary_en": "Cross-platform Xcode replacement for building and deploying iOS apps on Linux, Windows, and macOS.",
+        "techStack": [
+          "Swift",
+          "Swift Package Manager",
+          "Linux/Windows/macOS"
+        ],
+        "useCase": "需要在 Linux 或 Windows 环境下进行 iOS 开发与部署的开发者。",
+        "useCase_en": "To enable iOS development on Linux and Windows using standard Swift tools."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-11T12:06:15.709Z",
+    "duration": "529s",
+    "version": "1.0.0"
+  }
+}
