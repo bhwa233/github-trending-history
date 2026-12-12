@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-12",
+  "since": "daily",
+  "totalRepos": 12,
+  "successCount": 10,
+  "failedCount": 2,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37380,
+      "forks": 2513,
+      "todayStars": 1273,
+      "url": "https://github.com/mksglu/context-mode",
+      "errorMessage": "AI 请求失败 (unknown): \"timeout of 45000ms exceeded\""
+    },
+    {
+      "index": 1,
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 5687,
+      "forks": 332,
+      "todayStars": 648,
+      "url": "https://github.com/zed-industries/gpui",
+      "aiSummary": {
+        "summary": "GPUI 是由 Zed 和 Delta 创作者开发的 Rust GPU 加速 UI 框架，结合了立即模式和保留模式。它支持 macOS、Windows、Linux 和 WebAssembly，提供 120fps 的高性能渲染、类似 Tailwind 的样式以及声明式视图更新。目前处于 Pre-1.0 阶段。",
+        "summary_en": "A GPU-accelerated, cross-platform UI framework for Rust that combines immediate and retained modes.",
+        "techStack": [
+          "Rust",
+          "GPU Graphics APIs (Metal/DirectX/wgpu)",
+          "WebAssembly"
+        ],
+        "useCase": "适用于构建高性能、跨平台的桌面及 Web 应用程序。",
+        "useCase_en": "Building high-performance, cross-platform desktop and web applications with a React-like declarative approach."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23519,
+      "forks": 2298,
+      "todayStars": 926,
+      "url": "https://github.com/langbot-app/LangBot",
+      "aiSummary": {
+        "summary": "LangBot 是一个基于 Python 的多平台 AI 机器人框架，支持 Discord、Slack、微信、Telegram 等多种聊天平台。它集成了 ChatGPT、DeepSeek、Claude 等多种大模型，提供工作流编排、知识库管理和插件系统。用户可以轻松部署用于社区管理、团队协作、自动化任务和客户服务。",
+        "summary_en": "A multi-platform AI agent framework for chat automation, workflow orchestration, and knowledge base management.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "ChatGPT/OpenAI API",
+          "DeepSeek API",
+          "Discord API"
+        ],
+        "useCase": "适用于构建跨平台的企业级 AI 助手、社区管理机器人及自动化工作流。",
+        "useCase_en": "Build AI agents to automate community management, team collaboration, and customer support across multiple chat platform"
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 38529,
+      "forks": 13932,
+      "todayStars": 1501,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "aiSummary": {
+        "summary": "ARTEX 是一个基于 LLM 的自托管多智能体自主渗透测试平台。它通过规划者分解目标，工人执行真实工具，并将结果写入两个关联图中。每个发现都附带证明其存在的请求和响应证据。系统包含人类审批、预算控制等安全机制，支持多种 LLM 模型，旨在提供可审计、可验证的自动化安全测试。",
+        "summary_en": "AI-driven autonomous penetration testing system with evidence-backed findings and multi-agent architecture.",
+        "techStack": [
+          "Go",
+          "Next.js",
+          "PostgreSQL",
+          "LLM"
+        ],
+        "useCase": "企业级自动化安全审计与渗透测试",
+        "useCase_en": "Automate penetration testing workflows using AI agents to explore targets and capture evidence-backed findings."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2141,
+      "forks": 665,
+      "todayStars": 108,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "errorMessage": "AI 请求失败 (unknown): \"timeout of 45000ms exceeded\""
+    },
+    {
+      "index": 5,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 85829,
+      "forks": 5965,
+      "todayStars": 1418,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "aiSummary": {
+        "summary": "这是一个将编码代理转化为安全审计员的技能。它支持多阶段安全审计，通过六阶段工作流在沙盒中重现发现，并独立验证漏洞。它可审查整个代码库或 CI 变更，提供攻击路径、影响和修复建议，适合自动化安全检查和威胁建模。",
+        "summary_en": "A coding-agent skill for multi-phase security audits with independently verified findings.",
+        "techStack": [
+          "JavaScript",
+          "Node.js",
+          "Coding Agent (OpenAI, Anthropic)"
+        ],
+        "useCase": "自动化代码库安全审计、CI/CD 安全审查、威胁建模",
+        "useCase_en": "Turns a coding agent into a security auditor for codebase reviews and threat modeling."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93209,
+      "forks": 14665,
+      "todayStars": 608,
+      "url": "https://github.com/koala73/worldmonitor",
+      "aiSummary": {
+        "summary": "这是一个开源的实时全球情报仪表板，提供 REST API 和 MCP 服务器。集成了 AI 新闻聚合、地缘政治监控、基础设施跟踪及金融雷达。支持 3D 地球与 2D 地图引擎，提供国家不稳定指数 (CII) 和市场数据。支持 Web、桌面 (Tauri)、终端和 CLI 等多种使用方式，支持本地 AI (Ollama) 运行，无需 API 密钥。",
+        "summary_en": "Open-source real-time global intelligence dashboard aggregating geopolitics, conflicts, and markets.",
+        "techStack": [
+          "TypeScript",
+          "Globe.gl",
+          "Deck.gl",
+          "Tauri",
+          "Ollama"
+        ],
+        "useCase": "适合需要实时全球局势监控、地缘政治分析及市场情报的专业人士或研究人员。",
+        "useCase_en": "Monitor live geopolitics, conflicts, and markets using a unified dashboard interface."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 15320,
+      "forks": 1968,
+      "todayStars": 223,
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "aiSummary": {
+        "summary": "OpenBot 是一个开源、自托管的 AI 机器人工作空间，旨在替代封闭的 AI 机器人。它支持多种模型（如 OpenAI、Claude）和前端（Web、移动端、聊天应用），允许用户完全掌控基础设施。项目提供生产就绪的解决方案，支持企业级功能如权限管理和审计，并兼容各种技术栈。",
+        "summary_en": "A modular, self-hostable workspace for AI coworkers integrating any agent, model, and tool.",
+        "techStack": [
+          "TypeScript",
+          "Docker",
+          "Kubernetes",
+          "AG-UI"
+        ],
+        "useCase": "适用于需要完全掌控基础设施、多模型集成及企业级权限管理的 AI 代理工作空间。",
+        "useCase_en": "To provide a self-hostable, enterprise-grade workspace for managing AI coworkers and integrating diverse agents and mode"
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 270837,
+      "forks": 61907,
+      "todayStars": 336,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "aiSummary": {
+        "summary": "这是一个具备自我进化能力的 AI 代理，通过内置学习循环从经验中创建和优化技能，建立跨会话的用户模型。支持多平台接入（Telegram, Discord 等）和多种大模型，具备强大的终端界面、自动化调度及子代理并行处理能力，适合需要长期记忆和复杂自动化任务的场景。",
+        "summary_en": "A self-improving AI agent with a built-in learning loop, memory management, and multi-platform communication capabilities.",
+        "techStack": [
+          "Python",
+          "TUI",
+          "LLM",
+          "RPC"
+        ],
+        "useCase": "适合需要长期记忆、自动化复杂任务和多平台交互的 AI 助手场景",
+        "useCase_en": "Run an autonomous, self-improving AI agent that manages tasks and communicates across multiple platforms."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 209940,
+      "forks": 12314,
+      "todayStars": 1110,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "aiSummary": {
+        "summary": "Ponytail 是一个让 AI 代理模仿“懒惰资深开发者”的 JavaScript 工具。它通过智能重写代码，在减少 53% 代码量和成本的同时，将测试覆盖率提升至 98%。其核心原则是“只写必要代码”，绝不牺牲安全性和错误处理，并包含智能代码审查功能，确保交付高质量、低成本的代码。",
+        "summary_en": "An AI agent skill that optimizes code generation for minimalism, security, and efficiency.",
+        "techStack": [
+          "JavaScript"
+        ],
+        "useCase": "用于优化 AI 代理生成的代码，使其更简洁、安全且低成本。",
+        "useCase_en": "Use this skill to make AI agents write minimal, secure, and efficient code by emulating a lazy senior developer."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 6139,
+      "forks": 314,
+      "todayStars": 293,
+      "url": "https://github.com/weave-os/router",
+      "aiSummary": {
+        "summary": "Weave Router 是一个高性能的模型路由代理，专为代理系统设计。它使用 HMM 分类器策略，能在 50ms 内将请求路由至最优模型。支持 Anthropic、OpenAI 和 Gemini，提供流式传输、工具调用等功能，可显著降低 40-70% 的 API 成本。",
+        "summary_en": "A Go-based model router for agentic systems that optimizes model selection and reduces costs.",
+        "techStack": [
+          "Go",
+          "Anthropic API",
+          "OpenAI API",
+          "Gemini API",
+          "HMM Classifier"
+        ],
+        "useCase": "适用于需要智能模型路由以降低 API 成本并提高响应速度的代理系统。",
+        "useCase_en": "A proxy that routes API requests to the optimal model to reduce costs and latency for agentic systems."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 9030,
+      "forks": 941,
+      "todayStars": 1638,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端。支持本子、视频、小说等多种资源，提供跨站检索、阅读播放、收藏追更、离线下载及图片反搜等功能。具备翻译过滤与隐私保护机制，目前主要推荐 Android 使用，支持多端部署。",
+        "summary_en": "Cross-platform aggregator client for adult content including manga, videos, and novels.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合在法律允许范围内统一管理、阅读和收藏各类成人资源的用户。",
+        "useCase_en": "Aggregate and manage adult content from various external sites in a single cross-platform client."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-12T12:23:43.676Z",
+    "duration": "655s",
+    "version": "1.0.0"
+  }
+}
