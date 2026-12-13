@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-13",
+  "since": "daily",
+  "totalRepos": 12,
+  "successCount": 12,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 38291,
+      "forks": 2742,
+      "todayStars": 1274,
+      "url": "https://github.com/mksglu/context-mode",
+      "aiSummary": {
+        "summary": "这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它利用本地沙箱和 SQLite FTS5 搜索，显著减少上下文大小（99%），同时确保零遥测和数据隐私。支持 11 种主流编码代理。",
+        "summary_en": "Local plugin that offloads tool output to SQLite to reduce coding agent context window usage.",
+        "techStack": [
+          "JavaScript",
+          "SQLite",
+          "Local Sandbox"
+        ],
+        "useCase": "优化编码代理的上下文窗口管理，减少 token 使用并保护隐私。",
+        "useCase_en": "To reduce context window usage for coding agents by indexing tool outputs locally."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 6219,
+      "forks": 544,
+      "todayStars": 649,
+      "url": "https://github.com/zed-industries/gpui",
+      "aiSummary": {
+        "summary": "GPUI 是由 Zed 和 Delta 创作者开发的 Rust GPU 加速 UI 框架，结合了即时和保留模式。它支持 macOS、Windows、Linux 及 WebAssembly，目标实现 120fps 高性能渲染。采用类似 Tailwind 的样式和类似 React 的声明式视图设计，无需虚拟 DOM，目前处于 Pre-1.0 活跃开发阶段。",
+        "summary_en": "GPU-accelerated UI framework for Rust from Zed creators, supporting macOS, Windows, Linux, and WebAssembly.",
+        "techStack": [
+          "Rust",
+          "GPU Graphics APIs (Metal, DirectX 11, wgpu)",
+          "WebAssembly"
+        ],
+        "useCase": "构建高性能、跨平台的桌面及 Web 应用程序",
+        "useCase_en": "Building high-performance, cross-platform desktop and web applications."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24222,
+      "forks": 2534,
+      "todayStars": 927,
+      "url": "https://github.com/langbot-app/LangBot",
+      "aiSummary": {
+        "summary": "LangBot 是一个多平台 AI 机器人框架，支持 Discord、Slack、WeChat 等主流聊天应用。它集成了 ChatGPT、DeepSeek 等多种 AI 模型，提供知识库、工作流和插件系统。用户可通过云端或自托管方式部署，用于社区管理、团队协作及自动化任务处理。",
+        "summary_en": "A multi-platform AI agent framework for chatbots supporting various platforms and AI models.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "CLI"
+        ],
+        "useCase": "适用于需要将 AI 能力集成到多个聊天平台进行自动化、知识库问答及团队协作的场景。",
+        "useCase_en": "Automate community management, team collaboration, and customer support across multiple chat platforms using AI agents."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 39666,
+      "forks": 14466,
+      "todayStars": 1090,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "aiSummary": {
+        "summary": "ARTEX 是一个基于 AI 的自主渗透测试系统。采用多智能体架构，由规划者分解目标并指挥工作者执行真实工具。系统通过 MITM 代理捕获流量，为每个发现提供证据，并维护资产与探索图。支持自托管和多种 LLM，强调安全控制（如审批门控和预算）。",
+        "summary_en": "Self-hosted multi-agent offensive security platform using LLMs for autonomous penetration testing with evidence tracking.",
+        "techStack": [
+          "Go",
+          "Next.js",
+          "PostgreSQL",
+          "LLM (OpenAI/Anthropic/Ollama)"
+        ],
+        "useCase": "适用于自动化红队演练、漏洞评估及安全测试。",
+        "useCase_en": "Automate offensive security assessments using AI-driven multi-agent systems to execute penetration tests with verifiable"
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2235,
+      "forks": 873,
+      "todayStars": 108,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "aiSummary": {
+        "summary": "这是一个为《流放之路2》设计的离线构建规划器。它提供全面的攻防计算、技能树规划、技能和物品管理功能。支持光环、诅咒、辅助宝石等复杂机制，并能自动应用装备和宝石的属性，帮助玩家优化角色构建。",
+        "summary_en": "Offline build planner for Path of Exile 2 featuring comprehensive offense/defense calculations and planning tools.",
+        "techStack": [
+          "Lua"
+        ],
+        "useCase": "适用于《流放之路2》玩家进行角色构建、属性计算和装备搭配。",
+        "useCase_en": "Gamers use this tool to plan and optimize Path of Exile 2 builds offline."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 86536,
+      "forks": 6240,
+      "todayStars": 1416,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "aiSummary": {
+        "summary": "这是一个将编码代理转化为安全审计员的技能。它通过六阶段工作流对代码库进行全面审计，支持CI审查和沙盒重现。它能生成包含攻击路径、影响分析和独立验证的详细报告，帮助发现潜在漏洞。",
+        "summary_en": "A coding-agent skill for multi-phase security audits with independently verified findings.",
+        "techStack": [
+          "JavaScript",
+          "Node.js",
+          "Git"
+        ],
+        "useCase": "用于自动化代码库安全审计、漏洞发现及威胁建模。",
+        "useCase_en": "Automates security audits and threat modeling for codebases using multi-agent workflows."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93744,
+      "forks": 14827,
+      "todayStars": 607,
+      "url": "https://github.com/koala73/worldmonitor",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 的开源实时全球情报仪表板。它提供 AI 驱动的新闻聚合、地缘政治监控、冲突追踪、市场数据和基础设施状态。支持 Web、桌面（Tauri）、终端和 CLI 多种界面，包含 MCP 服务器，并利用本地 AI 进行数据处理，旨在提供统一的态势感知能力。",
+        "summary_en": "Open-source real-time global intelligence dashboard aggregating geopolitical, market, and conflict data.",
+        "techStack": [
+          "TypeScript",
+          "Tauri",
+          "Globe.gl",
+          "Deck.gl",
+          "Ollama"
+        ],
+        "useCase": "需要实时监控全球地缘政治、冲突、市场动态及基础设施状态的专业人士或开发者。",
+        "useCase_en": "Monitor live global intelligence, including geopolitics, conflicts, and markets, via a terminal or desktop dashboard."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 15647,
+      "forks": 2234,
+      "todayStars": 229,
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "aiSummary": {
+        "summary": "OpenBot 是一个开源、自托管的 AI 同事工作空间，支持多种大模型和代理。它提供生产就绪的模块化解决方案，允许企业自定义基础设施，集成 Web、移动端及聊天应用，并具备完善的权限管理与审计功能。",
+        "summary_en": "An open-source, self-hostable workspace for AI coworkers integrating with any model, agent, and tool.",
+        "techStack": [
+          "TypeScript",
+          "Docker",
+          "Kubernetes",
+          "AG-UI",
+          "MCP"
+        ],
+        "useCase": "企业级 AI 代理工作空间搭建与多模型集成",
+        "useCase_en": "To provide a self-hostable, modular workspace for running AI coworkers and connecting agents, models, and tools."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271322,
+      "forks": 62210,
+      "todayStars": 342,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "aiSummary": {
+        "summary": "这是一个由 Nous Research 开发的自我改进 AI 代理。它具备内置的学习循环，能从经验中创建和优化技能，跨会话深度建模用户。支持多平台（Telegram, Discord 等）和终端 TUI，可运行在云端或本地。它允许用户自定义模型，并能通过子代理并行处理任务。",
+        "summary_en": "A self-improving AI agent with a built-in learning loop, multi-platform integration, and autonomous skill creation.",
+        "techStack": [
+          "Python",
+          "LLM (OpenAI/OpenRouter)",
+          "TUI (终端界面)"
+        ],
+        "useCase": "适合需要长期记忆、跨平台交互及自动化任务管理的个人智能助手。",
+        "useCase_en": "Run a self-improving AI agent on any infrastructure to manage tasks across multiple communication channels."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 211073,
+      "forks": 12606,
+      "todayStars": 1109,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "aiSummary": {
+        "summary": "Ponytail 是一个让 AI 代理模仿‘懒惰资深开发者’的代码优化工具。它通过复用现有组件和避免冗余逻辑，显著减少代码量、时间和成本，同时保持高测试覆盖率与安全性。适用于需要降低 AI 代码生成成本并提升质量的场景。",
+        "summary_en": "An AI agent skill that optimizes code generation to be minimal, safe, and efficient.",
+        "techStack": [
+          "JavaScript",
+          "AI/LLM",
+          "Code Optimization"
+        ],
+        "useCase": "优化 AI 代理的代码生成效率与成本，提升代码质量与安全性。",
+        "useCase_en": "Use it to optimize AI-generated code by minimizing lines while maintaining security and functionality."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 6406,
+      "forks": 475,
+      "todayStars": 293,
+      "url": "https://github.com/weave-os/router",
+      "aiSummary": {
+        "summary": "这是一个专为代理系统设计的模型路由器，使用 Go 语言开发。它能在 50 毫秒内智能路由请求至最佳模型，通过更改端点即可节省 40-70% 的成本。支持 Anthropic、OpenAI 和 Gemini，具备流式传输、工具调用及视觉功能。提供托管或自托管两种方式，使用 HMM 分类器策略进行模型选择。",
+        "summary_en": "Go-based model router for agentic systems that routes prompts to the right model in under 50ms.",
+        "techStack": [
+          "Go",
+          "Anthropic API",
+          "OpenAI API",
+          "Gemini API",
+          "HMM Classifier"
+        ],
+        "useCase": "优化 AI 调用成本，智能选择最佳模型，集成到开发工具或应用中。",
+        "useCase_en": "To route API requests to the optimal model for agentic systems to reduce costs and latency."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 10421,
+      "forks": 1302,
+      "todayStars": 1618,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端。支持 Android、iOS、Windows 和 Web。主要功能包括跨站检索、阅读播放、收藏订阅、离线下载、图片反搜、翻译过滤及隐私保护。旨在为用户提供一站式的发现、管理和收藏体验。",
+        "summary_en": "Cross-platform TypeScript client aggregating adult content like manga, videos, and novels with offline support and privacy controls.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合需要在本地管理、离线观看或收藏各类成人内容的用户，特别是 Android 平台用户。",
+        "useCase_en": "A unified client for discovering, reading, and downloading adult media across multiple platforms."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-13T10:02:05.547Z",
+    "duration": "380s",
+    "version": "1.0.0"
+  }
+}
