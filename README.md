@@ -70,24 +70,24 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-13 | **成功**: 12 | **失败**: 0
+**最后更新**: 2026-12-14 | **成功**: 12 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 38.3k | 1.3k | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它利用本地沙箱和 SQLite FTS5 搜索，显著减少上下文大小（99%），同时确保零遥测和数据隐私。支持 11 种主流编码代理。 |
-| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Ru... | Rust | 6.2k | 649 | GPUI 是由 Zed 和 Delta 创作者开发的 Rust GPU 加速 UI 框架，结合了即时和保留模式。它支持 macOS、Windows、Linux 及 WebAssembly，目标实现 120fps 高性能渲染。采用类似 Tailwind 的样式和类似 React 的声明式视图设计，无需虚拟 DOM，目前处于 Pre-1.0 活跃开发阶段。 |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / ... | Python | 24.2k | 927 | LangBot 是一个多平台 AI 机器人框架，支持 Discord、Slack、WeChat 等主流聊天应用。它集成了 ChatGPT、DeepSeek 等多种 AI 模型，提供知识库、工作流和插件系统。用户可通过云端或自托管方式部署，用于社区管理、团队协作及自动化任务处理。 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. S... | Go | 39.7k | 1.1k | ARTEX 是一个基于 AI 的自主渗透测试系统。采用多智能体架构，由规划者分解目标并指挥工作者执行真实工具。系统通过 MITM 代理捕获流量，为每个发现提供证据，并维护资产与探索图。支持自托管和多种 LLM，强调安全控制（如审批门控和预算）。 |
-| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | ... | Lua | 2.2k | 108 | 这是一个为《流放之路2》设计的离线构建规划器。它提供全面的攻防计算、技能树规划、技能和物品管理功能。支持光环、诅咒、辅助宝石等复杂机制，并能自动应用装备和宝石的属性，帮助玩家优化角色构建。 |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audi... | JavaScript | 86.5k | 1.4k | 这是一个将编码代理转化为安全审计员的技能。它通过六阶段工作流对代码库进行全面审计，支持CI审查和沙盒重现。它能生成包含攻击路径、影响分析和独立验证的详细报告，帮助发现潜在漏洞。 |
-| 7 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboar... | TypeScript | 93.7k | 607 | 这是一个基于 TypeScript 的开源实时全球情报仪表板。它提供 AI 驱动的新闻聚合、地缘政治监控、冲突追踪、市场数据和基础设施状态。支持 Web、桌面（Tauri）、终端和 CLI 多种界面，包含 MCP 服务器，并利用本地 AI 进行数据处理，旨在提供统一的态势感知能力。 |
-| 8 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | The open, self-hostable alternative to closed AI b... | TypeScript | 15.6k | 229 | OpenBot 是一个开源、自托管的 AI 同事工作空间，支持多种大模型和代理。它提供生产就绪的模块化解决方案，允许企业自定义基础设施，集成 Web、移动端及聊天应用，并具备完善的权限管理与审计功能。 |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 271.3k | 342 | 这是一个由 Nous Research 开发的自我改进 AI 代理。它具备内置的学习循环，能从经验中创建和优化技能，跨会话深度建模用户。支持多平台（Telegram, Discord 等）和终端 TUI，可运行在云端或本地。它允许用户自定义模型，并能通过子代理并行处理任务。 |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior ... | JavaScript | 211.1k | 1.1k | Ponytail 是一个让 AI 代理模仿‘懒惰资深开发者’的代码优化工具。它通过复用现有组件和避免冗余逻辑，显著减少代码量、时间和成本，同时保持高测试覆盖率与安全性。适用于需要降低 AI 代码生成成本并提升质量的场景。 |
-| 11 | [weave-os/router](https://github.com/weave-os/router) | Model router for agentic systems. Routes every pro... | Go | 6.4k | 293 | 这是一个专为代理系统设计的模型路由器，使用 Go 语言开发。它能在 50 毫秒内智能路由请求至最佳模型，通过更改端点即可节省 40-70% 的成本。支持 Anthropic、OpenAI 和 Gemini，具备流式传输、工具调用及视觉功能。提供托管或自托管两种方式，使用 HMM 分类器策略进行模型选择。 |
-| 12 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更... | TypeScript | 10.4k | 1.6k | 这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端。支持 Android、iOS、Windows 和 Web。主要功能包括跨站检索、阅读播放、收藏订阅、离线下载、图片反搜、翻译过滤及隐私保护。旨在为用户提供一站式的发现、管理和收藏体验。 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 39.8k | 1.1k | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它通过本地沙箱运行工作并将数据索引到 SQLite 中，仅返回代理请求的部分。这显著减少了上下文窗口使用量（99% 更小），支持 11 个编码代理，零遥测，且完全离线工作。 |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior ... | JavaScript | 212.8k | 1.3k | Ponytail 是一个让 AI 代理像懒惰的高级开发人员一样思考的工具。它通过智能审查代码，删除冗余，只保留必要的逻辑，从而大幅减少代码量、时间和成本。它确保安全性、错误处理和可访问性不被牺牲。 |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audi... | JavaScript | 87.4k | 820 | 这是一个将 AI 代理转化为安全审计员的编码技能，支持多阶段安全审计。它通过六阶段工作流在沙盒中重现漏洞，提供包含攻击路径、影响分析和修复建议的独立验证报告。该工具可审查 CI 变更，帮助开发者高效发现代码库中的安全缺陷。 |
+| 4 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更... | TypeScript | 13.8k | 1.6k | 这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端。支持图集、视频、音声、小说及游戏等多种资源，提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载及隐私保护等功能。目前主要推荐 Android 手机使用，其他平台处于验证阶段。 |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboar... | TypeScript | 94.6k | 604 | 这是一个基于 TypeScript 的开源实时全球情报仪表板，提供 REST API 和 MCP 服务器。它集成了 AI 新闻聚合、地缘政治监控、冲突追踪和金融市场数据。支持 Web、桌面（Tauri）和终端界面，具备 3D/2D 地图引擎、国家不稳定指数及多领域变体，无需 API Key 即可运行本地 AI。 |
+| 6 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications an... | TypeScript | 53.7k | 83 | Shannon 是一个自主的 AI 渗透测试工具，专注于 Web 应用和 API 安全。它通过分析源代码识别攻击向量，并利用浏览器自动化和命令行工具执行真实漏洞利用。只有具备可工作概念验证的漏洞才会被报告，确保在部署前验证安全性，支持本地运行及 CI/CD 集成。 |
+| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to fin... | Rust | 40.5k | 202 | 这是一个用 Rust 编写的工具，用于检测硬件配置并推荐适合的 LLM 模型。它支持多种硬件架构和量化格式，提供交互式 TUI、Web 仪表板和 REST API。新功能包括集群模式（支持 Kubernetes 和 Ray）以及基准测试与共享功能，通过真实数据优化模型推荐。 |
+| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 272.0k | 576 | Hermes Agent 是由 Nous Research 开发的自我改进 AI 代理，具备内置学习循环。它能从经验中创建技能，支持多平台接入（Telegram, Discord 等）和多种大模型，拥有强大的终端界面和自动化调度功能，适合作为伴随成长的个人智能助手。 |
+| 9 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Fin... | Python | 49.2k | 67 | Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，通过专用分词器量化 OHLCV 数据，并利用自回归 Transformer 进行预训练。该模型支持多种量化任务，已在 45+ 全球交易所数据上训练，并已发布 mini、small、base 等多个版本，支持微调。 |
+| 10 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Private AI agents for highly regulated teams, and ... | Python | 10.5k | 31 | 这是一个开源的 Python 智能体框架，支持在本地计算机完全离线运行。它具备团队协作、工作流管理及记忆工具功能，特别适合银行、医院等对数据隐私有严格要求的受监管行业。此外，还支持多平台集成（如 Telegram、Discord）及本地模型微调。 |
+| 11 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username a... | Python | 11.1k | 67 | Blackbird 是一款开源情报（OSINT）工具，支持通过用户名和电子邮件在 600 多个社交平台进行账号搜索。它集成了免费的 AI 引擎，能分析账号行为并生成技术档案，支持 PDF/CSV 导出，适合安全研究人员进行自动化网络足迹分析。 |
+| 12 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in ... | Go | 4.5k | 134 | LibreDesk 是一个用 Go 语言编写的开源、自托管客户支持软件。它支持邮件、实时聊天和 WhatsApp，提供共享收件箱、帮助中心、AI 助手及自动化工作流等功能。作为单个二进制文件分发，它是 Intercom 或 Zendesk 的轻量级替代方案。 |
 
-[查看完整数据](api/github/2026-12-13.json)
+[查看完整数据](api/github/2026-12-14.json)
 <!-- END GITHUB TRENDING -->
 
 

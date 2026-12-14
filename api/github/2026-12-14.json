@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-14",
+  "since": "daily",
+  "totalRepos": 12,
+  "successCount": 12,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 39805,
+      "forks": 2824,
+      "todayStars": 1059,
+      "url": "https://github.com/mksglu/context-mode",
+      "aiSummary": {
+        "summary": "这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它通过本地沙箱运行工作并将数据索引到 SQLite 中，仅返回代理请求的部分。这显著减少了上下文窗口使用量（99% 更小），支持 11 个编码代理，零遥测，且完全离线工作。",
+        "summary_en": "Free local plugin for coding agents that keeps tool output out of context windows using sandboxing and SQLite.",
+        "techStack": [
+          "JavaScript",
+          "SQLite",
+          "Sandbox"
+        ],
+        "useCase": "为 Claude Code、Copilot CLI 等 11 种编码代理节省上下文窗口空间，同时保持数据隐私。",
+        "useCase_en": "To reduce context window usage for coding agents by running tools in a sandbox and indexing results locally."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 212778,
+      "forks": 12859,
+      "todayStars": 1316,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "aiSummary": {
+        "summary": "Ponytail 是一个让 AI 代理像懒惰的高级开发人员一样思考的工具。它通过智能审查代码，删除冗余，只保留必要的逻辑，从而大幅减少代码量、时间和成本。它确保安全性、错误处理和可访问性不被牺牲。",
+        "summary_en": "An AI coding skill that optimizes code generation by mimicking a senior developer's efficiency, reducing code size and cost.",
+        "techStack": [
+          "JavaScript"
+        ],
+        "useCase": "适用于需要 AI 代理编写高效、精简且安全代码的场景。",
+        "useCase_en": "To optimize AI-generated code by enforcing minimalism, security, and efficiency standards similar to a senior developer."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 87412,
+      "forks": 6437,
+      "todayStars": 820,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "aiSummary": {
+        "summary": "这是一个将 AI 代理转化为安全审计员的编码技能，支持多阶段安全审计。它通过六阶段工作流在沙盒中重现漏洞，提供包含攻击路径、影响分析和修复建议的独立验证报告。该工具可审查 CI 变更，帮助开发者高效发现代码库中的安全缺陷。",
+        "summary_en": "A coding-agent skill for multi-phase security audits with independently verified findings.",
+        "techStack": [
+          "JavaScript",
+          "Node.js",
+          "Git"
+        ],
+        "useCase": "适用于对代码库进行自动化安全审计、漏洞发现及威胁建模的软件开发项目。",
+        "useCase_en": "Automate security audits of codebases and verify findings using isolated agents."
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 13757,
+      "forks": 1762,
+      "todayStars": 1646,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端。支持图集、视频、音声、小说及游戏等多种资源，提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载及隐私保护等功能。目前主要推荐 Android 手机使用，其他平台处于验证阶段。",
+        "summary_en": "Cross-platform client aggregating adult content including manga, videos, and novels with offline support and privacy features.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合需要统一管理、阅读和观看各类成人多媒体资源，并注重隐私保护的跨平台用户。",
+        "useCase_en": "Discover, read, and download adult media from various third-party sites in a unified interface."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 94598,
+      "forks": 15010,
+      "todayStars": 604,
+      "url": "https://github.com/koala73/worldmonitor",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 的开源实时全球情报仪表板，提供 REST API 和 MCP 服务器。它集成了 AI 新闻聚合、地缘政治监控、冲突追踪和金融市场数据。支持 Web、桌面（Tauri）和终端界面，具备 3D/2D 地图引擎、国家不稳定指数及多领域变体，无需 API Key 即可运行本地 AI。",
+        "summary_en": "Open-source real-time global intelligence dashboard for geopolitics, conflicts, and markets.",
+        "techStack": [
+          "TypeScript",
+          "Tauri",
+          "Globe.gl",
+          "Deck.gl",
+          "Ollama"
+        ],
+        "useCase": "适合需要实时地缘政治监控、全球市场分析及情报收集的专业人士或研究人员。",
+        "useCase_en": "Monitor live geopolitical events, conflicts, and market data in a unified interface."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53744,
+      "forks": 6512,
+      "todayStars": 83,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "aiSummary": {
+        "summary": "Shannon 是一个自主的 AI 渗透测试工具，专注于 Web 应用和 API 安全。它通过分析源代码识别攻击向量，并利用浏览器自动化和命令行工具执行真实漏洞利用。只有具备可工作概念验证的漏洞才会被报告，确保在部署前验证安全性，支持本地运行及 CI/CD 集成。",
+        "summary_en": "Autonomous AI pentester that analyzes source code and executes real exploits on web applications and APIs.",
+        "techStack": [
+          "TypeScript",
+          "AI/LLM",
+          "浏览器自动化",
+          "命令行工具"
+        ],
+        "useCase": "在生产环境部署前对 Web 应用和 API 进行自动化安全测试与漏洞验证。",
+        "useCase_en": "Perform autonomous security testing on web applications and APIs by analyzing source code and executing real exploits."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40493,
+      "forks": 2818,
+      "todayStars": 202,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "aiSummary": {
+        "summary": "这是一个用 Rust 编写的工具，用于检测硬件配置并推荐适合的 LLM 模型。它支持多种硬件架构和量化格式，提供交互式 TUI、Web 仪表板和 REST API。新功能包括集群模式（支持 Kubernetes 和 Ray）以及基准测试与共享功能，通过真实数据优化模型推荐。",
+        "summary_en": "A Rust tool that detects hardware capabilities and recommends compatible open-source LLMs for local or cluster deployment.",
+        "techStack": [
+          "Rust",
+          "NVIDIA CUDA",
+          "AMD ROCm",
+          "Apple Silicon",
+          "Kubernetes"
+        ],
+        "useCase": "用于检测硬件兼容性、推荐 LLM 模型以及规划 GPU 集群部署。",
+        "useCase_en": "Determine which open-source LLMs are compatible with your specific hardware configuration."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 271954,
+      "forks": 62507,
+      "todayStars": 576,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "aiSummary": {
+        "summary": "Hermes Agent 是由 Nous Research 开发的自我改进 AI 代理，具备内置学习循环。它能从经验中创建技能，支持多平台接入（Telegram, Discord 等）和多种大模型，拥有强大的终端界面和自动化调度功能，适合作为伴随成长的个人智能助手。",
+        "summary_en": "A self-improving AI agent featuring a built-in learning loop, multi-platform integration, and autonomous skill management.",
+        "techStack": [
+          "Python",
+          "TUI",
+          "RPC",
+          "Modal",
+          "LLM"
+        ],
+        "useCase": "适合构建伴随成长的个人智能助手及自动化工作流。",
+        "useCase_en": "Automate tasks and manage conversations across various platforms using a self-improving AI agent."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49227,
+      "forks": 8249,
+      "todayStars": 67,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "aiSummary": {
+        "summary": "Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，通过专用分词器量化 OHLCV 数据，并利用自回归 Transformer 进行预训练。该模型支持多种量化任务，已在 45+ 全球交易所数据上训练，并已发布 mini、small、base 等多个版本，支持微调。",
+        "summary_en": "Open-source foundation model for financial candlesticks (K-lines) trained on data from over 45 global exchanges.",
+        "techStack": [
+          "Python",
+          "Transformer",
+          "Tokenizer",
+          "Hugging Face"
+        ],
+        "useCase": "金融时间序列预测、量化交易策略开发、市场趋势分析",
+        "useCase_en": "Forecast financial market trends and analyze K-line sequences using a specialized foundation model."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "stars": 10456,
+      "forks": 1955,
+      "todayStars": 31,
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "aiSummary": {
+        "summary": "这是一个开源的 Python 智能体框架，支持在本地计算机完全离线运行。它具备团队协作、工作流管理及记忆工具功能，特别适合银行、医院等对数据隐私有严格要求的受监管行业。此外，还支持多平台集成（如 Telegram、Discord）及本地模型微调。",
+        "summary_en": "Open-source Python framework for building private, offline AI agents for regulated industries and personal use.",
+        "techStack": [
+          "Python",
+          "Ollama",
+          "MCP"
+        ],
+        "useCase": "适用于对数据隐私要求极高的受监管行业（如银行、医院）及希望本地化部署 AI 的个人或团队。",
+        "useCase_en": "To deploy private, offline AI agents for regulated industries or personal use on local computers."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "stars": 11142,
+      "forks": 1722,
+      "todayStars": 67,
+      "url": "https://github.com/antoniaci/blackbird",
+      "aiSummary": {
+        "summary": "Blackbird 是一款开源情报（OSINT）工具，支持通过用户名和电子邮件在 600 多个社交平台进行账号搜索。它集成了免费的 AI 引擎，能分析账号行为并生成技术档案，支持 PDF/CSV 导出，适合安全研究人员进行自动化网络足迹分析。",
+        "summary_en": "A Python OSINT tool that searches for social media accounts by username or email across 600+ platforms with AI profiling.",
+        "techStack": [
+          "Python"
+        ],
+        "useCase": "用于网络安全研究人员进行开源情报收集、账号存在性验证及数字足迹分析。",
+        "useCase_en": "OSINT analysts and security researchers use this tool to identify user accounts across multiple social platforms."
+      }
+    },
+    {
+      "index": 11,
+      "fullName": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 4546,
+      "forks": 590,
+      "todayStars": 134,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "aiSummary": {
+        "summary": "LibreDesk 是一个用 Go 语言编写的开源、自托管客户支持软件。它支持邮件、实时聊天和 WhatsApp，提供共享收件箱、帮助中心、AI 助手及自动化工作流等功能。作为单个二进制文件分发，它是 Intercom 或 Zendesk 的轻量级替代方案。",
+        "summary_en": "Open-source, self-hosted customer support software written in Go for email, live chat, and WhatsApp.",
+        "techStack": [
+          "Go",
+          "PostgreSQL",
+          "Redis",
+          "Docker"
+        ],
+        "useCase": "需要自托管客户支持解决方案的企业或团队，特别是寻找轻量级替代方案的用户。",
+        "useCase_en": "A lightweight, self-hosted alternative to Intercom for managing customer support across email, live chat, and WhatsApp."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-14T10:40:50.095Z",
+    "duration": "406s",
+    "version": "1.0.0"
+  }
+}
