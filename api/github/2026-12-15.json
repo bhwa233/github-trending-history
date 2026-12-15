@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-15",
+  "since": "daily",
+  "totalRepos": 11,
+  "successCount": 9,
+  "failedCount": 2,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 15258,
+      "forks": 2756,
+      "todayStars": 1689,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "aiSummary": {
+        "summary": "Decepticon 是一个自主红队黑客代理，通过 Docker Compose 快速部署本地服务栈。它集成了终端、浏览器、Ghidra 和 BloodHound 等工具，支持用户交互式控制并实时观看代理执行渗透任务。目前支持多平台，正逐步移植至 Rust。",
+        "summary_en": "Autonomous Red Team hacking agent with a self-hosted web workspace and Docker integration.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "Docker Compose",
+          "LiteLLM",
+          "PostgreSQL"
+        ],
+        "useCase": "红队渗透测试与自主安全研究",
+        "useCase_en": "Automate red team operations using AI agents integrated with tools like Ghidra and BloodHound."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 106192,
+      "forks": 10046,
+      "todayStars": 3188,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "aiSummary": {
+        "summary": "HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架。它允许用户通过编写 HTML/CSS/JS 或使用 AI 代理（如 Claude Code）来创建、编辑和重制视频，最终渲染为 MP4 格式。支持浏览器 Studio、桌面应用及命令行等多种使用方式，旨在为人和 AI Agent 提供高效的视频制作工具。",
+        "summary_en": "Open-source AI video editor that converts HTML and animations into MP4 videos.",
+        "techStack": [
+          "TypeScript",
+          "HTML/CSS/JavaScript",
+          "MP4"
+        ],
+        "useCase": "适用于 AI 代理自动化视频生成、网页动画转视频及快速视频编辑场景。",
+        "useCase_en": "Create and edit videos by describing them or using code, suitable for developers and AI agents."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 272778,
+      "forks": 62525,
+      "todayStars": 671,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "aiSummary": {
+        "summary": "这是一个由 Nous Research 构建的自我改进 AI 智能体。它具备内置学习循环，能从经验中创建并优化技能，拥有强大的记忆系统。支持在 Telegram、Discord 等多平台运行，提供全功能的终端界面，并内置自动化调度和子代理并行处理能力，可部署在云端或本地。",
+        "summary_en": "A self-improving AI agent featuring a closed learning loop, memory management, and multi-platform support.",
+        "techStack": [
+          "Python",
+          "OpenAI/OpenRouter",
+          "Modal",
+          "Docker",
+          "SQLite"
+        ],
+        "useCase": "适合需要长期记忆、自动化任务和多平台交互的个人或团队。",
+        "useCase_en": "Run a persistent, self-learning AI assistant that automates tasks and manages memory across multiple communication platf"
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 13681,
+      "forks": 2542,
+      "todayStars": 1215,
+      "url": "https://github.com/horizon-rust/horizon",
+      "aiSummary": {
+        "summary": "Horizon 是一个使用 Rust 从零开始重写的 Minecraft 26.3 版本。它完美兼容原版世界与服务器，内置模组系统，支持 HDR、动态光照等增强特性，并具备高性能低内存的专用服务器。需配合原版 Minecraft 使用。",
+        "summary_en": "A high-performance Rust rewrite of Minecraft Java Edition 26.3 allowing play on existing worlds and servers.",
+        "techStack": [
+          "Rust"
+        ],
+        "useCase": "为追求高性能、低内存占用及丰富模组生态的 Minecraft 玩家提供原版体验的替代方案。",
+        "useCase_en": "To play Minecraft Java Edition 26.3 with enhanced performance and features using a Rust engine."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 17103,
+      "forks": 2007,
+      "todayStars": 2655,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "aiSummary": {
+        "summary": "这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端，支持图集、视频、小说等多种资源。具备跨站检索、离线下载、隐私保护及翻译功能，旨在为用户提供一站式的发现、阅读和收藏体验。",
+        "summary_en": "Cross-platform client aggregating adult content like manga, videos, and novels with offline support and privacy controls.",
+        "techStack": [
+          "TypeScript"
+        ],
+        "useCase": "适合二次元及成人内容爱好者，用于跨站聚合搜索、离线缓存及隐私阅读。",
+        "useCase_en": "A unified client for discovering, reading, and downloading adult media across multiple platforms."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338296,
+      "forks": 30201,
+      "todayStars": 589,
+      "url": "https://github.com/obra/superpowers",
+      "errorMessage": "AI 请求失败 (unknown): \"timeout of 45000ms exceeded\""
+    },
+    {
+      "index": 6,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 40961,
+      "forks": 2712,
+      "todayStars": 970,
+      "url": "https://github.com/mksglu/context-mode",
+      "aiSummary": {
+        "summary": "这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它利用本地沙箱和 SQLite FTS5 搜索技术索引输出，仅返回代理请求的部分。支持 11 个编码代理，节省 99% 上下文空间，零遥测，数据完全本地化。",
+        "summary_en": "Free, local plugin that runs tool outputs in a sandbox and indexes them in SQLite to keep coding agents' context windows small.",
+        "techStack": [
+          "JavaScript",
+          "SQLite",
+          "Sandbox"
+        ],
+        "useCase": "需要在本地运行编码代理并节省上下文窗口空间、保护隐私的用户。",
+        "useCase_en": "Run coding agent tool outputs in a local sandbox and search them via SQLite to drastically reduce context window usage."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49363,
+      "forks": 8271,
+      "todayStars": 109,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "aiSummary": {
+        "summary": "Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，先通过专用分词器将 OHLCV 数据量化为离散标记，再利用自回归 Transformer 进行预训练。支持多种模型规模，可用于金融时间序列预测。",
+        "summary_en": "An open-source foundation model for financial candlesticks trained on data from over 45 global exchanges.",
+        "techStack": [
+          "Python",
+          "Transformer",
+          "Hugging Face",
+          "Tokenizer"
+        ],
+        "useCase": "金融时间序列预测与量化交易分析",
+        "useCase_en": "Used for quantitative tasks and forecasting financial market trends using candlestick data."
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 347967,
+      "forks": 29557,
+      "todayStars": 904,
+      "url": "https://github.com/mattpocock/skills",
+      "aiSummary": {
+        "summary": "这是一个为 AI 编程助手提供实用工程技能的开源库。项目包含一系列经过验证、可组合的技能，旨在帮助开发者进行真实的工程实践而非“氛围编码”。支持 Claude、Copilot、Codex 等多种主流工具，提供一键安装和自动更新功能，提升开发效率。",
+        "summary_en": "A collection of composable agent skills for real engineering workflows, designed for Claude, Copilot, and other AI agents.",
+        "techStack": [
+          "Shell"
+        ],
+        "useCase": "为 Claude、Copilot 等 AI 编程助手安装实用工程技能，辅助开发者进行高效、真实的工程实践。",
+        "useCase_en": "Install these composable skills into AI agents to streamline real engineering tasks."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 1625,
+      "forks": 195,
+      "todayStars": 616,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "errorMessage": "AI 请求失败 (unknown): \"timeout of 45000ms exceeded\""
+    },
+    {
+      "index": 10,
+      "fullName": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 8999,
+      "forks": 1183,
+      "todayStars": 232,
+      "url": "https://github.com/openai/plugins",
+      "aiSummary": {
+        "summary": "该项目是 OpenAI Codex 插件的精选示例集合。每个插件遵循特定的目录结构，包含必要的 manifest 文件和辅助组件。项目展示了如何利用 Figma、Notion、iOS/macOS/Web 开发、Expo 等工具构建丰富的 AI 插件，涵盖设计、知识管理及全栈应用开发场景。",
+        "summary_en": "Curated collection of Codex plugin examples for OpenAI, covering various development and design workflows.",
+        "techStack": [
+          "JavaScript",
+          "Codex",
+          "Figma",
+          "Notion",
+          "React Native"
+        ],
+        "useCase": "为 AI 模型开发插件，连接外部工具与服务，实现设计、开发及知识管理等复杂任务。",
+        "useCase_en": "Provides examples of plugins for OpenAI Codex to integrate with external tools and build applications."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-15T16:43:44.437Z",
+    "duration": "652s",
+    "version": "1.0.0"
+  }
+}
