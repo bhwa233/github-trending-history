@@ -70,23 +70,23 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-15 | **成功**: 9 | **失败**: 2
+**最后更新**: 2026-12-16 | **成功**: 10 | **失败**: 1
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 15.3k | 1.7k | Decepticon 是一个自主红队黑客代理，通过 Docker Compose 快速部署本地服务栈。它集成了终端、浏览器、Ghidra 和 BloodHound 等工具，支持用户交互式控制并实时观看代理执行渗透任务。目前支持多平台，正逐步移植至 Rust。 |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage... | TypeScript | 106.2k | 3.2k | HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架。它允许用户通过编写 HTML/CSS/JS 或使用 AI 代理（如 Claude Code）来创建、编辑和重制视频，最终渲染为 MP4 格式。支持浏览器 Studio、桌面应用及命令行等多种使用方式，旨在为人和 AI Agent 提供高效的视频制作工具。 |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 272.8k | 671 | 这是一个由 Nous Research 构建的自我改进 AI 智能体。它具备内置学习循环，能从经验中创建并优化技能，拥有强大的记忆系统。支持在 Telegram、Discord 等多平台运行，提供全功能的终端界面，并内置自动化调度和子代理并行处理能力，可部署在云端或本地。 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust.... | Rust | 13.7k | 1.2k | Horizon 是一个使用 Rust 从零开始重写的 Minecraft 26.3 版本。它完美兼容原版世界与服务器，内置模组系统，支持 HDR、动态光照等增强特性，并具备高性能低内存的专用服务器。需配合原版 Minecraft 使用。 |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更... | TypeScript | 17.1k | 2.7k | 这是一个基于 TypeScript 开发的跨平台成人内容聚合客户端，支持图集、视频、小说等多种资源。具备跨站检索、离线下载、隐私保护及翻译功能，旨在为用户提供一站式的发现、阅读和收藏体验。 |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development... | Shell | 338.3k | 589 | 处理失败 |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 41.0k | 970 | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它利用本地沙箱和 SQLite FTS5 搜索技术索引输出，仅返回代理请求的部分。支持 11 个编码代理，节省 99% 上下文空间，零遥测，数据完全本地化。 |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Fin... | Python | 49.4k | 109 | Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，先通过专用分词器将 OHLCV 数据量化为离散标记，再利用自回归 Transformer 进行预训练。支持多种模型规模，可用于金融时间序列预测。 |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 348.0k | 904 | 这是一个为 AI 编程助手提供实用工程技能的开源库。项目包含一系列经过验证、可组合的技能，旨在帮助开发者进行真实的工程实践而非“氛围编码”。支持 Claude、Copilot、Codex 等多种主流工具，提供一键安装和自动更新功能，提升开发效率。 |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client.... | Rust | 1.6k | 616 | 处理失败 |
-| 11 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins... | JavaScript | 9.0k | 232 | 该项目是 OpenAI Codex 插件的精选示例集合。每个插件遵循特定的目录结构，包含必要的 manifest 文件和辅助组件。项目展示了如何利用 Figma、Notion、iOS/macOS/Web 开发、Expo 等工具构建丰富的 AI 插件，涵盖设计、知识管理及全栈应用开发场景。 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 17.0k | 1.7k | 处理失败 |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage... | TypeScript | 107.7k | 3.2k | HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架，支持通过描述、上传素材或重制视频生成 MP4。它提供浏览器和桌面应用，支持本地 CLI，并能与 Claude Code 等编码代理集成，无需 React 即可实现高效的视频创作与编辑。 |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 273.3k | 672 | Hermes Agent 是 Nous Research 开发的自改进 AI 智能体，具备内置学习循环。它能从经验中创建和优化技能，跨会话记忆用户信息。支持多平台（Telegram、Discord 等）接入，兼容多种大模型，具备强大的终端交互、自动化调度及子代理并行处理能力，可运行于云端或本地。 |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust.... | Rust | 14.4k | 1.2k | 这是一个用 Rust 从零重写的 Minecraft 26.3 版客户端与服务器。它兼容现有的 Java 版世界和服务器，支持多人联机、内置模组系统、HDR、控制器支持及高性能专用服务器。项目需用户自行提供 Java 版 Minecraft 文件。 |
+| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更... | TypeScript | 18.2k | 2.7k | 跨平台成人内容聚合客户端，支持图集、视频、小说、游戏等多种资源。具备聚合搜索、阅读播放、订阅追更、离线下载及隐私保护功能。支持 Android、iOS、Windows 等多端，目前 Android 体验最佳。 |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development... | Shell | 338.9k | 588 | Superpowers 是一个为编码代理设计的软件开发方法论和技能框架。它通过自动技能触发，引导代理从需求分析、设计评审到 TDD 实现的全流程。支持多种主流 AI 编码工具，旨在实现代理的自主、高效开发。 |
+| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 41.5k | 968 | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它通过本地沙箱运行工作并将数据存储在 SQLite FTS5 索引中，仅返回代理请求的部分。这显著减少了上下文窗口使用量（99%），支持 11 个编码代理，零遥测，注重隐私。 |
+| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Fin... | Python | 49.6k | 76 | Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，利用专用分词器量化 OHLCV 数据，并通过自回归 Transformer 进行预训练。该项目支持多种量化任务，已在 45 个全球交易所数据上训练，并推出了 mini、small、base 等不同规模的模型。 |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 348.9k | 953 | 这是一个为真实工程师设计的AI编程助手技能集，包含Shell脚本。它旨在提供小型、可组合且易于适应的工程技能，而非简单的“氛围编码”。支持Claude、Copilot等多种主流AI工具，通过插件形式安装，帮助开发者进行高质量的应用开发。 |
+| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client.... | Rust | 2.2k | 621 | 这是一个用 Rust 编写的非官方 Microsoft Teams 客户端，支持 Windows、Linux 和 macOS。它提供了完整的聊天、频道、通话、会议和日历功能，使用 Teams Web API，支持离线搜索和本地缓存，安全且快速。 |
+| 11 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins... | JavaScript | 9.4k | 106 | 该项目是一个精选的 Codex 插件示例集合，展示了如何构建各类 AI 应用。它提供了标准的插件目录结构、清单文件及市场配置，包含 Figma、Notion、iOS/macOS/Web 应用构建、Expo 等丰富的插件示例，支持技能、MCP 和命令等扩展功能。 |
 
-[查看完整数据](api/github/2026-12-15.json)
+[查看完整数据](api/github/2026-12-16.json)
 <!-- END GITHUB TRENDING -->
 
 
