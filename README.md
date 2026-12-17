@@ -70,21 +70,22 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-16 | **成功**: 10 | **失败**: 1
+**最后更新**: 2026-12-16 | **成功**: 12 | **失败**: 0
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 17.0k | 1.7k | 处理失败 |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage... | TypeScript | 107.7k | 3.2k | HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架，支持通过描述、上传素材或重制视频生成 MP4。它提供浏览器和桌面应用，支持本地 CLI，并能与 Claude Code 等编码代理集成，无需 React 即可实现高效的视频创作与编辑。 |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 273.3k | 672 | Hermes Agent 是 Nous Research 开发的自改进 AI 智能体，具备内置学习循环。它能从经验中创建和优化技能，跨会话记忆用户信息。支持多平台（Telegram、Discord 等）接入，兼容多种大模型，具备强大的终端交互、自动化调度及子代理并行处理能力，可运行于云端或本地。 |
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust.... | Rust | 14.4k | 1.2k | 这是一个用 Rust 从零重写的 Minecraft 26.3 版客户端与服务器。它兼容现有的 Java 版世界和服务器，支持多人联机、内置模组系统、HDR、控制器支持及高性能专用服务器。项目需用户自行提供 Java 版 Minecraft 文件。 |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更... | TypeScript | 18.2k | 2.7k | 跨平台成人内容聚合客户端，支持图集、视频、小说、游戏等多种资源。具备聚合搜索、阅读播放、订阅追更、离线下载及隐私保护功能。支持 Android、iOS、Windows 等多端，目前 Android 体验最佳。 |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development... | Shell | 338.9k | 588 | Superpowers 是一个为编码代理设计的软件开发方法论和技能框架。它通过自动技能触发，引导代理从需求分析、设计评审到 TDD 实现的全流程。支持多种主流 AI 编码工具，旨在实现代理的自主、高效开发。 |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of y... | JavaScript | 41.5k | 968 | 这是一个免费的本地插件，旨在将工具输出从编码代理的上下文窗口中移除。它通过本地沙箱运行工作并将数据存储在 SQLite FTS5 索引中，仅返回代理请求的部分。这显著减少了上下文窗口使用量（99%），支持 11 个编码代理，零遥测，注重隐私。 |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Kronos: A Foundation Model for the Language of Fin... | Python | 49.6k | 76 | Kronos 是首个开源的金融蜡烛图基础模型，专为处理金融数据的高噪声特性设计。它采用两阶段框架，利用专用分词器量化 OHLCV 数据，并通过自回归 Transformer 进行预训练。该项目支持多种量化任务，已在 45 个全球交易所数据上训练，并推出了 mini、small、base 等不同规模的模型。 |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 348.9k | 953 | 这是一个为真实工程师设计的AI编程助手技能集，包含Shell脚本。它旨在提供小型、可组合且易于适应的工程技能，而非简单的“氛围编码”。支持Claude、Copilot等多种主流AI工具，通过插件形式安装，帮助开发者进行高质量的应用开发。 |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client.... | Rust | 2.2k | 621 | 这是一个用 Rust 编写的非官方 Microsoft Teams 客户端，支持 Windows、Linux 和 macOS。它提供了完整的聊天、频道、通话、会议和日历功能，使用 Teams Web API，支持离线搜索和本地缓存，安全且快速。 |
-| 11 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins... | JavaScript | 9.4k | 106 | 该项目是一个精选的 Codex 插件示例集合，展示了如何构建各类 AI 应用。它提供了标准的插件目录结构、清单文件及市场配置，包含 Figma、Notion、iOS/macOS/Web 应用构建、Expo 等丰富的插件示例，支持技能、MCP 和命令等扩展功能。 |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins... | JavaScript | 10.2k | 620 | 这是一个 OpenAI Codex 插件的精选示例集合。项目展示了如何构建包含技能、代理和命令的插件，涵盖 Figma 设计、iOS/macOS/Web 应用开发、Expo 以及 Netlify 等部署场景。开发者可参考这些示例快速上手插件开发。 |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client.... | Rust | 2.7k | 825 | 这是一个用 Rust 编写的跨平台（Windows/Linux/macOS）原生 Microsoft Teams 客户端。支持聊天、频道、通知、富文本编辑、文件预览等功能，使用 Teams Web API 进行同步。应用安全，不存储密码，支持离线搜索和键盘快捷键，旨在提供比网页版更快的体验。 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage... | TypeScript | 108.7k | 2.1k | HyperFrames 是 HeyGen 推出的开源 AI 视频编辑框架，支持通过描述、素材或重制生成 MP4 视频。它将 HTML、CSS、JS 和动画转换为确定性视频，无需 React。支持浏览器 Studio、桌面应用及与 Claude Code 等代理集成，适合快速生成和编辑视频内容。 |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice... | HTML | 71.4k | 753 | 这是一个关于 Claude Code 最佳实践的开源项目，旨在帮助开发者从“氛围编码”转向“代理工程”。它详细介绍了 Subagents、Commands、Skills、Workflows 等核心概念，并提供了丰富的提示词库和热门功能示例（如 Ultrareview、Auto Mode 等），帮助用户提升 Claude Code 的使用效率和代码质量。 |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 349.8k | 1.3k | 该项目提供了一套专为 AI 编程助手（如 Claude、Copilot、Codex 等）设计的工程技能集。旨在帮助开发者进行“真实工程”而非“氛围编码”，技能小巧、可组合且支持自动更新，基于数十年的工程经验。 |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 18.1k | 2.6k | Decepticon 是一个面向红队的自主 AI 黑客代理。它提供 CLI 和自托管 Web 工作空间，集成终端、浏览器、Ghidra 和 BloodHound，允许用户实时监控代理操作。目前正移植至 Rust 并开发桌面应用。 |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | An open-source IDE for C# and .NET, built with Ava... | C# | 1.9k | 523 | 这是一个基于 Avalonia 构建的跨平台开源 IDE，专为 C# 和 .NET 设计。它集成了 Roslyn 引擎、内置调试器（支持热重载和回溯调试）、CPU/内存分析器以及数据库管理工具。支持 Windows、macOS 和 Linux，提供 XAML 设计器和 MCP 服务器，完全免费且无遥测数据，适合个人和商业项目开发。 |
+| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust.... | Rust | 14.9k | 1.0k | Horizon 是一个使用 Rust 从零重写的 Minecraft 26.3 版本客户端和服务器。它兼容现有世界与服务器，支持多人联机、模组系统及高级图形特性（如 HDR、动态光照）。项目旨在提供高性能、低内存占用的游戏体验，并包含官方生存服务器。 |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | ... | Python | 11.0k | 173 | 这是一个生产级 RAG 系统的实战课程，旨在教授现代 AI 系统构建。项目通过构建 arXiv 论文研究助手，涵盖从基础设施、数据管道、BM25 关键词搜索、混合检索到 RAG 管道及代理系统的全过程。强调从基础搜索到 AI 增强的专业路径，包含 Docker、FastAPI、LangGraph 等技术栈。 |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on H... | Python | 3.4k | 6 | 这是一个由社区维护的 vLLM 硬件插件，旨在支持在华为 Ascend（NPU）上运行大语言模型推理。它提供了高性能的推理能力，支持专家并行、微调、评估和强化学习等多种场景。项目活跃，定期发布新版本，并集成了 vLLM 社区资源，帮助用户在 Ascend 硬件上获得最佳体验。 |
+| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, ... | Go | 40.5k | 48 | Trivy 是一款用 Go 语言编写的多功能安全扫描器，支持扫描容器、文件系统、Git 仓库、虚拟机及 Kubernetes 集群。它能检测 OS 包漏洞、CVE、IaC 配置错误、敏感信息及许可证。Trivy 兼容多种平台，并支持与 GitHub Actions 等工具集成，是 DevSecOps 流程中的关键安全工具。 |
+| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go... | Go | 40.7k | 33 | Fiber 是一个受 Express 启发的 Go Web 框架，基于 Fasthttp 构建。它专注于高性能、零内存分配和快速开发，提供了类似 Express 的 API。框架支持 v3 版本，包含 CLI 迁移工具，适合构建高性能 Web 应用和 API。 |
 
 [查看完整数据](api/github/2026-12-16.json)
 <!-- END GITHUB TRENDING -->
