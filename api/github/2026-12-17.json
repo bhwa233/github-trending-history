@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-17",
+  "since": "daily",
+  "totalRepos": 11,
+  "successCount": 11,
+  "failedCount": 0,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11296,
+      "forks": 1343,
+      "todayStars": 1248,
+      "url": "https://github.com/openai/plugins",
+      "aiSummary": {
+        "summary": "这是一个 OpenAI Codex 插件示例集合仓库。它展示了如何构建符合特定规范的插件，涵盖 Figma、Notion、iOS/macOS/Web 应用开发等丰富场景。每个插件包含必要的清单文件和辅助文件，支持技能、代理和 MCP 等功能，供开发者参考创建自己的 AI 应用插件。",
+        "summary_en": "Curated collection of OpenAI Codex plugin examples and templates.",
+        "techStack": [
+          "JavaScript",
+          "OpenAI Codex",
+          "MCP"
+        ],
+        "useCase": "为 OpenAI Codex 开发各类 AI 辅助插件与技能",
+        "useCase_en": "To provide templates and examples for creating OpenAI Codex plugins."
+      }
+    },
+    {
+      "index": 1,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350904,
+      "forks": 29749,
+      "todayStars": 1347,
+      "url": "https://github.com/mattpocock/skills",
+      "aiSummary": {
+        "summary": "这是一个为 AI 代理（如 Claude、Copilot）提供的小型、可组合工程技能集合。旨在帮助开发者进行真正的工程实践，而非“氛围编码”。项目包含 Shell 脚本和配置，支持多种 AI 工具的插件安装，强调可定制性和易用性，基于作者多年的工程经验。",
+        "summary_en": "A collection of reusable engineering skills for AI coding agents.",
+        "techStack": [
+          "Shell",
+          "JSON",
+          "Git"
+        ],
+        "useCase": "为 AI 编程助手提供专业的工程技能和最佳实践，提升代码质量和开发效率。",
+        "useCase_en": "To install reusable engineering skills into AI coding agents like Claude and Copilot."
+      }
+    },
+    {
+      "index": 2,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72568,
+      "forks": 7104,
+      "todayStars": 1265,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "aiSummary": {
+        "summary": "该项目是 Claude Code 的最佳实践指南，旨在从 Vibe Coding 进阶到 Agentic Engineering。它详细展示了如何配置 Subagents、Commands、Skills、Workflows、MCP Servers 等核心功能，并介绍了 Ultrareview、Devcontainers、Auto Mode 等热门插件与高级工作流，帮助用户构建高效的 AI 辅助编程环境。",
+        "summary_en": "A repository of best practices and examples for Claude Code, covering agents, commands, and workflows.",
+        "techStack": [
+          "HTML",
+          "Markdown",
+          "Claude Code",
+          "AI Agents"
+        ],
+        "useCase": "用于学习 Claude Code 的高级配置方法，搭建自动化、智能化的开发工作流。",
+        "useCase_en": "To provide a comprehensive guide and practical examples for using Claude Code features like agents, commands, and workfl"
+      }
+    },
+    {
+      "index": 3,
+      "fullName": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6001,
+      "forks": 644,
+      "todayStars": 265,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "aiSummary": {
+        "summary": "这是一个为 Gemini API 提供技能库的项目，旨在解决大模型知识滞后的问题。它包含多个技能，如 gemini-api-dev（涵盖 API 开发、多模态处理）、gemini-api-cli（命令行工具）和 gemini-embeddings-rag（检索增强生成）。通过添加这些技能，能显著提升代理生成符合最佳实践代码的能力（准确率高达 96%），帮助开发者更高效地构建应用。",
+        "summary_en": "A library of skills bridging the knowledge gap for Gemini agents by providing context on API usage, RAG, and CLI tools.",
+        "techStack": [
+          "Python",
+          "Gemini API",
+          "TypeScript"
+        ],
+        "useCase": "用于增强基于 Gemini 的智能体能力，解决知识滞后问题，提升 API 开发和代码生成的准确率。",
+        "useCase_en": "Enhance Gemini agents with up-to-date context for API development, CLI usage, and RAG pipelines."
+      }
+    },
+    {
+      "index": 4,
+      "fullName": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3076,
+      "forks": 327,
+      "todayStars": 670,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "aiSummary": {
+        "summary": "这是一个用 Rust 编写的原生 Microsoft Teams 客户端，支持 Windows、Linux 和 macOS。它提供聊天、频道、消息编辑、反应、GIF 和搜索等功能。虽然音视频通话目前不稳定，但它是一个快速且非官方的替代方案。",
+        "summary_en": "A native, cross-platform Microsoft Teams client written in Rust.",
+        "techStack": [
+          "Rust",
+          "Web API"
+        ],
+        "useCase": "需要快速、轻量级 Teams 客户端的用户，特别是寻求非官方替代方案或偏好 Rust 技术栈的开发者。",
+        "useCase_en": "A fast, native desktop alternative to the official Microsoft Teams client for Windows, Linux, and macOS users."
+      }
+    },
+    {
+      "index": 5,
+      "fullName": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40986,
+      "forks": 2251,
+      "todayStars": 385,
+      "url": "https://github.com/gofiber/fiber",
+      "aiSummary": {
+        "summary": "Fiber 是一个基于 Fasthttp 的高性能 Go Web 框架，灵感来源于 Express。它专注于零内存分配和极速开发，提供类似 Express 的 API 体验，适合构建高并发、低延迟的 Web 服务。",
+        "summary_en": "A high-performance, Express-inspired web framework for Go built on Fasthttp.",
+        "techStack": [
+          "Go",
+          "Fasthttp",
+          "Express.js"
+        ],
+        "useCase": "适合构建高性能、高并发的 Web 应用程序和 RESTful API 服务。",
+        "useCase_en": "Ideal for building high-performance web applications and APIs with minimal memory overhead."
+      }
+    },
+    {
+      "index": 6,
+      "fullName": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65356,
+      "forks": 11581,
+      "todayStars": 218,
+      "url": "https://github.com/commaai/openpilot",
+      "aiSummary": {
+        "summary": "openpilot 是一个开源的机器人操作系统，旨在升级汽车的驾驶员辅助系统。它支持 300 多种车型，通过 comma four 硬件实现。项目提供多种分支版本，并欢迎社区贡献代码和文档。",
+        "summary_en": "openpilot is an open-source driver assistance system that upgrades existing cars with advanced safety features.",
+        "techStack": [
+          "Python",
+          "Robotics OS",
+          "comma four"
+        ],
+        "useCase": "为 300+ 支持车型升级驾驶员辅助系统",
+        "useCase_en": "Users can upgrade their car's driver assistance system with openpilot on supported hardware."
+      }
+    },
+    {
+      "index": 7,
+      "fullName": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40823,
+      "forks": 1082,
+      "todayStars": 369,
+      "url": "https://github.com/aquasecurity/trivy",
+      "aiSummary": {
+        "summary": "Trivy 是一个用 Go 语言编写的多功能安全扫描器。它能够扫描容器、文件系统、Git 仓库、虚拟机和 Kubernetes，检测漏洞、配置错误、敏感信息和许可证。支持多种语言和平台，集成广泛，是 DevSecOps 流程中不可或缺的安全工具。",
+        "summary_en": "A comprehensive security scanner written in Go to find vulnerabilities, misconfigurations, and secrets in containers and code.",
+        "techStack": [
+          "Go",
+          "Docker",
+          "Kubernetes",
+          "Git"
+        ],
+        "useCase": "适用于 DevSecOps 流程，用于检测容器、Kubernetes 集群及代码仓库中的安全漏洞与配置错误。",
+        "useCase_en": "To identify security vulnerabilities, misconfigurations, and sensitive secrets in software artifacts like containers and"
+      }
+    },
+    {
+      "index": 8,
+      "fullName": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2164,
+      "forks": 151,
+      "todayStars": 386,
+      "url": "https://github.com/Zaneris/passenger",
+      "aiSummary": {
+        "summary": "这是一个跨平台的免费开源 C#/.NET IDE，支持 Windows、macOS 和 Linux。它内置了高级调试功能，如“Step Back”调试、热重载、CPU 和内存分析器，以及强大的数据库工具（DB Deck）。此外，它还提供实时 XAML 预览、Windows Forms 设计器和持续测试支持，且无需账户或遥测，非常适合开发者和 AI 编码代理使用。",
+        "summary_en": "Free, open-source IDE for C# and .NET featuring step-back debugging and profiling.",
+        "techStack": [
+          "C#",
+          ".NET 11"
+        ],
+        "useCase": "适用于 C# 和 .NET 应用程序的开发、调试、性能分析和数据库管理。",
+        "useCase_en": "For C# and .NET developers requiring advanced debugging, profiling, and database tools."
+      }
+    },
+    {
+      "index": 9,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19223,
+      "forks": 3254,
+      "todayStars": 1419,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "aiSummary": {
+        "summary": "Decepticon 是一个基于 Python 的开源自主黑客代理，专为红队渗透测试设计。它利用 AI 自动化攻击链，集成了多种安全工具（如 Ghidra、BloodHound），支持 Docker 部署及浏览器实时监控，旨在提升渗透测试效率与自动化水平。",
+        "summary_en": "Autonomous Red Team hacking agent built with Python and Docker, integrating AI and security tools.",
+        "techStack": [
+          "Python",
+          "Docker",
+          "LangGraph",
+          "LiteLLM",
+          "Neo4j"
+        ],
+        "useCase": "适用于红队渗透测试、自动化攻击链执行及安全研究。",
+        "useCase_en": "Automate red team operations by deploying an AI-powered hacking agent that orchestrates security tools."
+      }
+    },
+    {
+      "index": 10,
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339819,
+      "forks": 30258,
+      "todayStars": 571,
+      "url": "https://github.com/obra/superpowers",
+      "aiSummary": {
+        "summary": "Superpowers 是一个面向 AI 编码代理的框架和软件开发方法论。它通过一套可组合的技能，引导代理从需求分析、规范确认、实施计划制定到自主开发的全过程。支持多种主流 AI 编码工具，强调 TDD、YAGNI 和 DRY 原则，旨在让代理具备自主完成复杂工程任务的能力。",
+        "summary_en": "A framework for enhancing coding agents with structured workflows and autonomous subagent execution.",
+        "techStack": [
+          "Shell",
+          "Agent Framework"
+        ],
+        "useCase": "用于自动化复杂软件工程任务，提升 AI 编码代理的自主开发能力和代码质量。",
+        "useCase_en": "To provide a structured methodology for autonomous software development using coding agents."
+      }
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-18T02:04:31.687Z",
+    "duration": "299s",
+    "version": "1.0.0"
+  }
+}
