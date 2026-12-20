@@ -70,25 +70,26 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-18 | **成功**: 0 | **失败**: 13
+**最后更新**: 2026-12-19 | **成功**: 0 | **失败**: 14
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 352.1k | 1.2k | 处理失败 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 4.1k | 677 | 处理失败 |
-| 3 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins... | JavaScript | 12.0k | 1.1k | 处理失败 |
-| 4 | [php/php-src](https://github.com/php/php-src) | The PHP Interpreter... | C | 42.0k | 24 | 处理失败 |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent int... | Python | 6.6k | 718 | 处理失败 |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Cur... | Python | 65.9k | 719 | 处理失败 |
-| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice... | HTML | 73.6k | 1.2k | 处理失败 |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development... | Shell | 340.5k | 712 | 处理失败 |
-| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, Multi-modal Catalog for Data & AI... | Java | 4.0k | 68 | 处理失败 |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 10.6k | 24 | 处理失败 |
-| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, ... | Go | 41.1k | 323 | 处理失败 |
-| 12 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on H... | Python | 3.5k | 22 | 处理失败 |
-| 13 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for resear... | Python | 3.8k | 38 | 处理失败 |
+| 1 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 3.0k | 351 | 处理失败 |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 5.4k | 1.3k | 处理失败 |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, C... | Python | 52.2k | 91 | 处理失败 |
+| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledg... | JavaScript | 471 | 21 | 处理失败 |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 353.1k | 1.2k | 处理失败 |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Cur... | Python | 66.2k | 382 | 处理失败 |
+| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 11.1k | 595 | 处理失败 |
+| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for resear... | Python | 4.1k | 304 | 处理失败 |
+| 9 | [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine fo... | C | 24.9k | 77 | 处理失败 |
+| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server ... | Python | 15.8k | 299 | 处理失败 |
+| 11 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for t... | Swift | 15.0k | 128 | 处理失败 |
+| 12 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video manag... | TypeScript | 122.3k | 165 | 处理失败 |
+| 13 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent int... | Python | 7.1k | 464 | 处理失败 |
+| 14 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent"... | Python | 40.7k | 78 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-18.json)
+[查看完整数据](api/github/2026-12-19.json)
 <!-- END GITHUB TRENDING -->
 
 
