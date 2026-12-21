@@ -70,26 +70,26 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-19 | **成功**: 0 | **失败**: 14
+**最后更新**: 2026-12-20 | **成功**: 0 | **失败**: 14
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 3.0k | 351 | 处理失败 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 5.4k | 1.3k | 处理失败 |
-| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, C... | Python | 52.2k | 91 | 处理失败 |
-| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledg... | JavaScript | 471 | 21 | 处理失败 |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 353.1k | 1.2k | 处理失败 |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Cur... | Python | 66.2k | 382 | 处理失败 |
-| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 11.1k | 595 | 处理失败 |
-| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | PhysicsNeMo is an open-source framework for resear... | Python | 4.1k | 304 | 处理失败 |
-| 9 | [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine fo... | C | 24.9k | 77 | 处理失败 |
-| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server ... | Python | 15.8k | 299 | 处理失败 |
-| 11 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for t... | Swift | 15.0k | 128 | 处理失败 |
-| 12 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video manag... | TypeScript | 122.3k | 165 | 处理失败 |
-| 13 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent int... | Python | 7.1k | 464 | 处理失败 |
-| 14 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent"... | Python | 40.7k | 78 | 处理失败 |
+| 1 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 4.3k | 1.2k | 处理失败 |
+| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledg... | JavaScript | 851 | 327 | 处理失败 |
+| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 7.0k | 1.4k | 处理失败 |
+| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI: the Agent-User Interaction Protocol. Bring ... | TypeScript | 23.4k | 57 | 处理失败 |
+| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in R... | Rust | 23.1k | 180 | 处理失败 |
+| 6 | [antirez/ds4](https://github.com/antirez/ds4) | DeepSeek 4 Flash and PRO local inference engine fo... | C | 25.1k | 202 | 处理失败 |
+| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, C... | Python | 52.8k | 613 | 处理失败 |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | ... | Python | 31.0k | 352 | 处理失败 |
+| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | claude-red is a curated library of offensive secur... | Python | 13.0k | 188 | 处理失败 |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 11.8k | 533 | 处理失败 |
+| 11 | [immich-app/immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video manag... | TypeScript | 123.0k | 682 | 处理失败 |
+| 12 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness... | TypeScript | 3.0k | 511 | 处理失败 |
+| 13 | [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jail... | Assembly | 953 | 42 | 处理失败 |
+| 14 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local Eleven... | Python | 131.6k | 659 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-19.json)
+[查看完整数据](api/github/2026-12-20.json)
 <!-- END GITHUB TRENDING -->
 
 
