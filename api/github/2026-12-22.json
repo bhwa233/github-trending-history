@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-22",
+  "since": "daily",
+  "totalRepos": 21,
+  "successCount": 0,
+  "failedCount": 21,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 9080,
+      "forks": 795,
+      "todayStars": 2518,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 1,
+      "fullName": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 8324,
+      "forks": 751,
+      "todayStars": 2312,
+      "url": "https://github.com/google/GNM",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 2,
+      "fullName": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12202,
+      "forks": 1293,
+      "todayStars": 568,
+      "url": "https://github.com/deepseek-ai/3FS",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 3,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8038,
+      "forks": 802,
+      "todayStars": 324,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 4,
+      "fullName": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 26777,
+      "forks": 2232,
+      "todayStars": 117,
+      "url": "https://github.com/google/skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 5,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54252,
+      "forks": 7777,
+      "todayStars": 828,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 6,
+      "fullName": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 42509,
+      "forks": 6757,
+      "todayStars": 838,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 7,
+      "fullName": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 12573,
+      "forks": 1879,
+      "todayStars": 1025,
+      "url": "https://github.com/NVIDIA/garak",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 8,
+      "fullName": "google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": 32528,
+      "forks": 3210,
+      "todayStars": 510,
+      "url": "https://github.com/google-research/harness2",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 9,
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60054,
+      "forks": 4656,
+      "todayStars": 63,
+      "url": "https://github.com/alibaba/open-code-review",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 10,
+      "fullName": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 5092,
+      "forks": 790,
+      "todayStars": 1089,
+      "url": "https://github.com/openhackai/OpenHack",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 11,
+      "fullName": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 13221,
+      "forks": 1397,
+      "todayStars": 920,
+      "url": "https://github.com/MengTo/Skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 12,
+      "fullName": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23772,
+      "forks": 2780,
+      "todayStars": 338,
+      "url": "https://github.com/1jehuang/jcode",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 13,
+      "fullName": "twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "language": "JavaScript",
+      "stars": 175436,
+      "forks": 78584,
+      "todayStars": 22,
+      "url": "https://github.com/twbs/bootstrap",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 14,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 167469,
+      "forks": 17513,
+      "todayStars": 432,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 15,
+      "fullName": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 13327,
+      "forks": 1009,
+      "todayStars": 802,
+      "url": "https://github.com/fastrepl/anarlog",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 16,
+      "fullName": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 128603,
+      "forks": 16718,
+      "todayStars": 321,
+      "url": "https://github.com/earendil-works/pi",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 17,
+      "fullName": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "language": "HTML",
+      "stars": 7529,
+      "forks": 358,
+      "todayStars": 127,
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 18,
+      "fullName": "vitejs/vite",
+      "description": "Next generation frontend tooling. It's fast!",
+      "language": "TypeScript",
+      "stars": 84826,
+      "forks": 9340,
+      "todayStars": 42,
+      "url": "https://github.com/vitejs/vite",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 19,
+      "fullName": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 10575,
+      "forks": 655,
+      "todayStars": 1949,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 20,
+      "fullName": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 100780,
+      "forks": 14745,
+      "todayStars": 417,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-23T03:13:13.524Z",
+    "duration": "120s",
+    "version": "1.0.0"
+  }
+}

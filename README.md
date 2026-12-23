@@ -70,28 +70,33 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-21 | **成功**: 0 | **失败**: 16
+**最后更新**: 2026-12-22 | **成功**: 0 | **失败**: 21
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,899+ reusable AI agent skills for Claude Code, C... | Python | 53.6k | 753 | 处理失败 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 9.2k | 1.9k | 处理失败 |
-| 3 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 7.0k | 1.8k | 处理失败 |
-| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness... | TypeScript | 4.2k | 1.1k | 处理失败 |
-| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local Eleven... | Python | 133.4k | 1.6k | 处理失败 |
-| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 12.7k | 793 | 处理失败 |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent"... | Python | 41.8k | 311 | 处理失败 |
-| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner... | Python | 12.0k | 678 | 处理失败 |
-| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Get production-ready images, video, audio, and 3D ... | Python | 5.8k | 115 | 处理失败 |
-| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system.... | JavaScript | 326.4k | 616 | 处理失败 |
-| 11 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in R... | Rust | 23.5k | 442 | 处理失败 |
-| 12 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Open firmware for the Echo Show 5, 1st and 2nd gen... | Go | 1.8k | 159 | 处理失败 |
-| 13 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | The open framework AI agents use to share knowledg... | JavaScript | 1.2k | 471 | 处理失败 |
-| 14 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designe... | C++ | 11.7k | 396 | 处理失败 |
-| 15 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 ... | Python | 78.2k | 137 | 处理失败 |
-| 16 | [MengTo/Skills](https://github.com/MengTo/Skills) | Agent skills for designers and builders using Code... | HTML | 12.6k | 505 | 处理失败 |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 9.1k | 2.5k | 处理失败 |
+| 2 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 8.3k | 2.3k | 处理失败 |
+| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designe... | C++ | 12.2k | 568 | 处理失败 |
+| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 8.0k | 324 | 处理失败 |
+| 5 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies... | Python | 26.8k | 117 | 处理失败 |
+| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,913+ reusable AI agent skills for Claude Code, C... | Python | 54.3k | 828 | 处理失败 |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent"... | Python | 42.5k | 838 | 处理失败 |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner... | Python | 12.6k | 1.0k | 处理失败 |
+| 9 | [google-research/harness2](https://github.com/google-research/harness2) | ... | Python | 32.5k | 510 | 处理失败 |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.1k | 63 | 处理失败 |
+| 11 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness... | TypeScript | 5.1k | 1.1k | 处理失败 |
+| 12 | [MengTo/Skills](https://github.com/MengTo/Skills) | Agent skills for designers and builders using Code... | HTML | 13.2k | 920 | 处理失败 |
+| 13 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in R... | Rust | 23.8k | 338 | 处理失败 |
+| 14 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | The most popular HTML, CSS, and JavaScript framewo... | JavaScript | 175.4k | 22 | 处理失败 |
+| 15 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 167.5k | 432 | 处理失败 |
+| 16 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 13.3k | 802 | 处理失败 |
+| 17 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 128.6k | 321 | 处理失败 |
+| 18 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI motion agent, a library of 43+ crafted transiti... | HTML | 7.5k | 127 | 处理失败 |
+| 19 | [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast!... | TypeScript | 84.8k | 42 | 处理失败 |
+| 20 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 10.6k | 1.9k | 处理失败 |
+| 21 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake w... | Python | 100.8k | 417 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-21.json)
+[查看完整数据](api/github/2026-12-22.json)
 <!-- END GITHUB TRENDING -->
 
 
