@@ -70,33 +70,35 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-22 | **成功**: 0 | **失败**: 21
+**最后更新**: 2026-12-23 | **成功**: 0 | **失败**: 23
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 9.1k | 2.5k | 处理失败 |
-| 2 | [google/GNM](https://github.com/google/GNM) | An open ecosystem of parametric human models and p... | Python | 8.3k | 2.3k | 处理失败 |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | A high-performance distributed file system designe... | C++ | 12.2k | 568 | 处理失败 |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 8.0k | 324 | 处理失败 |
-| 5 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies... | Python | 26.8k | 117 | 处理失败 |
-| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,913+ reusable AI agent skills for Claude Code, C... | Python | 54.3k | 828 | 处理失败 |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | "Vibe-Trading: Your Personal Trading Agent"... | Python | 42.5k | 838 | 处理失败 |
-| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner... | Python | 12.6k | 1.0k | 处理失败 |
-| 9 | [google-research/harness2](https://github.com/google-research/harness2) | ... | Python | 32.5k | 510 | 处理失败 |
-| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.1k | 63 | 处理失败 |
-| 11 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | The #1 Open Source Pentest Harness... | TypeScript | 5.1k | 1.1k | 处理失败 |
-| 12 | [MengTo/Skills](https://github.com/MengTo/Skills) | Agent skills for designers and builders using Code... | HTML | 13.2k | 920 | 处理失败 |
-| 13 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | High performance coding agent harness written in R... | Rust | 23.8k | 338 | 处理失败 |
-| 14 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | The most popular HTML, CSS, and JavaScript framewo... | JavaScript | 175.4k | 22 | 处理失败 |
-| 15 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 167.5k | 432 | 处理失败 |
-| 16 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 13.3k | 802 | 处理失败 |
-| 17 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 128.6k | 321 | 处理失败 |
-| 18 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI motion agent, a library of 43+ crafted transiti... | HTML | 7.5k | 127 | 处理失败 |
-| 19 | [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast!... | TypeScript | 84.8k | 42 | 处理失败 |
-| 20 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code... | TypeScript | 10.6k | 1.9k | 处理失败 |
-| 21 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake w... | Python | 100.8k | 417 | 处理失败 |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents... | Python | 29.6k | 14 | 处理失败 |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints... | Python | 30.2k | 34 | 处理失败 |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platf... | Java | 34.5k | 17 | 处理失败 |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript ... | TypeScript | 37.2k | 1 | 处理失败 |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | web development for the rest of us... | JavaScript | 90.2k | 24 | 处理失败 |
+| 6 | [golang/go](https://github.com/golang/go) | The Go programming language... | Go | 138.4k | 45 | 处理失败 |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | Scalable, Portable and Distributed Gradient Boosti... | C++ | 29.2k | 5 | 处理失败 |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference a... | Python | 99.4k | 55 | 处理失败 |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native... | TypeScript | 215.2k | 139 | 处理失败 |
+| 10 | [electron/electron](https://github.com/electron/electron) | Build cross-platform desktop apps with JavaScript,... | C++ | 124.5k | 17 | 处理失败 |
+| 11 | [eslint/eslint](https://github.com/eslint/eslint) | Find and fix problems in your JavaScript code.... | JavaScript | 27.8k | 4 | 处理失败 |
+| 12 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-ti... | Rust | 110.1k | 649 | 处理失败 |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | The world’s fastest framework for building website... | Go | 90.9k | 14 | 处理失败 |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 168.7k | 1.2k | 处理失败 |
+| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | The MongoDB Database... | C++ | 28.8k | 7 | 处理失败 |
+| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Mod... | Java | 38.6k | 23 | 处理失败 |
+| 17 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 8.7k | 851 | 处理失败 |
+| 18 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 11.3k | 3.0k | 处理失败 |
+| 19 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 129.0k | 526 | 处理失败 |
+| 20 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including... | TypeScript | 59.2k | 34 | 处理失败 |
+| 21 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.4k | 414 | 处理失败 |
+| 22 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library.... | JavaScript | 122.3k | 150 | 处理失败 |
+| 23 | [evanw/esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web... | Go | 40.3k | 4 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-22.json)
+[查看完整数据](api/github/2026-12-23.json)
 <!-- END GITHUB TRENDING -->
 
 

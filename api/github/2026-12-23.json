@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-23",
+  "since": "daily",
+  "totalRepos": 23,
+  "successCount": 0,
+  "failedCount": 23,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 29568,
+      "forks": 6805,
+      "todayStars": 14,
+      "url": "https://github.com/mlflow/mlflow",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 1,
+      "fullName": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "stars": 30200,
+      "forks": 3407,
+      "todayStars": 34,
+      "url": "https://github.com/pydantic/pydantic",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 2,
+      "fullName": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "stars": 34465,
+      "forks": 15791,
+      "todayStars": 17,
+      "url": "https://github.com/apache/kafka",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 3,
+      "fullName": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "stars": 37209,
+      "forks": 1264,
+      "todayStars": 1,
+      "url": "https://github.com/solidjs/solid",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 4,
+      "fullName": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars": 90247,
+      "forks": 5463,
+      "todayStars": 24,
+      "url": "https://github.com/sveltejs/svelte",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 5,
+      "fullName": "golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "stars": 138416,
+      "forks": 19612,
+      "todayStars": 45,
+      "url": "https://github.com/golang/go",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 6,
+      "fullName": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "stars": 29181,
+      "forks": 9048,
+      "todayStars": 5,
+      "url": "https://github.com/dmlc/xgboost",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 7,
+      "fullName": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars": 99441,
+      "forks": 26724,
+      "todayStars": 55,
+      "url": "https://github.com/vllm-project/vllm",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 8,
+      "fullName": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 215173,
+      "forks": 61969,
+      "todayStars": 139,
+      "url": "https://github.com/n8n-io/n8n",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 9,
+      "fullName": "electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "stars": 124536,
+      "forks": 18021,
+      "todayStars": 17,
+      "url": "https://github.com/electron/electron",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 10,
+      "fullName": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "stars": 27783,
+      "forks": 5241,
+      "todayStars": 4,
+      "url": "https://github.com/eslint/eslint",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 11,
+      "fullName": "ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": 110109,
+      "forks": 14185,
+      "todayStars": 649,
+      "url": "https://github.com/ruvnet/RuView",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 12,
+      "fullName": "gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars": 90909,
+      "forks": 8494,
+      "todayStars": 14,
+      "url": "https://github.com/gohugoio/hugo",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 13,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 168659,
+      "forks": 17615,
+      "todayStars": 1249,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 14,
+      "fullName": "mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "stars": 28792,
+      "forks": 5881,
+      "todayStars": 7,
+      "url": "https://github.com/mongodb/mongo",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 15,
+      "fullName": "keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "stars": 38613,
+      "forks": 9417,
+      "todayStars": 23,
+      "url": "https://github.com/keycloak/keycloak",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 16,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 8740,
+      "forks": 868,
+      "todayStars": 851,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 17,
+      "fullName": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 11280,
+      "forks": 931,
+      "todayStars": 2957,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 18,
+      "fullName": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 129019,
+      "forks": 16769,
+      "todayStars": 526,
+      "url": "https://github.com/earendil-works/pi",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 19,
+      "fullName": "appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "stars": 59243,
+      "forks": 5941,
+      "todayStars": 34,
+      "url": "https://github.com/appwrite/appwrite",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 20,
+      "fullName": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60436,
+      "forks": 4682,
+      "todayStars": 414,
+      "url": "https://github.com/alibaba/open-code-review",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 21,
+      "fullName": "mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars": 122332,
+      "forks": 37472,
+      "todayStars": 150,
+      "url": "https://github.com/mrdoob/three.js",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 22,
+      "fullName": "evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "stars": 40328,
+      "forks": 1447,
+      "todayStars": 4,
+      "url": "https://github.com/evanw/esbuild",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-24T03:05:04.166Z",
+    "duration": "130s",
+    "version": "1.0.0"
+  }
+}
