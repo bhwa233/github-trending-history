@@ -70,35 +70,30 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-23 | **成功**: 0 | **失败**: 23
+**最后更新**: 2026-12-24 | **成功**: 0 | **失败**: 18
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents... | Python | 29.6k | 14 | 处理失败 |
-| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints... | Python | 30.2k | 34 | 处理失败 |
-| 3 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platf... | Java | 34.5k | 17 | 处理失败 |
-| 4 | [solidjs/solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript ... | TypeScript | 37.2k | 1 | 处理失败 |
-| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | web development for the rest of us... | JavaScript | 90.2k | 24 | 处理失败 |
-| 6 | [golang/go](https://github.com/golang/go) | The Go programming language... | Go | 138.4k | 45 | 处理失败 |
-| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | Scalable, Portable and Distributed Gradient Boosti... | C++ | 29.2k | 5 | 处理失败 |
-| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference a... | Python | 99.4k | 55 | 处理失败 |
-| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | Fair-code workflow automation platform with native... | TypeScript | 215.2k | 139 | 处理失败 |
-| 10 | [electron/electron](https://github.com/electron/electron) | Build cross-platform desktop apps with JavaScript,... | C++ | 124.5k | 17 | 处理失败 |
-| 11 | [eslint/eslint](https://github.com/eslint/eslint) | Find and fix problems in your JavaScript code.... | JavaScript | 27.8k | 4 | 处理失败 |
-| 12 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-ti... | Rust | 110.1k | 649 | 处理失败 |
-| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | The world’s fastest framework for building website... | Go | 90.9k | 14 | 处理失败 |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 168.7k | 1.2k | 处理失败 |
-| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | The MongoDB Database... | C++ | 28.8k | 7 | 处理失败 |
-| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Mod... | Java | 38.6k | 23 | 处理失败 |
-| 17 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 8.7k | 851 | 处理失败 |
-| 18 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 11.3k | 3.0k | 处理失败 |
-| 19 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 129.0k | 526 | 处理失败 |
-| 20 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | The open-source cloud for agents & devs. Including... | TypeScript | 59.2k | 34 | 处理失败 |
-| 21 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.4k | 414 | 处理失败 |
-| 22 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library.... | JavaScript | 122.3k | 150 | 处理失败 |
-| 23 | [evanw/esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web... | Go | 40.3k | 4 | 处理失败 |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 170.2k | 1.3k | 处理失败 |
+| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 9.5k | 560 | 处理失败 |
+| 3 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies... | Python | 27.5k | 267 | 处理失败 |
+| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 12.4k | 1.7k | 处理失败 |
+| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 129.4k | 422 | 处理失败 |
+| 6 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own su... | TypeScript | 211.2k | 3.0k | 处理失败 |
+| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 10.2k | 986 | 处理失败 |
+| 8 | [f/prompts.chat](https://github.com/f/prompts.chat) | f.k.a. Awesome ChatGPT Prompts. Share, discover, a... | MDX | 181.2k | 127 | 处理失败 |
+| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake w... | Python | 102.0k | 450 | 处理失败 |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.9k | 444 | 处理失败 |
+| 11 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Pyt... | Python | 65.8k | 75 | 处理失败 |
+| 12 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 14.2k | 373 | 处理失败 |
+| 13 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills... | Python | 211.9k | 414 | 处理失败 |
+| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and mor... | TypeScript | 111.1k | 1.1k | 处理失败 |
+| 15 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | A lightweight sandboxing tool for enforcing filesy... | TypeScript | 8.4k | 435 | 处理失败 |
+| 16 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code... | Rust | 9.9k | 118 | 处理失败 |
+| 17 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 17.1k | 361 | 处理失败 |
+| 18 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo.... | Python | 248 | 37 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-23.json)
+[查看完整数据](api/github/2026-12-24.json)
 <!-- END GITHUB TRENDING -->
 
 
