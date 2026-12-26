@@ -70,30 +70,27 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-24 | **成功**: 0 | **失败**: 18
+**最后更新**: 2026-12-25 | **成功**: 0 | **失败**: 15
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 170.2k | 1.3k | 处理失败 |
-| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 9.5k | 560 | 处理失败 |
-| 3 | [google/skills](https://github.com/google/skills) | Agent Skills for Google products and technologies... | Python | 27.5k | 267 | 处理失败 |
-| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent (NOCA): a computer-use ... | Python | 12.4k | 1.7k | 处理失败 |
-| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI... | TypeScript | 129.4k | 422 | 处理失败 |
-| 6 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own su... | TypeScript | 211.2k | 3.0k | 处理失败 |
-| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 10.2k | 986 | 处理失败 |
-| 8 | [f/prompts.chat](https://github.com/f/prompts.chat) | f.k.a. Awesome ChatGPT Prompts. Share, discover, a... | MDX | 181.2k | 127 | 处理失败 |
-| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake w... | Python | 102.0k | 450 | 处理失败 |
-| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 60.9k | 444 | 处理失败 |
-| 11 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Pyt... | Python | 65.8k | 75 | 处理失败 |
-| 12 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Open-source, local-first AI notepad for private me... | Rust | 14.2k | 373 | 处理失败 |
-| 13 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills... | Python | 211.9k | 414 | 处理失败 |
-| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and mor... | TypeScript | 111.1k | 1.1k | 处理失败 |
-| 15 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | A lightweight sandboxing tool for enforcing filesy... | TypeScript | 8.4k | 435 | 处理失败 |
-| 16 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code... | Rust | 9.9k | 118 | 处理失败 |
-| 17 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 17.1k | 361 | 处理失败 |
-| 18 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Take control of your Volvo.... | Python | 248 | 37 | 处理失败 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 18.2k | 950 | 处理失败 |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness Claude Code Codex Antigr... | Dart | 77.9k | 2.4k | 处理失败 |
+| 3 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 10.2k | 870 | 处理失败 |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 61.3k | 469 | 处理失败 |
+| 5 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents... | Python | 30.3k | 69 | 处理失败 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 171.9k | 2.0k | 处理失败 |
+| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 11.6k | 1.5k | 处理失败 |
+| 8 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2)... | C | 3.8k | 281 | 处理失败 |
+| 9 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high... | TypeScript | 9.7k | 83 | 处理失败 |
+| 10 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code... | Rust | 10.3k | 294 | 处理失败 |
+| 11 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Unofficial Firefox VPN client for Android, Windows... | Go | 2.5k | 340 | 处理失败 |
+| 12 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 26.1k | 354 | 处理失败 |
+| 13 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Pyt... | Python | 66.1k | 271 | 处理失败 |
+| 14 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 7.5k | 142 | 处理失败 |
+| 15 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and mor... | TypeScript | 112.4k | 1.3k | 处理失败 |
 
-[查看完整数据](api/github/2026-12-24.json)
+[查看完整数据](api/github/2026-12-25.json)
 <!-- END GITHUB TRENDING -->
 
 
