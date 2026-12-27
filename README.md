@@ -70,27 +70,27 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-25 | **成功**: 0 | **失败**: 15
+**最后更新**: 2026-12-26 | **成功**: 0 | **失败**: 15
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 18.2k | 950 | 处理失败 |
-| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness Claude Code Codex Antigr... | Dart | 77.9k | 2.4k | 处理失败 |
-| 3 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 10.2k | 870 | 处理失败 |
-| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 61.3k | 469 | 处理失败 |
-| 5 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents... | Python | 30.3k | 69 | 处理失败 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 171.9k | 2.0k | 处理失败 |
-| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 11.6k | 1.5k | 处理失败 |
-| 8 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2)... | C | 3.8k | 281 | 处理失败 |
-| 9 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high... | TypeScript | 9.7k | 83 | 处理失败 |
-| 10 | [pydantic/monty](https://github.com/pydantic/monty) | A secure Python sandbox, written in Rust, for code... | Rust | 10.3k | 294 | 处理失败 |
-| 11 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Unofficial Firefox VPN client for Android, Windows... | Go | 2.5k | 340 | 处理失败 |
-| 12 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 26.1k | 354 | 处理失败 |
-| 13 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Pyt... | Python | 66.1k | 271 | 处理失败 |
-| 14 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 7.5k | 142 | 处理失败 |
-| 15 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and mor... | TypeScript | 112.4k | 1.3k | 处理失败 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 19.7k | 1.3k | 处理失败 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 8.1k | 512 | 处理失败 |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 173.1k | 1.3k | 处理失败 |
+| 4 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 15.4k | 207 | 处理失败 |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 13.0k | 1.4k | 处理失败 |
+| 6 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | ... | TypeScript | 11.0k | 253 | 处理失败 |
+| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 26.9k | 938 | 处理失败 |
+| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 61.9k | 433 | 处理失败 |
+| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 10.8k | 740 | 处理失败 |
+| 10 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, o... | Python | 6.5k | 906 | 处理失败 |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 7.3k | 71 | 处理失败 |
+| 12 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customiz... | TypeScript | 37.9k | 183 | 处理失败 |
+| 13 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | 收录某些奇怪的视频。... | JavaScript | 6.3k | 930 | 处理失败 |
+| 14 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 86.4k | 71 | 处理失败 |
+| 15 | [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent... | TypeScript | 9.3k | 157 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-25.json)
+[查看完整数据](api/github/2026-12-26.json)
 <!-- END GITHUB TRENDING -->
 
 
