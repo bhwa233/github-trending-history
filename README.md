@@ -70,27 +70,25 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-26 | **成功**: 0 | **失败**: 15
+**最后更新**: 2026-12-27 | **成功**: 0 | **失败**: 13
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 19.7k | 1.3k | 处理失败 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 8.1k | 512 | 处理失败 |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for ... | Python | 173.1k | 1.3k | 处理失败 |
-| 4 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 15.4k | 207 | 处理失败 |
-| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API clie... | Python | 13.0k | 1.4k | 处理失败 |
-| 6 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | ... | TypeScript | 11.0k | 253 | 处理失败 |
-| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI... | TypeScript | 26.9k | 938 | 处理失败 |
-| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba'... | Go | 61.9k | 433 | 处理失败 |
-| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 10.8k | 740 | 处理失败 |
-| 10 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, o... | Python | 6.5k | 906 | 处理失败 |
-| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 7.3k | 71 | 处理失败 |
-| 12 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customiz... | TypeScript | 37.9k | 183 | 处理失败 |
-| 13 | [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) | 收录某些奇怪的视频。... | JavaScript | 6.3k | 930 | 处理失败 |
-| 14 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 86.4k | 71 | 处理失败 |
-| 15 | [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent... | TypeScript | 9.3k | 157 | 处理失败 |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 21.3k | 1.6k | 处理失败 |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 9.2k | 770 | 处理失败 |
+| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet... | Python | 127.0k | 1.9k | 处理失败 |
+| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 8.1k | 675 | 处理失败 |
+| 5 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 16.0k | 649 | 处理失败 |
+| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 87.3k | 963 | 处理失败 |
+| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 11.4k | 504 | 处理失败 |
+| 8 | [openai/whisper](https://github.com/openai/whisper) | Robust Speech Recognition via Large-Scale Weak Sup... | Python | 116.4k | 204 | 处理失败 |
+| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built ... | Python | 1.2k | 227 | 处理失败 |
+| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s sof... | JavaScript | 14.7k | 1.5k | 处理失败 |
+| 11 | [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent... | TypeScript | 9.6k | 200 | 处理失败 |
+| 12 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and An... | TypeScript | 1.8k | 58 | 处理失败 |
+| 13 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation,... | Python | 8.1k | 230 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-26.json)
+[查看完整数据](api/github/2026-12-27.json)
 <!-- END GITHUB TRENDING -->
 
 
