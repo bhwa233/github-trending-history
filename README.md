@@ -70,25 +70,23 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-27 | **成功**: 0 | **失败**: 13
+**最后更新**: 2026-12-28 | **成功**: 0 | **失败**: 11
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily... | Python | 21.3k | 1.6k | 处理失败 |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 9.2k | 770 | 处理失败 |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet... | Python | 127.0k | 1.9k | 处理失败 |
-| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 8.1k | 675 | 处理失败 |
-| 5 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 16.0k | 649 | 处理失败 |
-| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 87.3k | 963 | 处理失败 |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | Skills, prompts, and scripts used to build and rep... | JavaScript | 11.4k | 504 | 处理失败 |
-| 8 | [openai/whisper](https://github.com/openai/whisper) | Robust Speech Recognition via Large-Scale Weak Sup... | Python | 116.4k | 204 | 处理失败 |
-| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built ... | Python | 1.2k | 227 | 处理失败 |
-| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s sof... | JavaScript | 14.7k | 1.5k | 处理失败 |
-| 11 | [agegr/pi-web](https://github.com/agegr/pi-web) | Web UI for the pi coding agent... | TypeScript | 9.6k | 200 | 处理失败 |
-| 12 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and An... | TypeScript | 1.8k | 58 | 处理失败 |
-| 13 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation,... | Python | 8.1k | 230 | 处理失败 |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 11.3k | 1.5k | 处理失败 |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more s... | Python | 22.9k | 1.9k | 处理失败 |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Open source WeChat client alternative for desktop,... | Rust | 4.0k | 841 | 处理失败 |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 28.6k | 1.5k | 处理失败 |
+| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation,... | Python | 8.8k | 680 | 处理失败 |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and An... | TypeScript | 2.7k | 920 | 处理失败 |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 16.6k | 605 | 处理失败 |
+| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built ... | Python | 1.8k | 532 | 处理失败 |
+| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet... | Python | 128.9k | 2.2k | 处理失败 |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 88.5k | 1.1k | 处理失败 |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 9.1k | 910 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-27.json)
+[查看完整数据](api/github/2026-12-28.json)
 <!-- END GITHUB TRENDING -->
 
 
