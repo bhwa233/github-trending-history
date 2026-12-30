@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-29",
+  "since": "daily",
+  "totalRepos": 11,
+  "successCount": 0,
+  "failedCount": 11,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 13342,
+      "forks": 1090,
+      "todayStars": 2086,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 1,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 30605,
+      "forks": 5380,
+      "todayStars": 2508,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 2,
+      "fullName": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 23947,
+      "forks": 3091,
+      "todayStars": 1197,
+      "url": "https://github.com/Thysrael/Horizon",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 3,
+      "fullName": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "stars": 5292,
+      "forks": 2175,
+      "todayStars": 1877,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 4,
+      "fullName": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 8016,
+      "forks": 606,
+      "todayStars": 295,
+      "url": "https://github.com/shinyobjectz/raea",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 5,
+      "fullName": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 96764,
+      "forks": 11863,
+      "todayStars": 280,
+      "url": "https://github.com/infiniflow/ragflow",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 6,
+      "fullName": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars": 130458,
+      "forks": 11707,
+      "todayStars": 1676,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 7,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 361025,
+      "forks": 30553,
+      "todayStars": 1134,
+      "url": "https://github.com/mattpocock/skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 8,
+      "fullName": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 133148,
+      "forks": 8156,
+      "todayStars": 561,
+      "url": "https://github.com/pbakaus/impeccable",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 9,
+      "fullName": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 17748,
+      "forks": 1702,
+      "todayStars": 692,
+      "url": "https://github.com/HeyPuter/everything",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 10,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277595,
+      "forks": 63839,
+      "todayStars": 390,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-30T03:21:06.733Z",
+    "duration": "60s",
+    "version": "1.0.0"
+  }
+}

@@ -70,23 +70,23 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-28 | **成功**: 0 | **失败**: 11
+**最后更新**: 2026-12-29 | **成功**: 0 | **失败**: 11
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 11.3k | 1.5k | 处理失败 |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more s... | Python | 22.9k | 1.9k | 处理失败 |
-| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Open source WeChat client alternative for desktop,... | Rust | 4.0k | 841 | 处理失败 |
-| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 28.6k | 1.5k | 处理失败 |
-| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | A Python framework for GPU-accelerated simulation,... | Python | 8.8k | 680 | 处理失败 |
-| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and An... | TypeScript | 2.7k | 920 | 处理失败 |
-| 7 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools:... | C++ | 16.6k | 605 | 处理失败 |
-| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open-source anti-detect fingerprint browser built ... | Python | 1.8k | 532 | 处理失败 |
-| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet... | Python | 128.9k | 2.2k | 处理失败 |
-| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 88.5k | 1.1k | 处理失败 |
-| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Claude skills for LinkedIn. 12 Claude Code and Cod... | Python | 9.1k | 910 | 处理失败 |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 13.3k | 2.1k | 处理失败 |
+| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team... | Python | 30.6k | 2.5k | 处理失败 |
+| 3 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more s... | Python | 23.9k | 1.2k | 处理失败 |
+| 4 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Open source WeChat client alternative for desktop,... | Rust | 5.3k | 1.9k | 处理失败 |
+| 5 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make.... | TypeScript | 8.0k | 295 | 处理失败 |
+| 6 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-A... | Go | 96.8k | 280 | 处理失败 |
+| 7 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet... | Python | 130.5k | 1.7k | 处理失败 |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 361.0k | 1.1k | 处理失败 |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer... | Rust | 133.1k | 561 | 处理失败 |
+| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | We're rebuilding and open-sourcing the world’s sof... | JavaScript | 17.7k | 692 | 处理失败 |
+| 11 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you... | Python | 277.6k | 390 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-28.json)
+[查看完整数据](api/github/2026-12-29.json)
 <!-- END GITHUB TRENDING -->
 
 
