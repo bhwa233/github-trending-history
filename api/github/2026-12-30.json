@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-30",
+  "since": "daily",
+  "totalRepos": 16,
+  "successCount": 0,
+  "failedCount": 16,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 32972,
+      "forks": 3495,
+      "todayStars": 2574,
+      "url": "https://github.com/cursor/plugins",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 1,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 14966,
+      "forks": 1202,
+      "todayStars": 2326,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 2,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 362574,
+      "forks": 30658,
+      "todayStars": 1689,
+      "url": "https://github.com/mattpocock/skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 3,
+      "fullName": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "stars": 46829,
+      "forks": 5298,
+      "todayStars": 495,
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 4,
+      "fullName": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 134136,
+      "forks": 8208,
+      "todayStars": 1065,
+      "url": "https://github.com/pbakaus/impeccable",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 5,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 32267,
+      "forks": 5677,
+      "todayStars": 2052,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 6,
+      "fullName": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 97280,
+      "forks": 11921,
+      "todayStars": 635,
+      "url": "https://github.com/infiniflow/ragflow",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 7,
+      "fullName": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "stars": 5786,
+      "forks": 2347,
+      "todayStars": 1024,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 8,
+      "fullName": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "stars": 70037,
+      "forks": 10488,
+      "todayStars": 313,
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 9,
+      "fullName": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 89871,
+      "forks": 7235,
+      "todayStars": 403,
+      "url": "https://github.com/opendatalab/MinerU",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 10,
+      "fullName": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 226531,
+      "forks": 11810,
+      "todayStars": 515,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 11,
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 346201,
+      "forks": 30670,
+      "todayStars": 541,
+      "url": "https://github.com/obra/superpowers",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 12,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 6144,
+      "forks": 470,
+      "todayStars": 1170,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 13,
+      "fullName": "yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "stars": 2867,
+      "forks": 434,
+      "todayStars": 520,
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 14,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 278302,
+      "forks": 63959,
+      "todayStars": 776,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 15,
+      "fullName": "togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": "",
+      "stars": 33129,
+      "forks": 6836,
+      "todayStars": 1164,
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-12-31T03:31:36.124Z",
+    "duration": "88s",
+    "version": "1.0.0"
+  }
+}
