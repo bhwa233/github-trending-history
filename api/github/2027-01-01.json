@@ -1,0 +1,179 @@
+{
+  "date": "2027-01-01",
+  "since": "daily",
+  "totalRepos": 15,
+  "successCount": 0,
+  "failedCount": 15,
+  "repos": [
+    {
+      "index": 0,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "stars": 9764,
+      "forks": 656,
+      "todayStars": 1564,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 1,
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 364978,
+      "forks": 30858,
+      "todayStars": 1051,
+      "url": "https://github.com/mattpocock/skills",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 2,
+      "fullName": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 228438,
+      "forks": 11928,
+      "todayStars": 909,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 3,
+      "fullName": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 6985,
+      "forks": 632,
+      "todayStars": 124,
+      "url": "https://github.com/t8y2/motty",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 4,
+      "fullName": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42514,
+      "forks": 2816,
+      "todayStars": 45,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 5,
+      "fullName": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "stars": 28405,
+      "forks": 2229,
+      "todayStars": 362,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 6,
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 56512,
+      "forks": 6657,
+      "todayStars": 444,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 7,
+      "fullName": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 43834,
+      "forks": 3632,
+      "todayStars": 684,
+      "url": "https://github.com/soxoj/maigret",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 8,
+      "fullName": "google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "stars": 12685,
+      "forks": 983,
+      "todayStars": 144,
+      "url": "https://github.com/google/osv-scanner",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 9,
+      "fullName": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73655,
+      "forks": 3563,
+      "todayStars": 161,
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 10,
+      "fullName": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86637,
+      "forks": 8134,
+      "todayStars": 200,
+      "url": "https://github.com/unslothai/unsloth",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 11,
+      "fullName": "huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "stars": 14804,
+      "forks": 1814,
+      "todayStars": 195,
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 12,
+      "fullName": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 9176,
+      "forks": 621,
+      "todayStars": 309,
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 13,
+      "fullName": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": 5952,
+      "forks": 526,
+      "todayStars": 177,
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    },
+    {
+      "index": 14,
+      "fullName": "DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "stars": 56788,
+      "forks": 2965,
+      "todayStars": 397,
+      "url": "https://github.com/DavidHDev/react-bits",
+      "errorMessage": "AI 请求失败 (401): {\"success\":false,\"result\":[],\"messages\":[],\"error\":[{\"code\":2009,\"message\":\"Unauthorized\"}],\"name\":\"AiGatewayError\",\"httpCode\":401,\"internalCode\":2009,\"message\":\"Unauthorized\",\"description\":\"Unauthorized\"}"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2027-01-02T03:13:36.535Z",
+    "duration": "79s",
+    "version": "1.0.0"
+  }
+}

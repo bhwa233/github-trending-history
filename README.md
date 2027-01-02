@@ -70,23 +70,27 @@ MIT
 <!-- BEGIN GITHUB TRENDING -->
 ## 📊 GitHub Trending
 
-**最后更新**: 2026-12-31 | **成功**: 0 | **失败**: 11
+**最后更新**: 2027-01-01 | **成功**: 0 | **失败**: 15
 
 | # | 仓库 | 描述 | 语言 | Stars | 今日新增 | AI 总结 |
 |---|------|------|------|-------|----------|---------|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art:... | Python | 16.1k | 1.3k | 处理失败 |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 363.7k | 1.5k | 处理失败 |
-| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications an... | TypeScript | 56.0k | 207 | 处理失败 |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Transforms complex documents like PDFs and Office ... | Python | 90.7k | 968 | 处理失败 |
-| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username f... | Python | 43.0k | 152 | 处理失败 |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make ... | TypeScript | 227.5k | 1.2k | 处理失败 |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make.... | TypeScript | 9.7k | 318 | 处理失败 |
-| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 🪓 An orchestration engine for background tasks, A... | Go | 8.8k | 35 | 处理失败 |
-| 9 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | An open-source long-horizon SuperAgent harness tha... | Python | 88.4k | 376 | 处理失败 |
-| 10 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC... | Rust | 7.9k | 1.8k | 处理失败 |
-| 11 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | See, listen, and speak while thinking and acting.... | Python | 28.1k | 213 | 处理失败 |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC... | Rust | 9.8k | 1.6k | 处理失败 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agent... | Shell | 365.0k | 1.1k | 处理失败 |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make ... | TypeScript | 228.4k | 909 | 处理失败 |
+| 4 | [t8y2/motty](https://github.com/t8y2/motty) | SSH, SFTP, port forwarding, VNC/RDP, AI assistant ... | Go | 7.0k | 124 | 处理失败 |
+| 5 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models & providers. One command to fin... | Rust | 42.5k | 45 | 处理失败 |
+| 6 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | See, listen, and speak while thinking and acting.... | Python | 28.4k | 362 | 处理失败 |
+| 7 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications an... | TypeScript | 56.5k | 444 | 处理失败 |
+| 8 | [soxoj/maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username f... | Python | 43.8k | 684 | 处理失败 |
+| 9 | [google/osv-scanner](https://github.com/google/osv-scanner) | Vulnerability scanner written in Go which uses the... | Go | 12.7k | 144 | 处理失败 |
+| 10 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | Truly independent web browser... | Rust | 73.7k | 161 | 处理失败 |
+| 11 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. S... | Python | 86.6k | 200 | 处理失败 |
+| 12 | [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | Build voice agents with open-source models... | Python | 14.8k | 195 | 处理失败 |
+| 13 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 🪓 An orchestration engine for background tasks, A... | Go | 9.2k | 309 | 处理失败 |
+| 14 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Multi-tier framework for evaluating AI agent skill... | Python | 6.0k | 177 | 处理失败 |
+| 15 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | The largest open-source library of animated, inter... | JavaScript | 56.8k | 397 | 处理失败 |
 
-[查看完整数据](api/github/2026-12-31.json)
+[查看完整数据](api/github/2027-01-01.json)
 <!-- END GITHUB TRENDING -->
 
 
